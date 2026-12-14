@@ -6,8 +6,7 @@ Roles were played by the author, not by real testers. Child-facing points are pr
 - **Flags on Windows:** flag emoji render as letters on Windows 10/11 in Chrome and Edge. Flags are now bundled Twemoji SVGs (`www/img/twemoji/`, CC-BY 4.0).
 - **Recent repeats:** the last 3 items are not repeated when enough items remain.
 - **Animals category** added (12 items).
-- **Sound:** a sound toggle is on the game screen; one shared audio context (previously one per answer).
-- **Read aloud:** 🔈 reads the three options; the correct answer is read after each answer (browser speech support required).
+- **Sound removed (decision 2026-12-14):** sound and read-aloud are out for now. Target is children who can read; emoji clues and text answers are enough.
 - **Score display:** icons with numbers (⭐ stars, 🏅 best), instead of text labels.
 - **Best score:** shown on each category button.
 - **Android back button:** returns to the menu from a game; exits from the menu (Capacitor App plugin).
@@ -16,8 +15,7 @@ Roles were played by the author, not by real testers. Child-facing points are pr
 
 ## Open items
 - Hint and option layout not yet checked by a designer.
-- Non-reading children (around age 5): options are text only; the 🔈 button is the workaround. Picture options would be better.
-- Turkish and English speech depends on the device's installed voices.
+- Target audience: children who read (about 6–10). Non-readers are out of scope for now.
 - Only 12 items per category; more content needed for repeat play.
 - No parent area (sound/time settings, reset progress).
 - Hardware back, flags and speech not tested on a real Android device (APK build is blocked in the build environment).
