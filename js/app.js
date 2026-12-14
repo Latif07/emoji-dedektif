@@ -2,19 +2,23 @@ import { loadContent } from './content.js';
 import { buildRound, applyHint, scoreAnswer } from './round.js';
 import { createProgress } from './progress.js';
 import { t } from './i18n.js';
+import { flagCodeOf, flagImageName } from './flags.js';
 
 const $ = id => document.getElementById(id);
+const RECENT_LIMIT = 3;
 const state = {
   lang: 'tr',
-  soundOn: true, // kept in memory only; resets on reload (see plan ruling)
+  soundOn: true, // kept in memory only; resets on reload
   content: null,
   category: null,
   round: null,
   hintsUsed: 0,
   answered: false,
   sessionScore: 0,
+  recent: [],
 };
 const progress = createProgress();
+let audioCtx = null; // one shared context; creating one per answer leaks them
 
 function show(screenId) {
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === screenId));
@@ -23,30 +27,63 @@ function show(screenId) {
 function beep(freq) {
   if (!state.soundOn) return;
   try {
-    const ctx = new (globalThis.AudioContext || globalThis.webkitAudioContext)();
-    const osc = ctx.createOscillator();
+    audioCtx ??= new (globalThis.AudioContext || globalThis.webkitAudioContext)();
+    const osc = audioCtx.createOscillator();
     osc.frequency.value = freq;
-    osc.connect(ctx.destination);
+    osc.connect(audioCtx.destination);
     osc.start();
-    osc.stop(ctx.currentTime + 0.15);
+    osc.stop(audioCtx.currentTime + 0.15);
   } catch {
     // audio unavailable: stay silent
   }
+}
+
+// Reads text aloud when the browser supports speech synthesis.
+function speak(text) {
+  if (!state.soundOn || !globalThis.speechSynthesis) return;
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = state.lang === 'tr' ? 'tr-TR' : 'en-US';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
 }
 
 function renderMenu() {
   const data = progress.load();
   $('title').textContent = t(state.lang, 'title');
   $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
-  $('sound-btn').textContent = state.soundOn ? t(state.lang, 'sound_on') : t(state.lang, 'sound_off');
-  $('cat-countries').textContent = t(state.lang, 'countries');
-  $('cat-fruits').textContent = t(state.lang, 'fruits');
-  $('stars-line').textContent = `${t(state.lang, 'stars')}: ${data.stars}`;
+  $('sound-btn').textContent = state.soundOn ? '🔊 açık' : '🔇 kapalı';
+  $('stars-line').textContent = `⭐ ${data.stars}`;
+  const grid = $('cat-grid');
+  grid.innerHTML = '';
+  for (const cat of state.content.categories) {
+    const b = document.createElement('button');
+    b.className = 'cat';
+    const best = data.bestScore[cat.id];
+    b.innerHTML = `${t(state.lang, cat.id)}<small>🏅 ${best ?? 0}</small>`;
+    b.addEventListener('click', () => startCategory(cat.id));
+    grid.appendChild(b);
+  }
+}
+
+function renderClue(clue) {
+  const box = $('clue');
+  box.innerHTML = '';
+  const code = flagCodeOf(clue);
+  if (code) {
+    const img = document.createElement('img');
+    img.className = 'flag';
+    img.src = `img/twemoji/${flagImageName(clue)}`;
+    img.alt = 'bayrak';
+    box.appendChild(img);
+  } else {
+    box.textContent = clue;
+  }
 }
 
 function renderRound() {
   const r = state.round;
-  $('clue').textContent = r.item.clue;
+  renderClue(r.item.clue);
   $('options').innerHTML = '';
   r.options.forEach((label, i) => {
     const b = document.createElement('button');
@@ -59,21 +96,26 @@ function renderRound() {
   $('feedback').textContent = '';
   $('next-btn').hidden = true;
   $('hint-btn').disabled = false;
-  $('hint-btn').textContent = t(state.lang, 'hint');
-  $('next-btn').textContent = t(state.lang, 'next');
-  $('back-btn').textContent = t(state.lang, 'back');
-  $('score-line').textContent = `${t(state.lang, 'stars')}: ${progress.load().stars} · ${state.sessionScore}`;
+  updateScoreLine();
+}
+
+function updateScoreLine() {
+  const data = progress.load();
+  $('score-line').textContent = `⭐ ${data.stars} · 🏅 ${state.sessionScore}`;
+  $('game-sound-btn').textContent = state.soundOn ? '🔊' : '🔇';
 }
 
 function startCategory(id) {
   state.category = state.content.categories.find(c => c.id === id);
   state.sessionScore = 0;
+  state.recent = [];
   newRound();
   show('game');
 }
 
 function newRound() {
-  state.round = buildRound(state.category, state.lang);
+  state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.recent });
+  state.recent = [...state.recent, state.round.item.id].slice(-RECENT_LIMIT);
   state.hintsUsed = 0;
   state.answered = false;
   renderRound();
@@ -90,17 +132,19 @@ function choose(index) {
   const data = progress.load();
   if (correct) data.stars += 1;
   progress.save(data);
+  const answer = state.round.options[state.round.correctIndex];
   if (correct) {
-    $('feedback').textContent = t(state.lang, 'correct');
+    $('feedback').textContent = `🎉 ${t(state.lang, 'correct')}`;
     beep(880);
   } else {
     const it = state.round.item.answers;
     $('feedback').textContent = `${t(state.lang, 'answer_was')}: ${it.tr} / ${it.en}`;
     beep(220);
   }
+  speak(answer);
   $('hint-btn').disabled = true;
   $('next-btn').hidden = false;
-  $('score-line').textContent = `${t(state.lang, 'stars')}: ${data.stars} · ${state.sessionScore}`;
+  updateScoreLine();
 }
 
 function useHint() {
@@ -111,11 +155,23 @@ function useHint() {
   $('hint-btn').disabled = true;
 }
 
+function listenOptions() {
+  speak(state.round.options.join(', '));
+}
+
+function toggleSound() {
+  state.soundOn = !state.soundOn;
+  if (!state.soundOn && globalThis.speechSynthesis) speechSynthesis.cancel();
+  renderMenu();
+  updateScoreLine();
+}
+
 function leaveGame() {
   const data = progress.load();
   const prev = data.bestScore[state.category.id] ?? 0;
   data.bestScore[state.category.id] = Math.max(prev, state.sessionScore);
   progress.save(data);
+  if (globalThis.speechSynthesis) speechSynthesis.cancel();
   renderMenu();
   show('menu');
 }
@@ -128,18 +184,17 @@ async function init() {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
     renderMenu();
   });
-  $('sound-btn').addEventListener('click', () => {
-    state.soundOn = !state.soundOn;
-    renderMenu();
-  });
-  document.querySelectorAll('.cat').forEach(b =>
-    b.addEventListener('click', () => startCategory(b.dataset.cat)));
+  $('sound-btn').addEventListener('click', toggleSound);
+  $('game-sound-btn').addEventListener('click', toggleSound);
   $('hint-btn').addEventListener('click', useHint);
+  $('listen-btn').addEventListener('click', listenOptions);
   $('next-btn').addEventListener('click', newRound);
   $('back-btn').addEventListener('click', leaveGame);
   renderMenu();
 }
 
 init().catch(err => {
-  document.body.insertAdjacentText('afterbegin', `Error: ${err.message}`);
+  const msg = document.createElement('p');
+  msg.textContent = `Oyun yüklenemedi / The game could not load: ${err.message}`;
+  document.body.prepend(msg);
 });

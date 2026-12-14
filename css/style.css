@@ -31,3 +31,5 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 .opt.wrong { background: #ffc8c8; }
 .feedback { text-align: center; font-size: 1.2rem; min-height: 1.5em; margin: 0; }
 [hidden] { display: none !important; }
+.clue img.flag { width: 60%; max-width: 260px; height: auto; border-radius: 8px; }
+.cat small { display: block; font-size: 0.9rem; font-weight: 400; }

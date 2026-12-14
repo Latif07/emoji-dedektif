@@ -9,13 +9,15 @@ function shuffle(arr, random) {
   return a;
 }
 
-export function buildRound(category, lang, random = Math.random) {
+// options.avoid: ids to skip as the answer, when enough other items remain.
+export function buildRound(category, lang, random = Math.random, { avoid = [] } = {}) {
   if (!category || category.items.length < 3) {
     throw new Error('category needs at least 3 items');
   }
-  const pick = Math.floor(random() * category.items.length);
-  const item = category.items[pick];
-  const others = category.items.filter((_, i) => i !== pick);
+  let candidates = category.items.filter(it => !avoid.includes(it.id));
+  if (candidates.length === 0) candidates = category.items;
+  const item = candidates[Math.floor(random() * candidates.length)];
+  const others = category.items.filter(it => it !== item);
   const distractors = shuffle(others, random).slice(0, 2);
   const options = shuffle([item, ...distractors], random);
   return {

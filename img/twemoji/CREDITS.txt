@@ -1,0 +1,2 @@
+Flag images are from Twemoji (https://github.com/jdecked/twemoji), licensed under CC-BY 4.0.
+Copyright 2020 Twitter, Inc and other contributors. Changes: none.
