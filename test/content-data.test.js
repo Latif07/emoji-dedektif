@@ -1,0 +1,16 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { validateContent } from '../src/content.js';
+
+const content = JSON.parse(readFileSync('www/data/content.json', 'utf8'));
+
+test('shipped content is valid', () => {
+  assert.deepEqual(validateContent(content), []);
+});
+
+test('has countries and fruits with at least 10 items each', () => {
+  const ids = content.categories.map(c => c.id).sort();
+  assert.deepEqual(ids, ['countries', 'fruits']);
+  for (const c of content.categories) assert.ok(c.items.length >= 10, c.id);
+});
