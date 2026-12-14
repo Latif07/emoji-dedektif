@@ -1,0 +1,37 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { validateContent } from '../src/content.js';
+
+test('valid content has no errors', () => {
+  const c = { categories: [{ id: 'fruits', items: [
+    { id: 'apple', clue: '🍎', answers: { en: 'Apple', tr: 'Elma' } },
+    { id: 'banana', clue: '🍌', answers: { en: 'Banana', tr: 'Muz' } },
+    { id: 'grape', clue: '🍇', answers: { en: 'Grape', tr: 'Üzüm' } },
+  ]}]};
+  assert.deepEqual(validateContent(c), []);
+});
+
+test('duplicate clue within a category is reported', () => {
+  const c = { categories: [{ id: 'fruits', items: [
+    { id: 'a', clue: '🍎', answers: { en: 'Apple', tr: 'Elma' } },
+    { id: 'b', clue: '🍎', answers: { en: 'Red apple', tr: 'Kırmızı elma' } },
+    { id: 'c', clue: '🍌', answers: { en: 'Banana', tr: 'Muz' } },
+  ]}]};
+  assert.ok(validateContent(c).some(e => e.includes('duplicate clue')));
+});
+
+test('category with fewer than 3 items is reported', () => {
+  const c = { categories: [{ id: 'fruits', items: [
+    { id: 'a', clue: '🍎', answers: { en: 'Apple', tr: 'Elma' } },
+  ]}]};
+  assert.ok(validateContent(c).some(e => e.includes('at least 3')));
+});
+
+test('missing Turkish answer is reported', () => {
+  const c = { categories: [{ id: 'fruits', items: [
+    { id: 'a', clue: '🍎', answers: { en: 'Apple' } },
+    { id: 'b', clue: '🍌', answers: { en: 'Banana', tr: 'Muz' } },
+    { id: 'c', clue: '🍇', answers: { en: 'Grape', tr: 'Üzüm' } },
+  ]}]};
+  assert.ok(validateContent(c).some(e => e.includes('tr')));
+});
