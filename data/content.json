@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "id": "fruits", "items": [
+      { "id": "apple", "clue": "🍎", "answers": { "en": "Apple", "tr": "Elma" } },
+      { "id": "banana", "clue": "🍌", "answers": { "en": "Banana", "tr": "Muz" } },
+      { "id": "grape", "clue": "🍇", "answers": { "en": "Grape", "tr": "Üzüm" } }
+    ] }
+  ]
+}
