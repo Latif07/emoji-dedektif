@@ -193,7 +193,17 @@ async function init() {
   renderMenu();
 }
 
-init().catch(err => {
+// Android hardware back: inside a game return to the menu; on the menu, leave the app.
+function wireBackButton() {
+  const App = globalThis.Capacitor?.Plugins?.App;
+  if (!App) return;
+  App.addListener('backButton', () => {
+    if ($('game').classList.contains('active')) leaveGame();
+    else App.exitApp();
+  });
+}
+
+init().then(wireBackButton).catch(err => {
   const msg = document.createElement('p');
   msg.textContent = `Oyun yüklenemedi / The game could not load: ${err.message}`;
   document.body.prepend(msg);
