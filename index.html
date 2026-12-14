@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Tahmin Et / Guess It</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="menu" class="screen active">
+    <h1 id="title">Tahmin Et</h1>
+    <div class="row">
+      <button id="lang-btn" class="pill">Dil: Türkçe</button>
+      <button id="sound-btn" class="pill">Ses: açık</button>
+    </div>
+    <p id="stars-line" class="stat"></p>
+    <div class="cat-grid">
+      <button class="cat" data-cat="countries" id="cat-countries">Ülkeler</button>
+      <button class="cat" data-cat="fruits" id="cat-fruits">Meyveler</button>
+    </div>
+  </main>
+
+  <main id="game" class="screen">
+    <div class="top">
+      <button id="back-btn" class="pill">Geri</button>
+      <span id="score-line" class="stat"></span>
+    </div>
+    <div id="clue" class="clue" aria-live="polite"></div>
+    <div id="options" class="options"></div>
+    <p id="feedback" class="feedback" aria-live="polite"></p>
+    <div class="row">
+      <button id="hint-btn" class="pill">İpucu</button>
+      <button id="next-btn" class="pill primary" hidden>Sonraki</button>
+    </div>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
