@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildRound, applyHint, scoreAnswer } from '../src/round.js';
+import { buildRound, applyHint, scoreAnswer } from '../www/js/round.js';
 
 const category = { id: 'fruits', items: [
   { id: 'apple', clue: '🍎', answers: { en: 'Apple', tr: 'Elma' } },
