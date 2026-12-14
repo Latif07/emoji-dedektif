@@ -1,32 +1,307 @@
 {
   "categories": [
-    { "id": "countries", "items": [
-      { "id": "turkey", "clue": "🇹🇷", "answers": { "en": "Turkey", "tr": "Türkiye" } },
-      { "id": "japan", "clue": "🇯🇵", "answers": { "en": "Japan", "tr": "Japonya" } },
-      { "id": "germany", "clue": "🇩🇪", "answers": { "en": "Germany", "tr": "Almanya" } },
-      { "id": "france", "clue": "🇫🇷", "answers": { "en": "France", "tr": "Fransa" } },
-      { "id": "italy", "clue": "🇮🇹", "answers": { "en": "Italy", "tr": "İtalya" } },
-      { "id": "spain", "clue": "🇪🇸", "answers": { "en": "Spain", "tr": "İspanya" } },
-      { "id": "china", "clue": "🇨🇳", "answers": { "en": "China", "tr": "Çin" } },
-      { "id": "brazil", "clue": "🇧🇷", "answers": { "en": "Brazil", "tr": "Brezilya" } },
-      { "id": "egypt", "clue": "🇪🇬", "answers": { "en": "Egypt", "tr": "Mısır" } },
-      { "id": "greece", "clue": "🇬🇷", "answers": { "en": "Greece", "tr": "Yunanistan" } },
-      { "id": "switzerland", "clue": "🇨🇭", "answers": { "en": "Switzerland", "tr": "İsviçre" } },
-      { "id": "jordan", "clue": "🇯🇴", "answers": { "en": "Jordan", "tr": "Ürdün" } }
-    ] },
-    { "id": "fruits", "items": [
-      { "id": "apple", "clue": "🍎", "answers": { "en": "Apple", "tr": "Elma" } },
-      { "id": "banana", "clue": "🍌", "answers": { "en": "Banana", "tr": "Muz" } },
-      { "id": "grape", "clue": "🍇", "answers": { "en": "Grape", "tr": "Üzüm" } },
-      { "id": "strawberry", "clue": "🍓", "answers": { "en": "Strawberry", "tr": "Çilek" } },
-      { "id": "watermelon", "clue": "🍉", "answers": { "en": "Watermelon", "tr": "Karpuz" } },
-      { "id": "orange", "clue": "🍊", "answers": { "en": "Orange", "tr": "Portakal" } },
-      { "id": "lemon", "clue": "🍋", "answers": { "en": "Lemon", "tr": "Limon" } },
-      { "id": "cherry", "clue": "🍒", "answers": { "en": "Cherry", "tr": "Kiraz" } },
-      { "id": "pineapple", "clue": "🍍", "answers": { "en": "Pineapple", "tr": "Ananas" } },
-      { "id": "peach", "clue": "🍑", "answers": { "en": "Peach", "tr": "Şeftali" } },
-      { "id": "pear", "clue": "🍐", "answers": { "en": "Pear", "tr": "Armut" } },
-      { "id": "kiwi", "clue": "🥝", "answers": { "en": "Kiwi", "tr": "Kivi" } }
-    ] }
+    {
+      "id": "animals",
+      "items": [
+        {
+          "id": "dog",
+          "clue": "🐶",
+          "answers": {
+            "en": "Dog",
+            "tr": "Köpek"
+          }
+        },
+        {
+          "id": "cat",
+          "clue": "🐱",
+          "answers": {
+            "en": "Cat",
+            "tr": "Kedi"
+          }
+        },
+        {
+          "id": "fish",
+          "clue": "🐟",
+          "answers": {
+            "en": "Fish",
+            "tr": "Balık"
+          }
+        },
+        {
+          "id": "horse",
+          "clue": "🐴",
+          "answers": {
+            "en": "Horse",
+            "tr": "At"
+          }
+        },
+        {
+          "id": "cow",
+          "clue": "🐮",
+          "answers": {
+            "en": "Cow",
+            "tr": "İnek"
+          }
+        },
+        {
+          "id": "pig",
+          "clue": "🐷",
+          "answers": {
+            "en": "Pig",
+            "tr": "Domuz"
+          }
+        },
+        {
+          "id": "sheep",
+          "clue": "🐑",
+          "answers": {
+            "en": "Sheep",
+            "tr": "Koyun"
+          }
+        },
+        {
+          "id": "chicken",
+          "clue": "🐔",
+          "answers": {
+            "en": "Chicken",
+            "tr": "Tavuk"
+          }
+        },
+        {
+          "id": "rabbit",
+          "clue": "🐰",
+          "answers": {
+            "en": "Rabbit",
+            "tr": "Tavşan"
+          }
+        },
+        {
+          "id": "lion",
+          "clue": "🦁",
+          "answers": {
+            "en": "Lion",
+            "tr": "Aslan"
+          }
+        },
+        {
+          "id": "elephant",
+          "clue": "🐘",
+          "answers": {
+            "en": "Elephant",
+            "tr": "Fil"
+          }
+        },
+        {
+          "id": "monkey",
+          "clue": "🐵",
+          "answers": {
+            "en": "Monkey",
+            "tr": "Maymun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "countries",
+      "items": [
+        {
+          "id": "turkey",
+          "clue": "🇹🇷",
+          "answers": {
+            "en": "Turkey",
+            "tr": "Türkiye"
+          }
+        },
+        {
+          "id": "japan",
+          "clue": "🇯🇵",
+          "answers": {
+            "en": "Japan",
+            "tr": "Japonya"
+          }
+        },
+        {
+          "id": "germany",
+          "clue": "🇩🇪",
+          "answers": {
+            "en": "Germany",
+            "tr": "Almanya"
+          }
+        },
+        {
+          "id": "france",
+          "clue": "🇫🇷",
+          "answers": {
+            "en": "France",
+            "tr": "Fransa"
+          }
+        },
+        {
+          "id": "italy",
+          "clue": "🇮🇹",
+          "answers": {
+            "en": "Italy",
+            "tr": "İtalya"
+          }
+        },
+        {
+          "id": "spain",
+          "clue": "🇪🇸",
+          "answers": {
+            "en": "Spain",
+            "tr": "İspanya"
+          }
+        },
+        {
+          "id": "china",
+          "clue": "🇨🇳",
+          "answers": {
+            "en": "China",
+            "tr": "Çin"
+          }
+        },
+        {
+          "id": "brazil",
+          "clue": "🇧🇷",
+          "answers": {
+            "en": "Brazil",
+            "tr": "Brezilya"
+          }
+        },
+        {
+          "id": "egypt",
+          "clue": "🇪🇬",
+          "answers": {
+            "en": "Egypt",
+            "tr": "Mısır"
+          }
+        },
+        {
+          "id": "greece",
+          "clue": "🇬🇷",
+          "answers": {
+            "en": "Greece",
+            "tr": "Yunanistan"
+          }
+        },
+        {
+          "id": "switzerland",
+          "clue": "🇨🇭",
+          "answers": {
+            "en": "Switzerland",
+            "tr": "İsviçre"
+          }
+        },
+        {
+          "id": "jordan",
+          "clue": "🇯🇴",
+          "answers": {
+            "en": "Jordan",
+            "tr": "Ürdün"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fruits",
+      "items": [
+        {
+          "id": "apple",
+          "clue": "🍎",
+          "answers": {
+            "en": "Apple",
+            "tr": "Elma"
+          }
+        },
+        {
+          "id": "banana",
+          "clue": "🍌",
+          "answers": {
+            "en": "Banana",
+            "tr": "Muz"
+          }
+        },
+        {
+          "id": "grape",
+          "clue": "🍇",
+          "answers": {
+            "en": "Grape",
+            "tr": "Üzüm"
+          }
+        },
+        {
+          "id": "strawberry",
+          "clue": "🍓",
+          "answers": {
+            "en": "Strawberry",
+            "tr": "Çilek"
+          }
+        },
+        {
+          "id": "watermelon",
+          "clue": "🍉",
+          "answers": {
+            "en": "Watermelon",
+            "tr": "Karpuz"
+          }
+        },
+        {
+          "id": "orange",
+          "clue": "🍊",
+          "answers": {
+            "en": "Orange",
+            "tr": "Portakal"
+          }
+        },
+        {
+          "id": "lemon",
+          "clue": "🍋",
+          "answers": {
+            "en": "Lemon",
+            "tr": "Limon"
+          }
+        },
+        {
+          "id": "cherry",
+          "clue": "🍒",
+          "answers": {
+            "en": "Cherry",
+            "tr": "Kiraz"
+          }
+        },
+        {
+          "id": "pineapple",
+          "clue": "🍍",
+          "answers": {
+            "en": "Pineapple",
+            "tr": "Ananas"
+          }
+        },
+        {
+          "id": "peach",
+          "clue": "🍑",
+          "answers": {
+            "en": "Peach",
+            "tr": "Şeftali"
+          }
+        },
+        {
+          "id": "pear",
+          "clue": "🍐",
+          "answers": {
+            "en": "Pear",
+            "tr": "Armut"
+          }
+        },
+        {
+          "id": "kiwi",
+          "clue": "🥝",
+          "answers": {
+            "en": "Kiwi",
+            "tr": "Kivi"
+          }
+        }
+      ]
+    }
   ]
 }

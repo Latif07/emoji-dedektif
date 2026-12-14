@@ -9,8 +9,8 @@ test('shipped content is valid', () => {
   assert.deepEqual(validateContent(content), []);
 });
 
-test('has countries and fruits with at least 10 items each', () => {
+test('has animals, countries and fruits with at least 10 items each', () => {
   const ids = content.categories.map(c => c.id).sort();
-  assert.deepEqual(ids, ['countries', 'fruits']);
+  assert.deepEqual(ids, ['animals', 'countries', 'fruits']);
   for (const c of content.categories) assert.ok(c.items.length >= 10, c.id);
 });

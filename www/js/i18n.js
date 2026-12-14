@@ -1,12 +1,12 @@
 const STRINGS = {
   en: {
-    title: 'Guess It', play: 'Play', countries: 'Countries', fruits: 'Fruits',
+    title: 'Guess It', play: 'Play', animals: 'Animals', countries: 'Countries', fruits: 'Fruits',
     language: 'Language', sound_on: 'Sound: on', sound_off: 'Sound: off',
     hint: 'Hint', next: 'Next', correct: 'Well done!', wrong: 'Oops!',
     answer_was: 'The answer was', stars: 'Stars', best: 'Best', back: 'Back',
   },
   tr: {
-    title: 'Tahmin Et', play: 'Oyna', countries: 'Ülkeler', fruits: 'Meyveler',
+    title: 'Tahmin Et', play: 'Oyna', animals: 'Hayvanlar', countries: 'Ülkeler', fruits: 'Meyveler',
     language: 'Dil', sound_on: 'Ses: açık', sound_off: 'Ses: kapalı',
     hint: 'İpucu', next: 'Sonraki', correct: 'Aferin!', wrong: 'Olmadı!',
     answer_was: 'Doğru cevap', stars: 'Yıldız', best: 'En iyi', back: 'Geri',

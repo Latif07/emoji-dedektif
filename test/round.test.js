@@ -39,3 +39,15 @@ test('scoring: correct no hint 10, correct after hint 5, wrong 0', () => {
 test('category with fewer than 3 items throws', () => {
   assert.throws(() => buildRound({ id: 'x', items: category.items.slice(0, 2) }, 'en'), /at least 3/);
 });
+
+test('avoid option skips recently shown items when enough remain', () => {
+  for (let i = 0; i < 20; i++) {
+    const r = buildRound(category, 'en', Math.random, { avoid: ['apple', 'banana'] });
+    assert.ok(!['apple', 'banana'].includes(r.item.id));
+  }
+});
+
+test('avoid falls back to all items when too few remain', () => {
+  const r = buildRound(category, 'en', () => 0, { avoid: ['apple', 'banana', 'grape', 'pear'] });
+  assert.equal(r.options.length, 3);
+});
