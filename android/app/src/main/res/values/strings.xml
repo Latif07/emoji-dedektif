@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Emoji Tahmin</string>
-    <string name="title_activity_main">Emoji Tahmin</string>
-    <string name="package_name">com.example.emojitahmin</string>
-    <string name="custom_url_scheme">com.example.emojitahmin</string>
+    <string name="app_name">Emoji Dedektif</string>
+    <string name="title_activity_main">Emoji Dedektif</string>
+    <string name="package_name">com.latif07.emojidedektif</string>
+    <string name="custom_url_scheme">com.latif07.emojidedektif</string>
 </resources>

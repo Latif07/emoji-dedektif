@@ -24,7 +24,6 @@ function show(screenId) {
 
 function renderMenu() {
   const data = progress.load();
-  $('title').textContent = t(state.lang, 'title');
   $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
   $('stars-line').textContent = `⭐ ${data.stars}`;
   const grid = $('cat-grid');

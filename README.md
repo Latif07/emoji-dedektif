@@ -1,4 +1,4 @@
-# Emoji Tahmin (Tahmin Et / Guess It)
+# Emoji Dedektif (Emoji Detective)
 
 Children's emoji guessing game: countries, fruits and animals, in Turkish and English.
 Runs in a browser and as an Android app (Capacitor).
