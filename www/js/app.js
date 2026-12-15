@@ -25,6 +25,9 @@ function show(screenId) {
 function renderMenu() {
   const data = progress.load();
   $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
+  $('logo').src = state.lang === 'tr' ? 'img/brand/logo-text.png' : 'img/brand/logo-text-en.png';
+  $('logo').alt = t(state.lang, 'title');
+  document.title = t(state.lang, 'title');
   $('stars-line').textContent = `⭐ ${data.stars}`;
   const grid = $('cat-grid');
   grid.innerHTML = '';
