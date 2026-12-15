@@ -33,3 +33,4 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 [hidden] { display: none !important; }
 .clue img.flag { width: 60%; max-width: 260px; height: auto; border-radius: 8px; }
 .cat small { display: block; font-size: 0.9rem; font-weight: 400; }
+.logo { display: block; width: min(90%, 420px); margin: 8px auto 0; }
