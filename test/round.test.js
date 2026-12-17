@@ -51,3 +51,29 @@ test('avoid falls back to all items when too few remain', () => {
   const r = buildRound(category, 'en', () => 0, { avoid: ['apple', 'banana', 'grape', 'pear'] });
   assert.equal(r.options.length, 3);
 });
+
+test('confusable items are not used as distractors for each other', () => {
+  const cat = { id: 'c', items: [
+    { id: 'france', clue: 'a', answers: { en: 'France', tr: 'Fransa' }, confusable: ['portugal'] },
+    { id: 'portugal', clue: 'b', answers: { en: 'Portugal', tr: 'Portekiz' }, confusable: ['france'] },
+    { id: 'japan', clue: 'c', answers: { en: 'Japan', tr: 'Japonya' } },
+    { id: 'chile', clue: 'd', answers: { en: 'Chile', tr: 'Şili' } },
+  ]};
+  for (let i = 0; i < 50; i++) {
+    const r = buildRound(cat, 'en');
+    if (r.item.id === 'france' || r.item.id === 'portugal') {
+      const other = r.item.id === 'france' ? 'Portugal' : 'France';
+      assert.ok(!r.options.includes(other), `${r.item.id} round offered ${other}`);
+    }
+  }
+});
+
+test('confusable rule falls back when too few safe distractors remain', () => {
+  const cat = { id: 'c', items: [
+    { id: 'a', clue: 'a', answers: { en: 'A', tr: 'A' }, confusable: ['b', 'c'] },
+    { id: 'b', clue: 'b', answers: { en: 'B', tr: 'B' } },
+    { id: 'c', clue: 'c', answers: { en: 'C', tr: 'C' } },
+  ]};
+  const r = buildRound(cat, 'en', () => 0);
+  assert.equal(r.options.length, 3);
+});

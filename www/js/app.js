@@ -69,6 +69,7 @@ function renderRound() {
     $('options').appendChild(b);
   });
   $('feedback').textContent = '';
+  $('why').textContent = '';
   $('next-btn').hidden = true;
   $('hint-btn').disabled = false;
   updateScoreLine();
@@ -112,6 +113,7 @@ function choose(index) {
     const it = state.round.item.answers;
     $('feedback').textContent = `${t(state.lang, 'answer_was')}: ${it.tr} / ${it.en}`;
   }
+  $('why').textContent = state.round.item.why?.[state.lang] ?? '';
   $('hint-btn').disabled = true;
   $('next-btn').hidden = false;
   updateScoreLine();

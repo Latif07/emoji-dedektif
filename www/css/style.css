@@ -34,3 +34,5 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 .clue img.flag { width: 60%; max-width: 260px; height: auto; border-radius: 8px; }
 .cat small { display: block; font-size: 0.9rem; font-weight: 400; }
 .logo { display: block; width: min(90%, 420px); margin: 8px auto 0; }
+.why { text-align: center; font-size: 1rem; color: #5a4a2f; min-height: 1.2em; margin: 0; }
+.opt:focus-visible, .pill:focus-visible, .cat:focus-visible { outline: 4px solid #118ab2; outline-offset: 3px; }

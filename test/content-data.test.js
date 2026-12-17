@@ -29,3 +29,21 @@ test('no emoji is used by two different items anywhere in the pool', () => {
     }
   }
 });
+
+test('every item has an explanation in both languages', () => {
+  for (const cat of content.categories) {
+    for (const it of cat.items) {
+      assert.ok(it.why?.en, `${it.id} missing why.en`);
+      assert.ok(it.why?.tr, `${it.id} missing why.tr`);
+    }
+  }
+});
+
+test('confusable references point to existing items', () => {
+  const ids = new Set(content.categories.flatMap(c => c.items.map(i => i.id)));
+  for (const cat of content.categories) {
+    for (const it of cat.items) {
+      for (const other of it.confusable ?? []) assert.ok(ids.has(other), `${it.id} -> ${other}`);
+    }
+  }
+});
