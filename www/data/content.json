@@ -106,7 +106,7 @@
       "items": [
         {
           "id": "turkey",
-          "clue": "🇹🇷",
+          "clue": "🦃",
           "answers": {
             "en": "Turkey",
             "tr": "Türkiye"
@@ -114,7 +114,7 @@
         },
         {
           "id": "japan",
-          "clue": "🇯🇵",
+          "clue": "🔴⚪",
           "answers": {
             "en": "Japan",
             "tr": "Japonya"
@@ -122,7 +122,7 @@
         },
         {
           "id": "germany",
-          "clue": "🇩🇪",
+          "clue": "🍺🥨",
           "answers": {
             "en": "Germany",
             "tr": "Almanya"
@@ -130,7 +130,7 @@
         },
         {
           "id": "france",
-          "clue": "🇫🇷",
+          "clue": "🥖🗼",
           "answers": {
             "en": "France",
             "tr": "Fransa"
@@ -138,7 +138,7 @@
         },
         {
           "id": "italy",
-          "clue": "🇮🇹",
+          "clue": "🍕🍝",
           "answers": {
             "en": "Italy",
             "tr": "İtalya"
@@ -146,7 +146,7 @@
         },
         {
           "id": "spain",
-          "clue": "🇪🇸",
+          "clue": "🐂💃",
           "answers": {
             "en": "Spain",
             "tr": "İspanya"
@@ -154,7 +154,7 @@
         },
         {
           "id": "china",
-          "clue": "🇨🇳",
+          "clue": "🐼🏯",
           "answers": {
             "en": "China",
             "tr": "Çin"
@@ -162,7 +162,7 @@
         },
         {
           "id": "brazil",
-          "clue": "🇧🇷",
+          "clue": "⚽🌴",
           "answers": {
             "en": "Brazil",
             "tr": "Brezilya"
@@ -170,7 +170,7 @@
         },
         {
           "id": "egypt",
-          "clue": "🇪🇬",
+          "clue": "🔺🐫",
           "answers": {
             "en": "Egypt",
             "tr": "Mısır"
@@ -178,7 +178,7 @@
         },
         {
           "id": "greece",
-          "clue": "🇬🇷",
+          "clue": "🏛️🌊",
           "answers": {
             "en": "Greece",
             "tr": "Yunanistan"
@@ -186,7 +186,7 @@
         },
         {
           "id": "switzerland",
-          "clue": "🇨🇭",
+          "clue": "🏔️🍫",
           "answers": {
             "en": "Switzerland",
             "tr": "İsviçre"
@@ -194,10 +194,18 @@
         },
         {
           "id": "jordan",
-          "clue": "🇯🇴",
+          "clue": "🏜️🕌",
           "answers": {
             "en": "Jordan",
             "tr": "Ürdün"
+          }
+        },
+        {
+          "id": "chile",
+          "clue": "🌶️",
+          "answers": {
+            "en": "Chile",
+            "tr": "Şili"
           }
         }
       ]
