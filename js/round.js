@@ -9,6 +9,11 @@ function shuffle(arr, random) {
   return a;
 }
 
+// Items can list confusable ids; those are kept out of each other's rounds when possible.
+function isConfusable(a, b) {
+  return (a.confusable ?? []).includes(b.id) || (b.confusable ?? []).includes(a.id);
+}
+
 // options.avoid: ids to skip as the answer, when enough other items remain.
 export function buildRound(category, lang, random = Math.random, { avoid = [] } = {}) {
   if (!category || category.items.length < 3) {
@@ -18,7 +23,10 @@ export function buildRound(category, lang, random = Math.random, { avoid = [] } 
   if (candidates.length === 0) candidates = category.items;
   const item = candidates[Math.floor(random() * candidates.length)];
   const others = category.items.filter(it => it !== item);
-  const distractors = shuffle(others, random).slice(0, 2);
+  // Prefer distractors that are not confusable with the item (either direction).
+  const safe = others.filter(it => !isConfusable(item, it));
+  const pool = safe.length >= 2 ? safe : others;
+  const distractors = shuffle(pool, random).slice(0, 2);
   const options = shuffle([item, ...distractors], random);
   return {
     item,

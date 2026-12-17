@@ -5,10 +5,14 @@
       "items": [
         {
           "id": "dog",
-          "clue": "🦮👁️",
+          "clue": "🐶🦴",
           "answers": {
             "en": "Dog",
             "tr": "Köpek"
+          },
+          "why": {
+            "en": "Dogs love bones.",
+            "tr": "Köpekler kemiği sever."
           }
         },
         {
@@ -17,14 +21,22 @@
           "answers": {
             "en": "Cat",
             "tr": "Kedi"
+          },
+          "why": {
+            "en": "Cats love playing with yarn.",
+            "tr": "Kediler iple oynamayı sever."
           }
         },
         {
           "id": "fish",
-          "clue": "🐠🫧",
+          "clue": "🐠🐚",
           "answers": {
             "en": "Fish",
             "tr": "Balık"
+          },
+          "why": {
+            "en": "Fish swim among the shells on the sea floor.",
+            "tr": "Balık deniz tabanında kabuklarla yüzer."
           }
         },
         {
@@ -33,6 +45,10 @@
           "answers": {
             "en": "Horse",
             "tr": "At"
+          },
+          "why": {
+            "en": "Horses race to the finish line.",
+            "tr": "Atlar bitiş çizgisine koşar."
           }
         },
         {
@@ -41,6 +57,10 @@
           "answers": {
             "en": "Cow",
             "tr": "İnek"
+          },
+          "why": {
+            "en": "Cows give milk, and butter comes from milk.",
+            "tr": "İnekler süt verir, tereyağı sütten yapılır."
           }
         },
         {
@@ -49,6 +69,10 @@
           "answers": {
             "en": "Pig",
             "tr": "Domuz"
+          },
+          "why": {
+            "en": "A piggy bank is shaped like a pig.",
+            "tr": "Kumbara genellikle domuz şeklindedir."
           }
         },
         {
@@ -57,6 +81,10 @@
           "answers": {
             "en": "Sheep",
             "tr": "Koyun"
+          },
+          "why": {
+            "en": "People count sheep to fall asleep.",
+            "tr": "İnsanlar uyumak için koyun sayar."
           }
         },
         {
@@ -65,6 +93,10 @@
           "answers": {
             "en": "Chicken",
             "tr": "Tavuk"
+          },
+          "why": {
+            "en": "Which came first, the chicken or the egg?",
+            "tr": "Tavuk mu yumurta mı önce geldi?"
           }
         },
         {
@@ -73,6 +105,10 @@
           "answers": {
             "en": "Rabbit",
             "tr": "Tavşan"
+          },
+          "why": {
+            "en": "A magician pulls a rabbit out of a hat.",
+            "tr": "Sihirbazlar şapkadan tavşan çıkarır."
           }
         },
         {
@@ -81,6 +117,10 @@
           "answers": {
             "en": "Lion",
             "tr": "Aslan"
+          },
+          "why": {
+            "en": "The lion is the king of the savanna.",
+            "tr": "Aslan savanın kralıdır."
           }
         },
         {
@@ -89,6 +129,10 @@
           "answers": {
             "en": "Elephant",
             "tr": "Fil"
+          },
+          "why": {
+            "en": "Elephants are famous for their memory.",
+            "tr": "Filler hafızalarıyla ünlüdür."
           }
         },
         {
@@ -97,6 +141,10 @@
           "answers": {
             "en": "Monkey",
             "tr": "Maymun"
+          },
+          "why": {
+            "en": "Monkeys perform in circuses.",
+            "tr": "Maymunlar sirklerde gösteri yapar."
           }
         },
         {
@@ -105,6 +153,10 @@
           "answers": {
             "en": "Owl",
             "tr": "Baykuş"
+          },
+          "why": {
+            "en": "Owls are a symbol of wisdom.",
+            "tr": "Baykuş bilgeliğin simgesidir."
           }
         },
         {
@@ -113,6 +165,10 @@
           "answers": {
             "en": "Frog",
             "tr": "Kurbağa"
+          },
+          "why": {
+            "en": "The frog prince is a famous fairy tale.",
+            "tr": "Kurbağa prens ünlü bir masaldır."
           }
         },
         {
@@ -121,6 +177,10 @@
           "answers": {
             "en": "Penguin",
             "tr": "Penguen"
+          },
+          "why": {
+            "en": "Penguins look like they wear a tuxedo.",
+            "tr": "Penguenler smokin giymiş gibi görünür."
           }
         },
         {
@@ -129,6 +189,10 @@
           "answers": {
             "en": "Dolphin",
             "tr": "Yunus"
+          },
+          "why": {
+            "en": "Dolphins find their way with sonar.",
+            "tr": "Yunuslar sonarla yön bulur."
           }
         }
       ]
@@ -142,6 +206,10 @@
           "answers": {
             "en": "Turkey",
             "tr": "Türkiye"
+          },
+          "why": {
+            "en": "🦃 is a turkey bird. In English the country is also 'Turkey'.",
+            "tr": "🦃 hindi kuşudur. İngilizce'de ülkenin adı da 'Turkey'."
           }
         },
         {
@@ -150,6 +218,10 @@
           "answers": {
             "en": "Japan",
             "tr": "Japonya"
+          },
+          "why": {
+            "en": "The Japanese flag is a red circle on white.",
+            "tr": "Japonya bayrağı beyaz zeminde kırmızı bir dairedir."
           }
         },
         {
@@ -158,6 +230,10 @@
           "answers": {
             "en": "Germany",
             "tr": "Almanya"
+          },
+          "why": {
+            "en": "Germany is known for beer and pretzels.",
+            "tr": "Almanya bira ve brezelle ünlüdür."
           }
         },
         {
@@ -166,7 +242,14 @@
           "answers": {
             "en": "France",
             "tr": "Fransa"
-          }
+          },
+          "why": {
+            "en": "Baguettes and the Eiffel Tower.",
+            "tr": "Baget ve Eyfel Kulesi."
+          },
+          "confusable": [
+            "portugal"
+          ]
         },
         {
           "id": "italy",
@@ -174,6 +257,10 @@
           "answers": {
             "en": "Italy",
             "tr": "İtalya"
+          },
+          "why": {
+            "en": "Pizza and pasta.",
+            "tr": "Pizza ve makarna."
           }
         },
         {
@@ -182,6 +269,10 @@
           "answers": {
             "en": "Spain",
             "tr": "İspanya"
+          },
+          "why": {
+            "en": "Bullfighting and flamenco.",
+            "tr": "Boğa güreşi ve flamenko."
           }
         },
         {
@@ -190,6 +281,10 @@
           "answers": {
             "en": "China",
             "tr": "Çin"
+          },
+          "why": {
+            "en": "Pandas and pagodas.",
+            "tr": "Pandalar ve pagodalar."
           }
         },
         {
@@ -198,6 +293,10 @@
           "answers": {
             "en": "Brazil",
             "tr": "Brezilya"
+          },
+          "why": {
+            "en": "Football and palm trees.",
+            "tr": "Futbol ve palmiyeler."
           }
         },
         {
@@ -206,7 +305,14 @@
           "answers": {
             "en": "Egypt",
             "tr": "Mısır"
-          }
+          },
+          "why": {
+            "en": "Pyramids and camels.",
+            "tr": "Piramitler ve develer."
+          },
+          "confusable": [
+            "jordan"
+          ]
         },
         {
           "id": "greece",
@@ -214,6 +320,10 @@
           "answers": {
             "en": "Greece",
             "tr": "Yunanistan"
+          },
+          "why": {
+            "en": "Ancient temples by the sea.",
+            "tr": "Deniz kenarındaki antik tapınaklar."
           }
         },
         {
@@ -222,6 +332,10 @@
           "answers": {
             "en": "Switzerland",
             "tr": "İsviçre"
+          },
+          "why": {
+            "en": "The Alps and chocolate.",
+            "tr": "Alpler ve çikolata."
           }
         },
         {
@@ -230,7 +344,14 @@
           "answers": {
             "en": "Jordan",
             "tr": "Ürdün"
-          }
+          },
+          "why": {
+            "en": "Jordan has deserts and historic mosques.",
+            "tr": "Ürdün’de çöller ve tarihi camiler vardır."
+          },
+          "confusable": [
+            "egypt"
+          ]
         },
         {
           "id": "chile",
@@ -238,6 +359,10 @@
           "answers": {
             "en": "Chile",
             "tr": "Şili"
+          },
+          "why": {
+            "en": "A chili pepper sounds like Chile.",
+            "tr": "Biber, Şili gibi okunur."
           }
         },
         {
@@ -246,6 +371,10 @@
           "answers": {
             "en": "Mexico",
             "tr": "Meksika"
+          },
+          "why": {
+            "en": "Tacos and cactus.",
+            "tr": "Tacolar ve kaktüsler."
           }
         },
         {
@@ -254,6 +383,10 @@
           "answers": {
             "en": "Netherlands",
             "tr": "Hollanda"
+          },
+          "why": {
+            "en": "Tulips and cheese.",
+            "tr": "Lale ve peynir."
           }
         },
         {
@@ -262,6 +395,10 @@
           "answers": {
             "en": "Russia",
             "tr": "Rusya"
+          },
+          "why": {
+            "en": "Bears and snow.",
+            "tr": "Ayılar ve kar."
           }
         },
         {
@@ -270,7 +407,14 @@
           "answers": {
             "en": "Portugal",
             "tr": "Portekiz"
-          }
+          },
+          "why": {
+            "en": "A rooster and a castle.",
+            "tr": "Horoz ve kale."
+          },
+          "confusable": [
+            "france"
+          ]
         },
         {
           "id": "canada",
@@ -278,6 +422,10 @@
           "answers": {
             "en": "Canada",
             "tr": "Kanada"
+          },
+          "why": {
+            "en": "Maple leaves and ice hockey.",
+            "tr": "Akçaağaç yaprağı ve buz hokeyi."
           }
         },
         {
@@ -286,6 +434,10 @@
           "answers": {
             "en": "Australia",
             "tr": "Avustralya"
+          },
+          "why": {
+            "en": "Kangaroos and surfing.",
+            "tr": "Kanguru ve sörf."
           }
         },
         {
@@ -294,6 +446,10 @@
           "answers": {
             "en": "Peru",
             "tr": "Peru"
+          },
+          "why": {
+            "en": "Llamas and potatoes.",
+            "tr": "Lamalar ve patatesler."
           }
         },
         {
@@ -302,14 +458,22 @@
           "answers": {
             "en": "India",
             "tr": "Hindistan"
+          },
+          "why": {
+            "en": "Tigers and curry.",
+            "tr": "Kaplanlar ve köri."
           }
         },
         {
           "id": "thailand",
-          "clue": "🛕🍜",
+          "clue": "🍜🛶",
           "answers": {
             "en": "Thailand",
             "tr": "Tayland"
+          },
+          "why": {
+            "en": "Noodles and boats.",
+            "tr": "Erişte ve tekneler."
           }
         },
         {
@@ -318,6 +482,10 @@
           "answers": {
             "en": "Sweden",
             "tr": "İsveç"
+          },
+          "why": {
+            "en": "Reindeer and pine forests.",
+            "tr": "Ren geyiği ve çam ormanları."
           }
         },
         {
@@ -326,6 +494,10 @@
           "answers": {
             "en": "South Korea",
             "tr": "Güney Kore"
+          },
+          "why": {
+            "en": "Chopsticks and a K-pop microphone.",
+            "tr": "Yemek çubukları ve K-pop mikrofonu."
           }
         },
         {
@@ -334,6 +506,10 @@
           "answers": {
             "en": "Norway",
             "tr": "Norveç"
+          },
+          "why": {
+            "en": "Sledges and the northern lights.",
+            "tr": "Kızaklar ve kuzey ışıkları."
           }
         },
         {
@@ -342,6 +518,10 @@
           "answers": {
             "en": "Argentina",
             "tr": "Arjantin"
+          },
+          "why": {
+            "en": "Beef and mate tea.",
+            "tr": "Et ve maté çayı."
           }
         }
       ]
@@ -355,6 +535,10 @@
           "answers": {
             "en": "Apple",
             "tr": "Elma"
+          },
+          "why": {
+            "en": "Apples grow on trees.",
+            "tr": "Elmalar ağaçta yetişir."
           }
         },
         {
@@ -363,6 +547,10 @@
           "answers": {
             "en": "Banana",
             "tr": "Muz"
+          },
+          "why": {
+            "en": "Monkeys love bananas.",
+            "tr": "Maymunlar muzu sever."
           }
         },
         {
@@ -371,6 +559,10 @@
           "answers": {
             "en": "Grape",
             "tr": "Üzüm"
+          },
+          "why": {
+            "en": "Grapes make wine.",
+            "tr": "Üzümden şarap yapılır."
           }
         },
         {
@@ -379,6 +571,10 @@
           "answers": {
             "en": "Strawberry",
             "tr": "Çilek"
+          },
+          "why": {
+            "en": "Strawberry cake!",
+            "tr": "Çilekli pasta!"
           }
         },
         {
@@ -387,6 +583,10 @@
           "answers": {
             "en": "Watermelon",
             "tr": "Karpuz"
+          },
+          "why": {
+            "en": "A summer beach snack.",
+            "tr": "Yaz plajlarının atıştırmalığı."
           }
         },
         {
@@ -395,6 +595,10 @@
           "answers": {
             "en": "Orange",
             "tr": "Portakal"
+          },
+          "why": {
+            "en": "Orange juice!",
+            "tr": "Portakal suyu!"
           }
         },
         {
@@ -403,6 +607,10 @@
           "answers": {
             "en": "Lemon",
             "tr": "Limon"
+          },
+          "why": {
+            "en": "Lemons go into cocktails.",
+            "tr": "Limon kokteyllerde kullanılır."
           }
         },
         {
@@ -411,6 +619,10 @@
           "answers": {
             "en": "Cherry",
             "tr": "Kiraz"
+          },
+          "why": {
+            "en": "Cherries go with ice cream.",
+            "tr": "Kiraz dondurmayla birlikte yenir."
           }
         },
         {
@@ -419,6 +631,10 @@
           "answers": {
             "en": "Pineapple",
             "tr": "Ananas"
+          },
+          "why": {
+            "en": "Pineapples grow on tropical islands.",
+            "tr": "Ananas tropikal adalarda yetişir."
           }
         },
         {
@@ -427,6 +643,10 @@
           "answers": {
             "en": "Peach",
             "tr": "Şeftali"
+          },
+          "why": {
+            "en": "Peaches are warm, sunny fruits.",
+            "tr": "Şeftali sıcak ve güneşli bir meyvedir."
           }
         },
         {
@@ -435,6 +655,10 @@
           "answers": {
             "en": "Pear",
             "tr": "Armut"
+          },
+          "why": {
+            "en": "Pear juice in a box.",
+            "tr": "Kutuda armut suyu."
           }
         },
         {
@@ -443,6 +667,10 @@
           "answers": {
             "en": "Kiwi",
             "tr": "Kivi"
+          },
+          "why": {
+            "en": "Kiwi is also a bird from New Zealand.",
+            "tr": "Kivi, Yeni Zelanda’da bir kuş adıdır."
           }
         },
         {
@@ -451,6 +679,10 @@
           "answers": {
             "en": "Mango",
             "tr": "Mango"
+          },
+          "why": {
+            "en": "Mangoes ripen in the sun.",
+            "tr": "Mango güneşte olgunlaşır."
           }
         },
         {
@@ -459,14 +691,22 @@
           "answers": {
             "en": "Coconut",
             "tr": "Hindistan cevizi"
+          },
+          "why": {
+            "en": "Coconut-scented suntan lotion.",
+            "tr": "Hindistan cevizi kokulu güneş kremi."
           }
         },
         {
           "id": "blueberry",
-          "clue": "🫐🧁",
+          "clue": "🔵🧁",
           "answers": {
             "en": "Blueberry",
             "tr": "Yaban mersini"
+          },
+          "why": {
+            "en": "A small blue fruit used in muffins.",
+            "tr": "Muffin’lerde kullanılan küçük mavi meyve."
           }
         }
       ]
