@@ -14,3 +14,18 @@ test('has animals, countries and fruits with at least 10 items each', () => {
   assert.deepEqual(ids, ['animals', 'countries', 'fruits']);
   for (const c of content.categories) assert.ok(c.items.length >= 10, c.id);
 });
+
+test('no emoji is used by two different items anywhere in the pool', () => {
+  const seg = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+  const seen = new Map();
+  for (const cat of content.categories) {
+    for (const it of cat.items) {
+      for (const { segment } of seg.segment(it.clue)) {
+        if (segment.trim() === '') continue;
+        const owner = seen.get(segment);
+        assert.ok(!owner || owner === it.id, `emoji ${segment} used by ${owner} and ${it.id}`);
+        seen.set(segment, it.id);
+      }
+    }
+  }
+});
