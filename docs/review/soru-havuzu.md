@@ -8,22 +8,22 @@ Toplam / Total: 57 öğe.
 
 | İpucu / Clue | English | Türkçe |
 |---|---|---|
-| 🐶🦴 | Dog | Köpek |
-| 🐱🐭 | Cat | Kedi |
-| 🐟🎣 | Fish | Balık |
-| 🐴🏇 | Horse | At |
-| 🐮🥛 | Cow | İnek |
-| 🐷🛁 | Pig | Domuz |
-| 🐑🧶 | Sheep | Koyun |
-| 🐔🥚 | Chicken | Tavuk |
-| 🐰🥕 | Rabbit | Tavşan |
-| 🦁👑 | Lion | Aslan |
-| 🐘🧳 | Elephant | Fil |
-| 🐵🙈 | Monkey | Maymun |
-| 🦉🌙 | Owl | Baykuş |
-| 🐸💧 | Frog | Kurbağa |
-| 🐧🧊 | Penguin | Penguen |
-| 🐬🏊 | Dolphin | Yunus |
+| 🦮👁️ | Dog | Köpek |
+| 🐱🧶 | Cat | Kedi |
+| 🐠🫧 | Fish | Balık |
+| 🐎🏁 | Horse | At |
+| 🐮🧈 | Cow | İnek |
+| 🐷💰 | Pig | Domuz |
+| 😴🐑 | Sheep | Koyun |
+| 🥚❓ | Chicken | Tavuk |
+| 🐇🎩 | Rabbit | Tavşan |
+| 🦁🌍 | Lion | Aslan |
+| 🐘🧠 | Elephant | Fil |
+| 🙊🎪 | Monkey | Maymun |
+| 📚🦉 | Owl | Baykuş |
+| 🐸🤴 | Frog | Kurbağa |
+| 🐧👔 | Penguin | Penguen |
+| 🐬📡 | Dolphin | Yunus |
 
 ## Ülkeler / Countries (26)
 
