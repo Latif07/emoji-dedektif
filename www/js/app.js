@@ -6,6 +6,7 @@ import { flagCodeOf, flagImageName } from './flags.js';
 
 const $ = id => document.getElementById(id);
 const RECENT_LIMIT = 3;
+const ROUNDS_PER_SESSION = 10;
 const state = {
   lang: 'tr',
   content: null,
@@ -14,6 +15,7 @@ const state = {
   hintsUsed: 0,
   answered: false,
   sessionScore: 0,
+  roundsDone: 0,
   recent: [],
 };
 const progress = createProgress();
@@ -83,6 +85,7 @@ function updateScoreLine() {
 function startCategory(id) {
   state.category = state.content.categories.find(c => c.id === id);
   state.sessionScore = 0;
+  state.roundsDone = 0;
   state.recent = [];
   newRound();
   show('game');
@@ -104,8 +107,11 @@ function choose(index) {
   buttons[state.round.correctIndex].classList.add('correct');
   if (!correct) buttons[index].classList.add('wrong');
   state.sessionScore += points;
+  state.roundsDone += 1;
   const data = progress.load();
   if (correct) data.stars += 1;
+  const prevBest = data.bestScore[state.category.id] ?? 0;
+  data.bestScore[state.category.id] = Math.max(prevBest, state.sessionScore);
   progress.save(data);
   if (correct) {
     $('feedback').textContent = `🎉 ${t(state.lang, 'correct')}`;
@@ -127,6 +133,19 @@ function useHint() {
   $('hint-btn').disabled = true;
 }
 
+function nextRound() {
+  if (state.roundsDone >= ROUNDS_PER_SESSION) showEnd();
+  else newRound();
+}
+
+function showEnd() {
+  $('end-title').textContent = t(state.lang, 'session_done');
+  $('end-score').textContent = `🏅 ${state.sessionScore} · ⭐ ${progress.load().stars}`;
+  $('end-again').textContent = t(state.lang, 'play_again');
+  $('end-menu').textContent = t(state.lang, 'menu');
+  show('end');
+}
+
 function leaveGame() {
   const data = progress.load();
   const prev = data.bestScore[state.category.id] ?? 0;
@@ -145,7 +164,9 @@ async function init() {
     renderMenu();
   });
   $('hint-btn').addEventListener('click', useHint);
-  $('next-btn').addEventListener('click', newRound);
+  $('next-btn').addEventListener('click', nextRound);
+  $('end-again').addEventListener('click', () => startCategory(state.category.id));
+  $('end-menu').addEventListener('click', leaveGame);
   $('back-btn').addEventListener('click', leaveGame);
   renderMenu();
 }
@@ -155,7 +176,7 @@ function wireBackButton() {
   const App = globalThis.Capacitor?.Plugins?.App;
   if (!App) return;
   App.addListener('backButton', () => {
-    if ($('game').classList.contains('active')) leaveGame();
+    if ($('game').classList.contains('active') || $('end').classList.contains('active')) leaveGame();
     else App.exitApp();
   });
 }
