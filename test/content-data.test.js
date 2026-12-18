@@ -9,9 +9,9 @@ test('shipped content is valid', () => {
   assert.deepEqual(validateContent(content), []);
 });
 
-test('has animals, countries and fruits with at least 10 items each', () => {
+test('has six categories with at least 10 items each', () => {
   const ids = content.categories.map(c => c.id).sort();
-  assert.deepEqual(ids, ['animals', 'countries', 'fruits']);
+  assert.deepEqual(ids, ['animals', 'countries', 'food', 'fruits', 'sports', 'vehicles']);
   for (const c of content.categories) assert.ok(c.items.length >= 10, c.id);
 });
 
@@ -48,13 +48,18 @@ test('confusable references point to existing items', () => {
   }
 });
 
-test('animal and fruit clues never show the answer emoji itself', () => {
-  const banned = new Set(['🐶','🐕','🦮','🐱','🐈','🐠','🐟','🐎','🐴','🐮','🐄','🐷','🐖','🐑','🐏','🐔','🐓','🐇','🐰','🦁','🐘','🐒','🐵','🙊','🦉','🦆','🐸','🐧','🐬','🐳','🐋','🍎','🍏','🍌','🍇','🍓','🍉','🍊','🍋','🍒','🍍','🍑','🍐','🥝','🥭','🥥','🫐','🍑','🍅']);
-  for (const id of ['animals','fruits']) {
+test('clues never show the answer emoji itself, per category', () => {
+  const banned = {
+    animals: ['🐶','🐕','🦮','🐱','🐈','🐠','🐟','🐎','🐴','🐮','🐄','🐷','🐖','🐑','🐏','🐔','🐓','🐇','🐰','🦁','🐘','🐒','🐵','🙊','🦉','🦆','🐸','🐧','🐬','🐳','🐋'],
+    fruits: ['🍎','🍏','🍌','🍇','🍓','🍉','🍊','🍋','🍒','🍍','🍑','🍐','🥝','🥭','🥥','🫐'],
+    food: ['🍕','🍔','🍦','🍨','🍫','🥚','🍚','🍲','🍰','🎂','🍯','🍿'],
+    sports: ['⚽','🏀','🏊','🏃','🎿','🚴','🥊','🏐','🤸','⛳'],
+    vehicles: ['🚗','🚌','🚆','✈️','🛫','⛵','🚲','🚁','🚀','🚢','🚜'],
+  };
+  for (const [id, set] of Object.entries(banned)) {
     const cat = content.categories.find(c => c.id === id);
     for (const it of cat.items) {
-      const chars = [...it.clue];
-      for (const ch of chars) assert.ok(!banned.has(ch), `${it.id} clue shows ${ch}`);
+      for (const ch of [...it.clue]) assert.ok(!set.includes(ch), `${it.id} clue shows ${ch}`);
     }
   }
 });

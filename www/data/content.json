@@ -710,6 +710,381 @@
           }
         }
       ]
+    },
+    {
+      "id": "food",
+      "items": [
+        {
+          "id": "pizza",
+          "clue": "🍄⭕",
+          "answers": {
+            "en": "Pizza",
+            "tr": "Pizza"
+          },
+          "why": {
+            "en": "Pizza is baked with melted cheese on top.",
+            "tr": "Pizza, üstünde eritilmiş peynirle fırınlanır."
+          }
+        },
+        {
+          "id": "hamburger",
+          "clue": "🍞🥬",
+          "answers": {
+            "en": "Hamburger",
+            "tr": "Hamburger"
+          },
+          "why": {
+            "en": "A burger is a patty between two buns.",
+            "tr": "Hamburger, iki ekmek arasında köfte içerir."
+          }
+        },
+        {
+          "id": "ice-cream",
+          "clue": "🥄🥶",
+          "answers": {
+            "en": "Ice cream",
+            "tr": "Dondurma"
+          },
+          "why": {
+            "en": "It is a cold, sweet treat eaten with a spoon.",
+            "tr": "Soğuk ve tatlı bir ikram, kaşıkla yenir."
+          }
+        },
+        {
+          "id": "chocolate",
+          "clue": "🟤🍬",
+          "answers": {
+            "en": "Chocolate",
+            "tr": "Çikolata"
+          },
+          "why": {
+            "en": "It is made from cacao beans that grow on trees.",
+            "tr": "Kakao çekirdeklerinden yapılır; kakao bir ağaçta yetişir."
+          }
+        },
+        {
+          "id": "bread",
+          "clue": "🫓🔥",
+          "answers": {
+            "en": "Bread",
+            "tr": "Ekmek"
+          },
+          "why": {
+            "en": "Bread is baked in an oven from flour.",
+            "tr": "Ekmek, undan yapılıp fırında pişirilir."
+          }
+        },
+        {
+          "id": "egg",
+          "clue": "🐣🍳",
+          "answers": {
+            "en": "Egg",
+            "tr": "Yumurta"
+          },
+          "why": {
+            "en": "A chick comes out of it, and it can be fried.",
+            "tr": "Civciv ondan çıkar; tavada da pişirilir."
+          }
+        },
+        {
+          "id": "rice",
+          "clue": "🥦💧",
+          "answers": {
+            "en": "Rice",
+            "tr": "Pirinç"
+          },
+          "why": {
+            "en": "It grows in flooded fields and is cooked in water.",
+            "tr": "Sulu tarlalarda yetişir ve suda pişirilir."
+          }
+        },
+        {
+          "id": "soup",
+          "clue": "🥣🌡️",
+          "answers": {
+            "en": "Soup",
+            "tr": "Çorba"
+          },
+          "why": {
+            "en": "It is a warm liquid food eaten from a bowl.",
+            "tr": "Kaseden yenen sıcak bir sıvı yemektir."
+          }
+        },
+        {
+          "id": "cake",
+          "clue": "🎈🎉",
+          "answers": {
+            "en": "Cake",
+            "tr": "Pasta"
+          },
+          "why": {
+            "en": "It is a sweet treat often served at birthdays.",
+            "tr": "Doğum günlerinde sıkça servis edilen tatlıdır."
+          }
+        },
+        {
+          "id": "honey",
+          "clue": "🐝🌼",
+          "answers": {
+            "en": "Honey",
+            "tr": "Bal"
+          },
+          "why": {
+            "en": "Bees make it from flower nectar.",
+            "tr": "Arılar çiçek nektarından yapar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sports",
+      "items": [
+        {
+          "id": "football",
+          "clue": "🥅🏟️",
+          "answers": {
+            "en": "Football",
+            "tr": "Futbol"
+          },
+          "why": {
+            "en": "Players try to score goals into the net.",
+            "tr": "Oyuncular kaleye gol atmaya çalışır."
+          }
+        },
+        {
+          "id": "basketball",
+          "clue": "🎳🏆",
+          "answers": {
+            "en": "Basketball",
+            "tr": "Basketbol"
+          },
+          "why": {
+            "en": "Players shoot the ball through a hoop.",
+            "tr": "Oyuncular topu potaya atar."
+          }
+        },
+        {
+          "id": "swimming",
+          "clue": "🥽🏅",
+          "answers": {
+            "en": "Swimming",
+            "tr": "Yüzme"
+          },
+          "why": {
+            "en": "Swimmers race in the pool wearing goggles.",
+            "tr": "Yüzücüler havuzda gözlük takarak yarışır."
+          }
+        },
+        {
+          "id": "running",
+          "clue": "👟⏱️",
+          "answers": {
+            "en": "Running",
+            "tr": "Koşu"
+          },
+          "why": {
+            "en": "Runners race against the clock.",
+            "tr": "Koşucular saate karşı yarışır."
+          }
+        },
+        {
+          "id": "skiing",
+          "clue": "🧤⛄",
+          "answers": {
+            "en": "Skiing",
+            "tr": "Kayak"
+          },
+          "why": {
+            "en": "It is done on snowy mountain slopes.",
+            "tr": "Karlı dağ yamaçlarında yapılır."
+          }
+        },
+        {
+          "id": "cycling",
+          "clue": "🌄🌬️",
+          "answers": {
+            "en": "Cycling",
+            "tr": "Bisiklet sporu"
+          },
+          "why": {
+            "en": "Riders race on two wheels, sometimes uphill.",
+            "tr": "Sporcular iki tekerlekle, bazen yokuş yukarı yarışır."
+          }
+        },
+        {
+          "id": "boxing",
+          "clue": "🥋🥇",
+          "answers": {
+            "en": "Boxing",
+            "tr": "Boks"
+          },
+          "why": {
+            "en": "Two fighters wear gloves and punch in a ring.",
+            "tr": "İki sporcu eldiven takıp ringde yumruk atar."
+          }
+        },
+        {
+          "id": "volleyball",
+          "clue": "🌐🙌",
+          "answers": {
+            "en": "Volleyball",
+            "tr": "Voleybol"
+          },
+          "why": {
+            "en": "A ball is hit over a net with the hands.",
+            "tr": "Top, ağın üzerinden ellerle vurularak geçirilir."
+          }
+        },
+        {
+          "id": "gymnastics",
+          "clue": "🎀🪵",
+          "answers": {
+            "en": "Gymnastics",
+            "tr": "Jimnastik"
+          },
+          "why": {
+            "en": "Athletes balance on a beam and twirl a ribbon.",
+            "tr": "Sporcular denge tahtasında durur, kurdele çevirir."
+          }
+        },
+        {
+          "id": "golf",
+          "clue": "🪴🎯",
+          "answers": {
+            "en": "Golf",
+            "tr": "Golf"
+          },
+          "why": {
+            "en": "A small ball is hit into a hole on the green.",
+            "tr": "Küçük top, yeşilde bir deliğe vurulur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vehicles",
+      "items": [
+        {
+          "id": "car",
+          "clue": "🔑🛣️",
+          "answers": {
+            "en": "Car",
+            "tr": "Araba"
+          },
+          "why": {
+            "en": "You need a key to start it and drive it on the road.",
+            "tr": "Çalıştırmak için anahtar gerekir, yolda sürülür."
+          }
+        },
+        {
+          "id": "bus",
+          "clue": "🎒🏫",
+          "answers": {
+            "en": "Bus",
+            "tr": "Otobüs"
+          },
+          "why": {
+            "en": "Students often ride it to school.",
+            "tr": "Öğrenciler okula sık sık bununla gider."
+          }
+        },
+        {
+          "id": "train",
+          "clue": "🛤️🎫",
+          "answers": {
+            "en": "Train",
+            "tr": "Tren"
+          },
+          "why": {
+            "en": "It runs on tracks, and you buy a ticket for it.",
+            "tr": "Raylar üzerinde gider, bileti alınır."
+          }
+        },
+        {
+          "id": "airplane",
+          "clue": "🧳☁️",
+          "answers": {
+            "en": "Airplane",
+            "tr": "Uçak"
+          },
+          "why": {
+            "en": "You pack a suitcase and fly through the clouds.",
+            "tr": "Bavul hazırlanır, bulutların üstünde uçulur."
+          }
+        },
+        {
+          "id": "boat",
+          "clue": "⚓🧭",
+          "answers": {
+            "en": "Boat",
+            "tr": "Tekne"
+          },
+          "why": {
+            "en": "A sailor uses an anchor and a compass at sea.",
+            "tr": "Denizci denizde çapa ve pusula kullanır."
+          }
+        },
+        {
+          "id": "bicycle",
+          "clue": "🛞🔔",
+          "answers": {
+            "en": "Bicycle",
+            "tr": "Bisiklet"
+          },
+          "why": {
+            "en": "It has two wheels and a bell to warn people.",
+            "tr": "İki tekerleği vardır, insanları uyarmak için zili olur."
+          }
+        },
+        {
+          "id": "helicopter",
+          "clue": "🌀🏥",
+          "answers": {
+            "en": "Helicopter",
+            "tr": "Helikopter"
+          },
+          "why": {
+            "en": "Its blades spin and it can land on a hospital roof.",
+            "tr": "Pervaneleri döner, hastane çatısına inebilir."
+          }
+        },
+        {
+          "id": "rocket",
+          "clue": "🌕🛰️",
+          "answers": {
+            "en": "Rocket",
+            "tr": "Roket"
+          },
+          "why": {
+            "en": "It flies to the moon and carries satellites.",
+            "tr": "Aya uçar ve uyduları taşır."
+          }
+        },
+        {
+          "id": "submarine",
+          "clue": "🔦🦑",
+          "answers": {
+            "en": "Submarine",
+            "tr": "Denizaltı"
+          },
+          "why": {
+            "en": "It goes deep under the sea with a light on.",
+            "tr": "Denizin derinliklerine ışıkla dalar."
+          }
+        },
+        {
+          "id": "tractor",
+          "clue": "🌽🐮",
+          "answers": {
+            "en": "Tractor",
+            "tr": "Traktör"
+          },
+          "why": {
+            "en": "Farmers use it to plough fields.",
+            "tr": "Çiftçiler tarlayı sürmek için kullanır."
+          }
+        }
+      ]
     }
   ]
 }

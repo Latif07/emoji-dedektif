@@ -1,7 +1,7 @@
 # Soru havuzu / Question pool
 
-Her öğenin ipucu emojileri başka hiçbir öğede kullanılmıyor. Hayvan ve meyve ipuçlarında cevabın kendi emojisi yer almaz. / Each clue uses emojis that no other item uses; animal and fruit clues never show the answer emoji.
-Toplam / Total: 57 öğe.
+Her öğenin ipucu emojileri başka hiçbir öğede kullanılmıyor. Hayvan, meyve, yiyecek, spor ve taşıt ipuçlarında cevabın kendi emojisi yer almaz. / Each clue uses emojis no other item uses; animal, fruit, food, sports and vehicle clues never show the answer emoji.
+Toplam / Total: 87 öğe.
 
 
 ## Hayvanlar / Animals (16)
@@ -75,4 +75,49 @@ Toplam / Total: 57 öğe.
 | 🌞🎁 | Mango | Mango | Mango güneşte olgunlaşır. |
 | 🧴🌺 | Coconut | Hindistan cevizi | Hindistan cevizi kokulu güneş kremi. |
 | 🔵🧁 | Blueberry | Yaban mersini | Muffin’lerde kullanılan küçük mavi meyve. |
+
+## Yiyecekler / Food (10)
+
+| İpucu / Clue | English | Türkçe | Açıklama (TR) |
+|---|---|---|---|
+| 🍄⭕ | Pizza | Pizza | Pizza, üstünde eritilmiş peynirle fırınlanır. |
+| 🍞🥬 | Hamburger | Hamburger | Hamburger, iki ekmek arasında köfte içerir. |
+| 🥄🥶 | Ice cream | Dondurma | Soğuk ve tatlı bir ikram, kaşıkla yenir. |
+| 🟤🍬 | Chocolate | Çikolata | Kakao çekirdeklerinden yapılır; kakao bir ağaçta yetişir. |
+| 🫓🔥 | Bread | Ekmek | Ekmek, undan yapılıp fırında pişirilir. |
+| 🐣🍳 | Egg | Yumurta | Civciv ondan çıkar; tavada da pişirilir. |
+| 🥦💧 | Rice | Pirinç | Sulu tarlalarda yetişir ve suda pişirilir. |
+| 🥣🌡️ | Soup | Çorba | Kaseden yenen sıcak bir sıvı yemektir. |
+| 🎈🎉 | Cake | Pasta | Doğum günlerinde sıkça servis edilen tatlıdır. |
+| 🐝🌼 | Honey | Bal | Arılar çiçek nektarından yapar. |
+
+## Sporlar / Sports (10)
+
+| İpucu / Clue | English | Türkçe | Açıklama (TR) |
+|---|---|---|---|
+| 🥅🏟️ | Football | Futbol | Oyuncular kaleye gol atmaya çalışır. |
+| 🎳🏆 | Basketball | Basketbol | Oyuncular topu potaya atar. |
+| 🥽🏅 | Swimming | Yüzme | Yüzücüler havuzda gözlük takarak yarışır. |
+| 👟⏱️ | Running | Koşu | Koşucular saate karşı yarışır. |
+| 🧤⛄ | Skiing | Kayak | Karlı dağ yamaçlarında yapılır. |
+| 🌄🌬️ | Cycling | Bisiklet sporu | Sporcular iki tekerlekle, bazen yokuş yukarı yarışır. |
+| 🥋🥇 | Boxing | Boks | İki sporcu eldiven takıp ringde yumruk atar. |
+| 🌐🙌 | Volleyball | Voleybol | Top, ağın üzerinden ellerle vurularak geçirilir. |
+| 🎀🪵 | Gymnastics | Jimnastik | Sporcular denge tahtasında durur, kurdele çevirir. |
+| 🪴🎯 | Golf | Golf | Küçük top, yeşilde bir deliğe vurulur. |
+
+## Taşıtlar / Vehicles (10)
+
+| İpucu / Clue | English | Türkçe | Açıklama (TR) |
+|---|---|---|---|
+| 🔑🛣️ | Car | Araba | Çalıştırmak için anahtar gerekir, yolda sürülür. |
+| 🎒🏫 | Bus | Otobüs | Öğrenciler okula sık sık bununla gider. |
+| 🛤️🎫 | Train | Tren | Raylar üzerinde gider, bileti alınır. |
+| 🧳☁️ | Airplane | Uçak | Bavul hazırlanır, bulutların üstünde uçulur. |
+| ⚓🧭 | Boat | Tekne | Denizci denizde çapa ve pusula kullanır. |
+| 🛞🔔 | Bicycle | Bisiklet | İki tekerleği vardır, insanları uyarmak için zili olur. |
+| 🌀🏥 | Helicopter | Helikopter | Pervaneleri döner, hastane çatısına inebilir. |
+| 🌕🛰️ | Rocket | Roket | Aya uçar ve uyduları taşır. |
+| 🔦🦑 | Submarine | Denizaltı | Denizin derinliklerine ışıkla dalar. |
+| 🌽🐮 | Tractor | Traktör | Çiftçiler tarlayı sürmek için kullanır. |
 
