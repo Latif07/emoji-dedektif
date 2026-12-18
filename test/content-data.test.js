@@ -47,3 +47,14 @@ test('confusable references point to existing items', () => {
     }
   }
 });
+
+test('animal and fruit clues never show the answer emoji itself', () => {
+  const banned = new Set(['🐶','🐕','🦮','🐱','🐈','🐠','🐟','🐎','🐴','🐮','🐄','🐷','🐖','🐑','🐏','🐔','🐓','🐇','🐰','🦁','🐘','🐒','🐵','🙊','🦉','🦆','🐸','🐧','🐬','🐳','🐋','🍎','🍏','🍌','🍇','🍓','🍉','🍊','🍋','🍒','🍍','🍑','🍐','🥝','🥭','🥥','🫐','🍑','🍅']);
+  for (const id of ['animals','fruits']) {
+    const cat = content.categories.find(c => c.id === id);
+    for (const it of cat.items) {
+      const chars = [...it.clue];
+      for (const ch of chars) assert.ok(!banned.has(ch), `${it.id} clue shows ${ch}`);
+    }
+  }
+});

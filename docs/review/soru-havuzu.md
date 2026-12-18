@@ -1,6 +1,6 @@
 # Soru havuzu / Question pool
 
-Her öğenin ipucu emojileri başka hiçbir öğede kullanılmıyor. / Each clue uses emojis that no other item uses.
+Her öğenin ipucu emojileri başka hiçbir öğede kullanılmıyor. Hayvan ve meyve ipuçlarında cevabın kendi emojisi yer almaz. / Each clue uses emojis that no other item uses; animal and fruit clues never show the answer emoji.
 Toplam / Total: 57 öğe.
 
 
@@ -8,22 +8,22 @@ Toplam / Total: 57 öğe.
 
 | İpucu / Clue | English | Türkçe | Açıklama (TR) |
 |---|---|---|---|
-| 🐶🦴 | Dog | Köpek | Köpekler kemiği sever. |
-| 🐱🧶 | Cat | Kedi | Kediler iple oynamayı sever. |
-| 🐠🐚 | Fish | Balık | Balık deniz tabanında kabuklarla yüzer. |
-| 🐎🏁 | Horse | At | Atlar bitiş çizgisine koşar. |
-| 🐮🧈 | Cow | İnek | İnekler süt verir, tereyağı sütten yapılır. |
-| 🐷💰 | Pig | Domuz | Kumbara genellikle domuz şeklindedir. |
-| 😴🐑 | Sheep | Koyun | İnsanlar uyumak için koyun sayar. |
+| 🦴🎾 | Dog | Köpek | Köpekler kemiği sever. |
+| 🧶🛋️ | Cat | Kedi | Kediler iple oynamayı sever. |
+| 🎣🐚 | Fish | Balık | Balık deniz tabanında kabuklarla yüzer. |
+| 🥕🏁 | Horse | At | Atlar bitiş çizgisine koşar. |
+| 🥛🧈 | Cow | İnek | İnekler süt verir, tereyağı sütten yapılır. |
+| 💰🍖 | Pig | Domuz | Kumbara genellikle domuz şeklindedir. |
+| 😴🌙 | Sheep | Koyun | İnsanlar uyumak için koyun sayar. |
 | 🥚❓ | Chicken | Tavuk | Tavuk mu yumurta mı önce geldi? |
-| 🐇🎩 | Rabbit | Tavşan | Sihirbazlar şapkadan tavşan çıkarır. |
-| 🦁🌍 | Lion | Aslan | Aslan savanın kralıdır. |
-| 🐘🧠 | Elephant | Fil | Filler hafızalarıyla ünlüdür. |
-| 🙊🎪 | Monkey | Maymun | Maymunlar sirklerde gösteri yapar. |
-| 📚🦉 | Owl | Baykuş | Baykuş bilgeliğin simgesidir. |
-| 🐸🤴 | Frog | Kurbağa | Kurbağa prens ünlü bir masaldır. |
-| 🐧👔 | Penguin | Penguen | Penguenler smokin giymiş gibi görünür. |
-| 🐬📡 | Dolphin | Yunus | Yunuslar sonarla yön bulur. |
+| 🎩✨ | Rabbit | Tavşan | Sihirbazlar şapkadan tavşan çıkarır. |
+| 👑🌍 | Lion | Aslan | Aslan savanın kralıdır. |
+| 🧠📸 | Elephant | Fil | Filler hafızalarıyla ünlüdür. |
+| 🎪🥜 | Monkey | Maymun | Maymunlar sirklerde gösteri yapar. |
+| 📚🕯️ | Owl | Baykuş | Baykuş bilgeliğin simgesidir. |
+| 🦟🤴 | Frog | Kurbağa | Kurbağa prens ünlü bir masaldır. |
+| 🧊👔 | Penguin | Penguen | Penguenler smokin giymiş gibi görünür. |
+| 📡🏊 | Dolphin | Yunus | Yunuslar sonarla yön bulur. |
 
 ## Ülkeler / Countries (26)
 
@@ -60,19 +60,19 @@ Toplam / Total: 57 öğe.
 
 | İpucu / Clue | English | Türkçe | Açıklama (TR) |
 |---|---|---|---|
-| 🍎🌳 | Apple | Elma | Elmalar ağaçta yetişir. |
-| 🍌🐒 | Banana | Muz | Maymunlar muzu sever. |
-| 🍇🍷 | Grape | Üzüm | Üzümden şarap yapılır. |
-| 🍓🍰 | Strawberry | Çilek | Çilekli pasta! |
-| 🍉🏖️ | Watermelon | Karpuz | Yaz plajlarının atıştırmalığı. |
-| 🍊🥤 | Orange | Portakal | Portakal suyu! |
-| 🍋🍸 | Lemon | Limon | Limon kokteyllerde kullanılır. |
-| 🍒🍨 | Cherry | Kiraz | Kiraz dondurmayla birlikte yenir. |
-| 🍍🏝️ | Pineapple | Ananas | Ananas tropikal adalarda yetişir. |
-| 🍑☀️ | Peach | Şeftali | Şeftali sıcak ve güneşli bir meyvedir. |
-| 🍐🧃 | Pear | Armut | Kutuda armut suyu. |
-| 🥝🐦 | Kiwi | Kivi | Kivi, Yeni Zelanda’da bir kuş adıdır. |
-| 🥭🌞 | Mango | Mango | Mango güneşte olgunlaşır. |
-| 🥥🧴 | Coconut | Hindistan cevizi | Hindistan cevizi kokulu güneş kremi. |
+| 🌳💡 | Apple | Elma | Elmalar ağaçta yetişir. |
+| 🟡🍦 | Banana | Muz | Maymunlar muzu sever. |
+| 🍾🍷 | Grape | Üzüm | Üzümden şarap yapılır. |
+| 🍰🟥 | Strawberry | Çilek | Çilekli pasta! |
+| 🏖️🕶️ | Watermelon | Karpuz | Yaz plajlarının atıştırmalığı. |
+| 🥤🟠 | Orange | Portakal | Portakal suyu! |
+| 🍸🧂 | Lemon | Limon | Limon kokteyllerde kullanılır. |
+| 🍨❤️ | Cherry | Kiraz | Kiraz dondurmayla birlikte yenir. |
+| 🏝️🍹 | Pineapple | Ananas | Ananas tropikal adalarda yetişir. |
+| 🍯🌅 | Peach | Şeftali | Şeftali sıcak ve güneşli bir meyvedir. |
+| 🧃🍼 | Pear | Armut | Kutuda armut suyu. |
+| 🟢🏉 | Kiwi | Kivi | Kivi, Yeni Zelanda’da bir kuş adıdır. |
+| 🌞🎁 | Mango | Mango | Mango güneşte olgunlaşır. |
+| 🧴🌺 | Coconut | Hindistan cevizi | Hindistan cevizi kokulu güneş kremi. |
 | 🔵🧁 | Blueberry | Yaban mersini | Muffin’lerde kullanılan küçük mavi meyve. |
 
