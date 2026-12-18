@@ -5,7 +5,7 @@
       "items": [
         {
           "id": "dog",
-          "clue": "🐶🦴",
+          "clue": "🦴🎾",
           "answers": {
             "en": "Dog",
             "tr": "Köpek"
@@ -17,7 +17,7 @@
         },
         {
           "id": "cat",
-          "clue": "🐱🧶",
+          "clue": "🧶🛋️",
           "answers": {
             "en": "Cat",
             "tr": "Kedi"
@@ -29,7 +29,7 @@
         },
         {
           "id": "fish",
-          "clue": "🐠🐚",
+          "clue": "🎣🐚",
           "answers": {
             "en": "Fish",
             "tr": "Balık"
@@ -41,7 +41,7 @@
         },
         {
           "id": "horse",
-          "clue": "🐎🏁",
+          "clue": "🥕🏁",
           "answers": {
             "en": "Horse",
             "tr": "At"
@@ -53,7 +53,7 @@
         },
         {
           "id": "cow",
-          "clue": "🐮🧈",
+          "clue": "🥛🧈",
           "answers": {
             "en": "Cow",
             "tr": "İnek"
@@ -65,7 +65,7 @@
         },
         {
           "id": "pig",
-          "clue": "🐷💰",
+          "clue": "💰🍖",
           "answers": {
             "en": "Pig",
             "tr": "Domuz"
@@ -77,7 +77,7 @@
         },
         {
           "id": "sheep",
-          "clue": "😴🐑",
+          "clue": "😴🌙",
           "answers": {
             "en": "Sheep",
             "tr": "Koyun"
@@ -101,7 +101,7 @@
         },
         {
           "id": "rabbit",
-          "clue": "🐇🎩",
+          "clue": "🎩✨",
           "answers": {
             "en": "Rabbit",
             "tr": "Tavşan"
@@ -113,7 +113,7 @@
         },
         {
           "id": "lion",
-          "clue": "🦁🌍",
+          "clue": "👑🌍",
           "answers": {
             "en": "Lion",
             "tr": "Aslan"
@@ -125,7 +125,7 @@
         },
         {
           "id": "elephant",
-          "clue": "🐘🧠",
+          "clue": "🧠📸",
           "answers": {
             "en": "Elephant",
             "tr": "Fil"
@@ -137,7 +137,7 @@
         },
         {
           "id": "monkey",
-          "clue": "🙊🎪",
+          "clue": "🎪🥜",
           "answers": {
             "en": "Monkey",
             "tr": "Maymun"
@@ -149,7 +149,7 @@
         },
         {
           "id": "owl",
-          "clue": "📚🦉",
+          "clue": "📚🕯️",
           "answers": {
             "en": "Owl",
             "tr": "Baykuş"
@@ -161,7 +161,7 @@
         },
         {
           "id": "frog",
-          "clue": "🐸🤴",
+          "clue": "🦟🤴",
           "answers": {
             "en": "Frog",
             "tr": "Kurbağa"
@@ -173,7 +173,7 @@
         },
         {
           "id": "penguin",
-          "clue": "🐧👔",
+          "clue": "🧊👔",
           "answers": {
             "en": "Penguin",
             "tr": "Penguen"
@@ -185,7 +185,7 @@
         },
         {
           "id": "dolphin",
-          "clue": "🐬📡",
+          "clue": "📡🏊",
           "answers": {
             "en": "Dolphin",
             "tr": "Yunus"
@@ -531,7 +531,7 @@
       "items": [
         {
           "id": "apple",
-          "clue": "🍎🌳",
+          "clue": "🌳💡",
           "answers": {
             "en": "Apple",
             "tr": "Elma"
@@ -543,7 +543,7 @@
         },
         {
           "id": "banana",
-          "clue": "🍌🐒",
+          "clue": "🟡🍦",
           "answers": {
             "en": "Banana",
             "tr": "Muz"
@@ -555,7 +555,7 @@
         },
         {
           "id": "grape",
-          "clue": "🍇🍷",
+          "clue": "🍾🍷",
           "answers": {
             "en": "Grape",
             "tr": "Üzüm"
@@ -567,7 +567,7 @@
         },
         {
           "id": "strawberry",
-          "clue": "🍓🍰",
+          "clue": "🍰🟥",
           "answers": {
             "en": "Strawberry",
             "tr": "Çilek"
@@ -579,7 +579,7 @@
         },
         {
           "id": "watermelon",
-          "clue": "🍉🏖️",
+          "clue": "🏖️🕶️",
           "answers": {
             "en": "Watermelon",
             "tr": "Karpuz"
@@ -591,7 +591,7 @@
         },
         {
           "id": "orange",
-          "clue": "🍊🥤",
+          "clue": "🥤🟠",
           "answers": {
             "en": "Orange",
             "tr": "Portakal"
@@ -603,7 +603,7 @@
         },
         {
           "id": "lemon",
-          "clue": "🍋🍸",
+          "clue": "🍸🧂",
           "answers": {
             "en": "Lemon",
             "tr": "Limon"
@@ -615,7 +615,7 @@
         },
         {
           "id": "cherry",
-          "clue": "🍒🍨",
+          "clue": "🍨❤️",
           "answers": {
             "en": "Cherry",
             "tr": "Kiraz"
@@ -627,7 +627,7 @@
         },
         {
           "id": "pineapple",
-          "clue": "🍍🏝️",
+          "clue": "🏝️🍹",
           "answers": {
             "en": "Pineapple",
             "tr": "Ananas"
@@ -639,7 +639,7 @@
         },
         {
           "id": "peach",
-          "clue": "🍑☀️",
+          "clue": "🍯🌅",
           "answers": {
             "en": "Peach",
             "tr": "Şeftali"
@@ -651,7 +651,7 @@
         },
         {
           "id": "pear",
-          "clue": "🍐🧃",
+          "clue": "🧃🍼",
           "answers": {
             "en": "Pear",
             "tr": "Armut"
@@ -663,7 +663,7 @@
         },
         {
           "id": "kiwi",
-          "clue": "🥝🐦",
+          "clue": "🟢🏉",
           "answers": {
             "en": "Kiwi",
             "tr": "Kivi"
@@ -675,7 +675,7 @@
         },
         {
           "id": "mango",
-          "clue": "🥭🌞",
+          "clue": "🌞🎁",
           "answers": {
             "en": "Mango",
             "tr": "Mango"
@@ -687,7 +687,7 @@
         },
         {
           "id": "coconut",
-          "clue": "🥥🧴",
+          "clue": "🧴🌺",
           "answers": {
             "en": "Coconut",
             "tr": "Hindistan cevizi"
