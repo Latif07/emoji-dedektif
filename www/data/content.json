@@ -1085,6 +1085,256 @@
           }
         }
       ]
+    },
+    {
+      "id": "cities",
+      "items": [
+        {
+          "id": "london",
+          "clue": "💂🎡🚕",
+          "answers": {
+            "en": "London",
+            "tr": "Londra"
+          },
+          "why": {
+            "en": "Guards, the London Eye and black taxis.",
+            "tr": "Muhafızlar, Londra Gözü ve siyah taksiler."
+          }
+        },
+        {
+          "id": "paris",
+          "clue": "🥐🎨🌹",
+          "answers": {
+            "en": "Paris",
+            "tr": "Paris"
+          },
+          "why": {
+            "en": "Croissants, painters and roses are all linked to this city.",
+            "tr": "Kruvasan, ressamlar ve güller bu şehirle ilişkilidir."
+          }
+        },
+        {
+          "id": "new-york",
+          "clue": "🗽🥯🦅",
+          "answers": {
+            "en": "New York",
+            "tr": "New York"
+          },
+          "why": {
+            "en": "The Statue of Liberty and the Big Apple nickname.",
+            "tr": "Özgürlük Anıtı ve \"Büyük Elma\" lakabı."
+          }
+        },
+        {
+          "id": "tokyo",
+          "clue": "🍣⛩️🎌",
+          "answers": {
+            "en": "Tokyo",
+            "tr": "Tokyo"
+          },
+          "why": {
+            "en": "Sushi, a red torii gate and Japanese flags.",
+            "tr": "Suşi, kırmızı torii kapısı ve Japon bayrakları."
+          }
+        },
+        {
+          "id": "istanbul",
+          "clue": "🧿🌉⛴️",
+          "answers": {
+            "en": "Istanbul",
+            "tr": "İstanbul"
+          },
+          "why": {
+            "en": "This city sits on two continents, joined by bridges and ferries.",
+            "tr": "Bu şehir iki kıtada yer alır; köprüler ve vapurlarla bağlanır."
+          }
+        },
+        {
+          "id": "rome",
+          "clue": "⛲🛵🗡️",
+          "answers": {
+            "en": "Rome",
+            "tr": "Roma"
+          },
+          "why": {
+            "en": "The Colosseum, the Trevi Fountain and scooters in the streets.",
+            "tr": "Kolezyum, Trevi Çeşmesi ve sokaklardaki scooter'lar."
+          }
+        },
+        {
+          "id": "dubai",
+          "clue": "🏗️💎🛥️",
+          "answers": {
+            "en": "Dubai",
+            "tr": "Dubai"
+          },
+          "why": {
+            "en": "Very tall buildings, luxury and yachts.",
+            "tr": "Çok yüksek binalar, lüks ve yatlar."
+          }
+        },
+        {
+          "id": "sydney",
+          "clue": "🎭⛵🦈",
+          "answers": {
+            "en": "Sydney",
+            "tr": "Sidney"
+          },
+          "why": {
+            "en": "The opera house, sailing boats and sharks off the coast.",
+            "tr": "Opera binası, yelkenliler ve kıyıdaki köpekbalıkları."
+          }
+        },
+        {
+          "id": "moscow",
+          "clue": "🪆🧅🚀",
+          "answers": {
+            "en": "Moscow",
+            "tr": "Moskova"
+          },
+          "why": {
+            "en": "Nesting dolls, onion domes and the Soviet space programme.",
+            "tr": "Matryoşka bebekler, soğan kubbeler ve Sovyet uzay programı."
+          }
+        },
+        {
+          "id": "rio",
+          "clue": "🚠🎶🦜",
+          "answers": {
+            "en": "Rio de Janeiro",
+            "tr": "Rio de Janeiro"
+          },
+          "why": {
+            "en": "A cable car up the mountain, samba music and colourful parrots.",
+            "tr": "Dağa çıkan teleferik, samba müziği ve renkli papağanlar."
+          }
+        }
+      ]
+    },
+    {
+      "id": "holidays",
+      "items": [
+        {
+          "id": "christmas",
+          "clue": "🎄🧦⭐",
+          "answers": {
+            "en": "Christmas",
+            "tr": "Noel"
+          },
+          "why": {
+            "en": "A tree, a stocking and a star on top.",
+            "tr": "Ağaç, çorap ve tepedeki yıldız."
+          }
+        },
+        {
+          "id": "halloween",
+          "clue": "👻🕷️🍂",
+          "answers": {
+            "en": "Halloween",
+            "tr": "Cadılar Bayramı"
+          },
+          "why": {
+            "en": "Ghosts and spiders on an autumn night.",
+            "tr": "Sonbahar gecesinde hayaletler ve örümcekler."
+          }
+        },
+        {
+          "id": "new-year",
+          "clue": "🎆🥂🕛",
+          "answers": {
+            "en": "New Year",
+            "tr": "Yılbaşı"
+          },
+          "why": {
+            "en": "Fireworks, a toast and the clock striking midnight.",
+            "tr": "Havai fişekler, kadeh kaldırma ve gece yarısı saati."
+          }
+        },
+        {
+          "id": "valentines",
+          "clue": "💌🥀💘",
+          "answers": {
+            "en": "Valentine's Day",
+            "tr": "Sevgililer Günü"
+          },
+          "why": {
+            "en": "Love letters, roses and Cupid's arrow.",
+            "tr": "Aşk mektupları, güller ve Cupid'in oku."
+          }
+        },
+        {
+          "id": "birthday",
+          "clue": "🥳🎊🎵",
+          "answers": {
+            "en": "Birthday",
+            "tr": "Doğum günü"
+          },
+          "why": {
+            "en": "Party hats, streamers and a song sung for you.",
+            "tr": "Parti şapkaları, serpantinler ve sizin için söylenen şarkı."
+          }
+        },
+        {
+          "id": "mothers-day",
+          "clue": "💐🙏👩",
+          "answers": {
+            "en": "Mother's Day",
+            "tr": "Anneler Günü"
+          },
+          "why": {
+            "en": "Flowers and a thank-you to mum.",
+            "tr": "Çiçekler ve anneye teşekkür."
+          }
+        },
+        {
+          "id": "teachers-day",
+          "clue": "📐✏️🖍️",
+          "answers": {
+            "en": "Teacher's Day",
+            "tr": "Öğretmenler Günü"
+          },
+          "why": {
+            "en": "A school gift for the person who teaches you.",
+            "tr": "Sizi okutan kişiye okul hediyesi."
+          }
+        },
+        {
+          "id": "summer-holiday",
+          "clue": "🩴⛱️🚐",
+          "answers": {
+            "en": "Summer holiday",
+            "tr": "Yaz tatili"
+          },
+          "why": {
+            "en": "Flip-flops, a beach umbrella and holiday photos.",
+            "tr": "Terlik, plaj şemsiyesi ve tatil fotoğrafları."
+          }
+        },
+        {
+          "id": "wedding",
+          "clue": "💒💍👰",
+          "answers": {
+            "en": "Wedding",
+            "tr": "Düğün"
+          },
+          "why": {
+            "en": "A church, rings and a bride.",
+            "tr": "Kilise, yüzükler ve gelin."
+          }
+        },
+        {
+          "id": "picnic",
+          "clue": "🧺🥪🌻",
+          "answers": {
+            "en": "Picnic",
+            "tr": "Piknik"
+          },
+          "why": {
+            "en": "A basket of sandwiches out in the sunshine.",
+            "tr": "Güneşin altında sandviç sepeti."
+          }
+        }
+      ]
     }
   ]
 }

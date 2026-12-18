@@ -1,7 +1,7 @@
 # Soru havuzu / Question pool
 
 Her öğenin ipucu emojileri başka hiçbir öğede kullanılmıyor. Hayvan, meyve, yiyecek, spor ve taşıt ipuçlarında cevabın kendi emojisi yer almaz. / Each clue uses emojis no other item uses; animal, fruit, food, sports and vehicle clues never show the answer emoji.
-Toplam / Total: 87 öğe.
+Toplam / Total: 107 öğe.
 
 
 ## Hayvanlar / Animals (16)
@@ -120,4 +120,34 @@ Toplam / Total: 87 öğe.
 | 🌕🛰️ | Rocket | Roket | Aya uçar ve uyduları taşır. |
 | 🔦🦑 | Submarine | Denizaltı | Denizin derinliklerine ışıkla dalar. |
 | 🌽🐮 | Tractor | Traktör | Çiftçiler tarlayı sürmek için kullanır. |
+
+## Şehirler / Cities (10)
+
+| İpucu / Clue | English | Türkçe | Açıklama (TR) |
+|---|---|---|---|
+| 💂🎡🚕 | London | Londra | Muhafızlar, Londra Gözü ve siyah taksiler. |
+| 🥐🎨🌹 | Paris | Paris | Kruvasan, ressamlar ve güller bu şehirle ilişkilidir. |
+| 🗽🥯🦅 | New York | New York | Özgürlük Anıtı ve "Büyük Elma" lakabı. |
+| 🍣⛩️🎌 | Tokyo | Tokyo | Suşi, kırmızı torii kapısı ve Japon bayrakları. |
+| 🧿🌉⛴️ | Istanbul | İstanbul | Bu şehir iki kıtada yer alır; köprüler ve vapurlarla bağlanır. |
+| ⛲🛵🗡️ | Rome | Roma | Kolezyum, Trevi Çeşmesi ve sokaklardaki scooter'lar. |
+| 🏗️💎🛥️ | Dubai | Dubai | Çok yüksek binalar, lüks ve yatlar. |
+| 🎭⛵🦈 | Sydney | Sidney | Opera binası, yelkenliler ve kıyıdaki köpekbalıkları. |
+| 🪆🧅🚀 | Moscow | Moskova | Matryoşka bebekler, soğan kubbeler ve Sovyet uzay programı. |
+| 🚠🎶🦜 | Rio de Janeiro | Rio de Janeiro | Dağa çıkan teleferik, samba müziği ve renkli papağanlar. |
+
+## Özel günler / Holidays (10)
+
+| İpucu / Clue | English | Türkçe | Açıklama (TR) |
+|---|---|---|---|
+| 🎄🧦⭐ | Christmas | Noel | Ağaç, çorap ve tepedeki yıldız. |
+| 👻🕷️🍂 | Halloween | Cadılar Bayramı | Sonbahar gecesinde hayaletler ve örümcekler. |
+| 🎆🥂🕛 | New Year | Yılbaşı | Havai fişekler, kadeh kaldırma ve gece yarısı saati. |
+| 💌🥀💘 | Valentine's Day | Sevgililer Günü | Aşk mektupları, güller ve Cupid'in oku. |
+| 🥳🎊🎵 | Birthday | Doğum günü | Parti şapkaları, serpantinler ve sizin için söylenen şarkı. |
+| 💐🙏👩 | Mother's Day | Anneler Günü | Çiçekler ve anneye teşekkür. |
+| 📐✏️🖍️ | Teacher's Day | Öğretmenler Günü | Sizi okutan kişiye okul hediyesi. |
+| 🩴⛱️🚐 | Summer holiday | Yaz tatili | Terlik, plaj şemsiyesi ve tatil fotoğrafları. |
+| 💒💍👰 | Wedding | Düğün | Kilise, yüzükler ve gelin. |
+| 🧺🥪🌻 | Picnic | Piknik | Güneşin altında sandviç sepeti. |
 
