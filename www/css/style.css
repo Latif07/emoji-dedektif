@@ -37,3 +37,8 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 .why { text-align: center; font-size: 1rem; color: #5a4a2f; min-height: 1.2em; margin: 0; }
 .opt:focus-visible, .pill:focus-visible, .cat:focus-visible { outline: 4px solid #118ab2; outline-offset: 3px; }
 .end-title { text-align: center; font-size: 2rem; margin: 24px 0 0; }
+.timer { display: flex; align-items: center; gap: 10px; }
+.timer-track { flex: 1; height: 14px; background: #e4e4ea; border-radius: 7px; overflow: hidden; }
+.timer-bar { height: 100%; width: 100%; background: #06d6a0; transition: width 0.1s linear, background 0.3s; }
+.timer-bar.low { background: #ef476f; }
+#timer-text { min-width: 3.5em; text-align: right; }

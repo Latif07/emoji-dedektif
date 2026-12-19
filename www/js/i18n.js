@@ -4,14 +4,14 @@ const STRINGS = {
     language: 'Language', sound_on: 'Sound: on', sound_off: 'Sound: off',
     hint: 'Hint', next: 'Next', correct: 'Well done!', wrong: 'Oops!',
     answer_was: 'The answer was', stars: 'Stars', best: 'Best', back: 'Back',
-    session_done: 'Well played!', play_again: 'Play again', menu: 'Menu',
+    session_done: 'Well played!', time_up: 'Time\'s up!', play_again: 'Play again', menu: 'Menu',
   },
   tr: {
     title: 'Emoji Dedektif', play: 'Oyna', animals: 'Hayvanlar', countries: 'Ülkeler', fruits: 'Meyveler', food: 'Yiyecekler', sports: 'Sporlar', vehicles: 'Taşıtlar', cities: 'Şehirler', holidays: 'Özel günler',
     language: 'Dil', sound_on: 'Ses: açık', sound_off: 'Ses: kapalı',
     hint: 'İpucu', next: 'Sonraki', correct: 'Aferin!', wrong: 'Olmadı!',
     answer_was: 'Doğru cevap', stars: 'Yıldız', best: 'En iyi', back: 'Geri',
-    session_done: 'Tebrikler!', play_again: 'Tekrar oyna', menu: 'Menü',
+    session_done: 'Tebrikler!', time_up: 'Süre doldu!', play_again: 'Tekrar oyna', menu: 'Menü',
   },
 };
 

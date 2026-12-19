@@ -226,14 +226,14 @@
         },
         {
           "id": "germany",
-          "clue": "🍺🥨",
+          "clue": "🥨🎻",
           "answers": {
             "en": "Germany",
             "tr": "Almanya"
           },
           "why": {
-            "en": "Germany is known for beer and pretzels.",
-            "tr": "Almanya bira ve brezelle ünlüdür."
+            "en": "Germany is known for pretzels and music.",
+            "tr": "Almanya brezeli ve müziğiyle ünlüdür."
           }
         },
         {
@@ -555,14 +555,14 @@
         },
         {
           "id": "grape",
-          "clue": "🍾🍷",
+          "clue": "🟣🌱",
           "answers": {
             "en": "Grape",
             "tr": "Üzüm"
           },
           "why": {
-            "en": "Grapes make wine.",
-            "tr": "Üzümden şarap yapılır."
+            "en": "Grapes can be eaten fresh or dried into raisins.",
+            "tr": "Üzüm taze yenir veya kuru üzüm olur."
           }
         },
         {
@@ -603,14 +603,14 @@
         },
         {
           "id": "lemon",
-          "clue": "🍸🧂",
+          "clue": "🧂💛",
           "answers": {
             "en": "Lemon",
             "tr": "Limon"
           },
           "why": {
-            "en": "Lemons go into cocktails.",
-            "tr": "Limon kokteyllerde kullanılır."
+            "en": "Lemonade is made from lemon juice.",
+            "tr": "Limonata limon suyundan yapılır."
           }
         },
         {
@@ -627,7 +627,7 @@
         },
         {
           "id": "pineapple",
-          "clue": "🏝️🍹",
+          "clue": "🏝️🦩",
           "answers": {
             "en": "Pineapple",
             "tr": "Ananas"
@@ -764,7 +764,7 @@
         },
         {
           "id": "bread",
-          "clue": "🫓🔥",
+          "clue": "🌾🔥",
           "answers": {
             "en": "Bread",
             "tr": "Ekmek"
@@ -853,7 +853,7 @@
         },
         {
           "id": "basketball",
-          "clue": "🎳🏆",
+          "clue": "🏆🎽",
           "answers": {
             "en": "Basketball",
             "tr": "Basketbol"
@@ -937,7 +937,7 @@
         },
         {
           "id": "gymnastics",
-          "clue": "🎀🪵",
+          "clue": "🎀🤹",
           "answers": {
             "en": "Gymnastics",
             "tr": "Jimnastik"
@@ -949,7 +949,7 @@
         },
         {
           "id": "golf",
-          "clue": "🪴🎯",
+          "clue": "🌿🎯",
           "answers": {
             "en": "Golf",
             "tr": "Golf"
@@ -1026,14 +1026,14 @@
         },
         {
           "id": "bicycle",
-          "clue": "🛞🔔",
+          "clue": "🔔🦵",
           "answers": {
             "en": "Bicycle",
             "tr": "Bisiklet"
           },
           "why": {
-            "en": "It has two wheels and a bell to warn people.",
-            "tr": "İki tekerleği vardır, insanları uyarmak için zili olur."
+            "en": "It has two wheels, a bell and pedals for your legs.",
+            "tr": "İki tekerleği, bir zili ve pedalları vardır."
           }
         },
         {
@@ -1187,14 +1187,14 @@
         },
         {
           "id": "moscow",
-          "clue": "🪆🧅🚀",
+          "clue": "🧅🚀🧣",
           "answers": {
             "en": "Moscow",
             "tr": "Moskova"
           },
           "why": {
-            "en": "Nesting dolls, onion domes and the Soviet space programme.",
-            "tr": "Matryoşka bebekler, soğan kubbeler ve Sovyet uzay programı."
+            "en": "Onion domes, rockets and the Soviet space programme.",
+            "tr": "Soğan kubbeler, roketler ve Sovyet uzay programı."
           }
         },
         {
@@ -1240,26 +1240,26 @@
         },
         {
           "id": "new-year",
-          "clue": "🎆🥂🕛",
+          "clue": "🎆🎇🕛",
           "answers": {
             "en": "New Year",
             "tr": "Yılbaşı"
           },
           "why": {
-            "en": "Fireworks, a toast and the clock striking midnight.",
-            "tr": "Havai fişekler, kadeh kaldırma ve gece yarısı saati."
+            "en": "Fireworks and the clock at midnight.",
+            "tr": "Havai fişekler ve gece yarısı saati."
           }
         },
         {
           "id": "valentines",
-          "clue": "💌🥀💘",
+          "clue": "💌💝💘",
           "answers": {
             "en": "Valentine's Day",
             "tr": "Sevgililer Günü"
           },
           "why": {
-            "en": "Love letters, roses and Cupid's arrow.",
-            "tr": "Aşk mektupları, güller ve Cupid'in oku."
+            "en": "Love letters, a heart gift and Cupid's arrow.",
+            "tr": "Aşk mektupları, kalp hediyesi ve Cupid'in oku."
           }
         },
         {
@@ -1300,14 +1300,14 @@
         },
         {
           "id": "summer-holiday",
-          "clue": "🩴⛱️🚐",
+          "clue": "⛱️🚐📷",
           "answers": {
             "en": "Summer holiday",
             "tr": "Yaz tatili"
           },
           "why": {
-            "en": "Flip-flops, a beach umbrella and holiday photos.",
-            "tr": "Terlik, plaj şemsiyesi ve tatil fotoğrafları."
+            "en": "Beach umbrella, a camper van and holiday photos.",
+            "tr": "Plaj şemsiyesi, karavan ve tatil fotoğrafları."
           }
         },
         {

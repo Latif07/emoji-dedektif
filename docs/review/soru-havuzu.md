@@ -31,7 +31,7 @@ Toplam / Total: 107 öğe.
 |---|---|---|---|
 | 🦃 | Turkey | Türkiye | 🦃 hindi kuşudur. İngilizce'de ülkenin adı da 'Turkey'. |
 | 🔴⚪ | Japan | Japonya | Japonya bayrağı beyaz zeminde kırmızı bir dairedir. |
-| 🍺🥨 | Germany | Almanya | Almanya bira ve brezelle ünlüdür. |
+| 🥨🎻 | Germany | Almanya | Almanya brezeli ve müziğiyle ünlüdür. |
 | 🥖🗼 | France | Fransa | Baget ve Eyfel Kulesi. |
 | 🍕🍝 | Italy | İtalya | Pizza ve makarna. |
 | 🐂💃 | Spain | İspanya | Boğa güreşi ve flamenko. |
@@ -62,13 +62,13 @@ Toplam / Total: 107 öğe.
 |---|---|---|---|
 | 🌳💡 | Apple | Elma | Elmalar ağaçta yetişir. |
 | 🟡🍦 | Banana | Muz | Maymunlar muzu sever. |
-| 🍾🍷 | Grape | Üzüm | Üzümden şarap yapılır. |
+| 🟣🌱 | Grape | Üzüm | Üzüm taze yenir veya kuru üzüm olur. |
 | 🍰🟥 | Strawberry | Çilek | Çilekli pasta! |
 | 🏖️🕶️ | Watermelon | Karpuz | Yaz plajlarının atıştırmalığı. |
 | 🥤🟠 | Orange | Portakal | Portakal suyu! |
-| 🍸🧂 | Lemon | Limon | Limon kokteyllerde kullanılır. |
+| 🧂💛 | Lemon | Limon | Limonata limon suyundan yapılır. |
 | 🍨❤️ | Cherry | Kiraz | Kiraz dondurmayla birlikte yenir. |
-| 🏝️🍹 | Pineapple | Ananas | Ananas tropikal adalarda yetişir. |
+| 🏝️🦩 | Pineapple | Ananas | Ananas tropikal adalarda yetişir. |
 | 🍯🌅 | Peach | Şeftali | Şeftali sıcak ve güneşli bir meyvedir. |
 | 🧃🍼 | Pear | Armut | Kutuda armut suyu. |
 | 🟢🏉 | Kiwi | Kivi | Kivi, Yeni Zelanda’da bir kuş adıdır. |
@@ -84,7 +84,7 @@ Toplam / Total: 107 öğe.
 | 🍞🥬 | Hamburger | Hamburger | Hamburger, iki ekmek arasında köfte içerir. |
 | 🥄🥶 | Ice cream | Dondurma | Soğuk ve tatlı bir ikram, kaşıkla yenir. |
 | 🟤🍬 | Chocolate | Çikolata | Kakao çekirdeklerinden yapılır; kakao bir ağaçta yetişir. |
-| 🫓🔥 | Bread | Ekmek | Ekmek, undan yapılıp fırında pişirilir. |
+| 🌾🔥 | Bread | Ekmek | Ekmek, undan yapılıp fırında pişirilir. |
 | 🐣🍳 | Egg | Yumurta | Civciv ondan çıkar; tavada da pişirilir. |
 | 🥦💧 | Rice | Pirinç | Sulu tarlalarda yetişir ve suda pişirilir. |
 | 🥣🌡️ | Soup | Çorba | Kaseden yenen sıcak bir sıvı yemektir. |
@@ -96,15 +96,15 @@ Toplam / Total: 107 öğe.
 | İpucu / Clue | English | Türkçe | Açıklama (TR) |
 |---|---|---|---|
 | 🥅🏟️ | Football | Futbol | Oyuncular kaleye gol atmaya çalışır. |
-| 🎳🏆 | Basketball | Basketbol | Oyuncular topu potaya atar. |
+| 🏆🎽 | Basketball | Basketbol | Oyuncular topu potaya atar. |
 | 🥽🏅 | Swimming | Yüzme | Yüzücüler havuzda gözlük takarak yarışır. |
 | 👟⏱️ | Running | Koşu | Koşucular saate karşı yarışır. |
 | 🧤⛄ | Skiing | Kayak | Karlı dağ yamaçlarında yapılır. |
 | 🌄🌬️ | Cycling | Bisiklet sporu | Sporcular iki tekerlekle, bazen yokuş yukarı yarışır. |
 | 🥋🥇 | Boxing | Boks | İki sporcu eldiven takıp ringde yumruk atar. |
 | 🌐🙌 | Volleyball | Voleybol | Top, ağın üzerinden ellerle vurularak geçirilir. |
-| 🎀🪵 | Gymnastics | Jimnastik | Sporcular denge tahtasında durur, kurdele çevirir. |
-| 🪴🎯 | Golf | Golf | Küçük top, yeşilde bir deliğe vurulur. |
+| 🎀🤹 | Gymnastics | Jimnastik | Sporcular denge tahtasında durur, kurdele çevirir. |
+| 🌿🎯 | Golf | Golf | Küçük top, yeşilde bir deliğe vurulur. |
 
 ## Taşıtlar / Vehicles (10)
 
@@ -115,7 +115,7 @@ Toplam / Total: 107 öğe.
 | 🛤️🎫 | Train | Tren | Raylar üzerinde gider, bileti alınır. |
 | 🧳☁️ | Airplane | Uçak | Bavul hazırlanır, bulutların üstünde uçulur. |
 | ⚓🧭 | Boat | Tekne | Denizci denizde çapa ve pusula kullanır. |
-| 🛞🔔 | Bicycle | Bisiklet | İki tekerleği vardır, insanları uyarmak için zili olur. |
+| 🔔🦵 | Bicycle | Bisiklet | İki tekerleği, bir zili ve pedalları vardır. |
 | 🌀🏥 | Helicopter | Helikopter | Pervaneleri döner, hastane çatısına inebilir. |
 | 🌕🛰️ | Rocket | Roket | Aya uçar ve uyduları taşır. |
 | 🔦🦑 | Submarine | Denizaltı | Denizin derinliklerine ışıkla dalar. |
@@ -133,7 +133,7 @@ Toplam / Total: 107 öğe.
 | ⛲🛵🗡️ | Rome | Roma | Kolezyum, Trevi Çeşmesi ve sokaklardaki scooter'lar. |
 | 🏗️💎🛥️ | Dubai | Dubai | Çok yüksek binalar, lüks ve yatlar. |
 | 🎭⛵🦈 | Sydney | Sidney | Opera binası, yelkenliler ve kıyıdaki köpekbalıkları. |
-| 🪆🧅🚀 | Moscow | Moskova | Matryoşka bebekler, soğan kubbeler ve Sovyet uzay programı. |
+| 🧅🚀🧣 | Moscow | Moskova | Soğan kubbeler, roketler ve Sovyet uzay programı. |
 | 🚠🎶🦜 | Rio de Janeiro | Rio de Janeiro | Dağa çıkan teleferik, samba müziği ve renkli papağanlar. |
 
 ## Özel günler / Holidays (10)
@@ -142,12 +142,12 @@ Toplam / Total: 107 öğe.
 |---|---|---|---|
 | 🎄🧦⭐ | Christmas | Noel | Ağaç, çorap ve tepedeki yıldız. |
 | 👻🕷️🍂 | Halloween | Cadılar Bayramı | Sonbahar gecesinde hayaletler ve örümcekler. |
-| 🎆🥂🕛 | New Year | Yılbaşı | Havai fişekler, kadeh kaldırma ve gece yarısı saati. |
-| 💌🥀💘 | Valentine's Day | Sevgililer Günü | Aşk mektupları, güller ve Cupid'in oku. |
+| 🎆🎇🕛 | New Year | Yılbaşı | Havai fişekler ve gece yarısı saati. |
+| 💌💝💘 | Valentine's Day | Sevgililer Günü | Aşk mektupları, kalp hediyesi ve Cupid'in oku. |
 | 🥳🎊🎵 | Birthday | Doğum günü | Parti şapkaları, serpantinler ve sizin için söylenen şarkı. |
 | 💐🙏👩 | Mother's Day | Anneler Günü | Çiçekler ve anneye teşekkür. |
 | 📐✏️🖍️ | Teacher's Day | Öğretmenler Günü | Sizi okutan kişiye okul hediyesi. |
-| 🩴⛱️🚐 | Summer holiday | Yaz tatili | Terlik, plaj şemsiyesi ve tatil fotoğrafları. |
+| ⛱️🚐📷 | Summer holiday | Yaz tatili | Plaj şemsiyesi, karavan ve tatil fotoğrafları. |
 | 💒💍👰 | Wedding | Düğün | Kilise, yüzükler ve gelin. |
 | 🧺🥪🌻 | Picnic | Piknik | Güneşin altında sandviç sepeti. |
 

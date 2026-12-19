@@ -1,12 +1,16 @@
 import { loadContent } from './content.js';
 import { buildRound, applyHint, scoreAnswer } from './round.js';
 import { createProgress } from './progress.js';
+import { createCountdown } from './timer.js';
 import { t } from './i18n.js';
 import { flagCodeOf, flagImageName } from './flags.js';
 
 const $ = id => document.getElementById(id);
 const RECENT_LIMIT = 3;
 const ROUNDS_PER_SESSION = 10;
+const ROUND_SECONDS = 20;
+const LOW_TIME_MS = 5000;
+const REVEAL_MS = 2500;
 const state = {
   lang: 'tr',
   content: null,
@@ -17,6 +21,8 @@ const state = {
   sessionScore: 0,
   roundsDone: 0,
   recent: [],
+  countdown: null,
+  autoNext: null,
 };
 const progress = createProgress();
 
@@ -92,20 +98,62 @@ function startCategory(id) {
 }
 
 function newRound() {
+  clearAutoNext();
   state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.recent });
   state.recent = [...state.recent, state.round.item.id].slice(-RECENT_LIMIT);
   state.hintsUsed = 0;
   state.answered = false;
   renderRound();
+  startTimer();
+}
+
+function startTimer() {
+  stopTimer();
+  state.countdown = createCountdown({
+    ms: ROUND_SECONDS * 1000,
+    onTick: left => {
+      const bar = $('timer-bar');
+      bar.style.width = `${(left / (ROUND_SECONDS * 1000)) * 100}%`;
+      bar.classList.toggle('low', left <= LOW_TIME_MS);
+      $('timer-text').textContent = `⏱ ${Math.ceil(left / 1000)}`;
+    },
+    onEnd: timeUp,
+  });
+  state.countdown.start();
+}
+
+function stopTimer() {
+  state.countdown?.stop();
+}
+
+function clearAutoNext() {
+  if (state.autoNext != null) {
+    clearTimeout(state.autoNext);
+    state.autoNext = null;
+  }
+}
+
+// Shows which option was correct and the explanation; `index` is the player's pick, or -1 for none.
+function reveal(index) {
+  const buttons = [...document.querySelectorAll('.opt')];
+  buttons[state.round.correctIndex].classList.add('correct');
+  if (index >= 0 && index !== state.round.correctIndex) buttons[index].classList.add('wrong');
+  $('why').textContent = state.round.item.why?.[state.lang] ?? '';
+  $('hint-btn').disabled = true;
+  $('next-btn').hidden = false;
+  updateScoreLine();
+}
+
+function answerText() {
+  const it = state.round.item.answers;
+  return `${t(state.lang, 'answer_was')}: ${it.tr} / ${it.en}`;
 }
 
 function choose(index) {
   if (state.answered) return;
   state.answered = true;
+  stopTimer();
   const { correct, points } = scoreAnswer(state.round, index, state.hintsUsed);
-  const buttons = [...document.querySelectorAll('.opt')];
-  buttons[state.round.correctIndex].classList.add('correct');
-  if (!correct) buttons[index].classList.add('wrong');
   state.sessionScore += points;
   state.roundsDone += 1;
   const data = progress.load();
@@ -113,16 +161,18 @@ function choose(index) {
   const prevBest = data.bestScore[state.category.id] ?? 0;
   data.bestScore[state.category.id] = Math.max(prevBest, state.sessionScore);
   progress.save(data);
-  if (correct) {
-    $('feedback').textContent = `🎉 ${t(state.lang, 'correct')}`;
-    } else {
-    const it = state.round.item.answers;
-    $('feedback').textContent = `${t(state.lang, 'answer_was')}: ${it.tr} / ${it.en}`;
-  }
-  $('why').textContent = state.round.item.why?.[state.lang] ?? '';
-  $('hint-btn').disabled = true;
-  $('next-btn').hidden = false;
-  updateScoreLine();
+  $('feedback').textContent = correct ? `🎉 ${t(state.lang, 'correct')}` : answerText();
+  reveal(index);
+}
+
+// Time ran out: show the answer, count the round as played with no points, then move on by itself.
+function timeUp() {
+  if (state.answered) return;
+  state.answered = true;
+  state.roundsDone += 1;
+  $('feedback').textContent = `⏰ ${t(state.lang, 'time_up')} ${answerText()}`;
+  reveal(-1);
+  state.autoNext = setTimeout(nextRound, REVEAL_MS);
 }
 
 function useHint() {
@@ -134,11 +184,14 @@ function useHint() {
 }
 
 function nextRound() {
+  clearAutoNext();
   if (state.roundsDone >= ROUNDS_PER_SESSION) showEnd();
   else newRound();
 }
 
 function showEnd() {
+  stopTimer();
+  clearAutoNext();
   $('end-title').textContent = t(state.lang, 'session_done');
   $('end-score').textContent = `🏅 ${state.sessionScore} · ⭐ ${progress.load().stars}`;
   $('end-again').textContent = t(state.lang, 'play_again');
@@ -147,6 +200,8 @@ function showEnd() {
 }
 
 function leaveGame() {
+  stopTimer();
+  clearAutoNext();
   const data = progress.load();
   const prev = data.bestScore[state.category.id] ?? 0;
   data.bestScore[state.category.id] = Math.max(prev, state.sessionScore);
