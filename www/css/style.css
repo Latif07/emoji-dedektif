@@ -84,7 +84,7 @@ button:focus-visible { outline: 4px solid #6cc6ff; outline-offset: 3px; }
 .daily .go { margin-left: auto; font-size: 1.6rem; font-weight: 900; }
 .chips .pill { flex: 1; white-space: nowrap; }
 .section-title { font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); }
-.cat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; padding-top: 4px; }
+.cat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; padding-top: 4px; }
 .cat {
   --tone: #6cc6ff; position: relative; display: grid; grid-template-columns: 40px 1fr; align-items: center;
   column-gap: 8px; min-height: 72px; padding: 8px 10px; text-align: left; border: none;
@@ -106,6 +106,7 @@ button:focus-visible { outline: 4px solid #6cc6ff; outline-offset: 3px; }
 .cat[data-id="vehicles"] { --tone: #c9a7ff; }
 .cat[data-id="cities"] { --tone: #8fe3dc; }
 .cat[data-id="holidays"] { --tone: #ffa6dd; }
+@media (max-width: 340px) { .cat { grid-template-columns: 30px minmax(0, 1fr); padding-inline: 8px; } .cat > svg { width: 30px; height: 30px; } .cat .name { font-size: .9rem; overflow-wrap: anywhere; } }
 .stars { display: flex; justify-content: center; gap: 2px; }
 .star { width: 20px; height: 20px; fill: #0000002e; stroke: #1b1e4b66; stroke-width: 1.5; stroke-linejoin: round; }
 .star.on { fill: #ffd21f; stroke: var(--ink); }
