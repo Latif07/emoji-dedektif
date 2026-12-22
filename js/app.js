@@ -1,5 +1,5 @@
 import { loadContent } from './content.js';
-import { buildRound, applyHint, scoreAnswer } from './round.js';
+import { DIFFICULTIES, buildRound, applyHint, scoreAnswer } from './round.js';
 import { createProgress } from './progress.js';
 import { createCountdown } from './timer.js';
 import { t } from './i18n.js';
@@ -38,9 +38,28 @@ function cycleTimer() {
   renderMenu();
 }
 
+function difficulty() {
+  const d = progress.load().difficulty;
+  return Object.hasOwn(DIFFICULTIES, d ?? '') ? d : 'medium';
+}
+
+function cycleDifficulty() {
+  const all = Object.keys(DIFFICULTIES);
+  const next = all[(all.indexOf(difficulty()) + 1) % all.length];
+  progress.save({ ...progress.load(), difficulty: next });
+  renderMenu();
+}
+
+// Each level keeps its own best score; medium uses the plain category id, as older saves did.
+function bestKey(categoryId) {
+  const d = difficulty();
+  return d === 'medium' ? categoryId : `${categoryId}:${d}`;
+}
+
 function renderMenu() {
   const data = progress.load();
   const secs = timerSeconds();
+  $('level-btn').textContent = `🎯 ${t(state.lang, 'level')}: ${t(state.lang, difficulty())}`;
   $('timer-btn').textContent = `⏱ ${t(state.lang, 'timer')}: ${secs ? `${secs} ${t(state.lang, 'seconds')}` : t(state.lang, 'timer_off')}`;
   $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
   $('logo').src = state.lang === 'tr' ? 'img/brand/logo-text.png' : 'img/brand/logo-text-en.png';
@@ -52,7 +71,7 @@ function renderMenu() {
   for (const cat of state.content.categories) {
     const b = document.createElement('button');
     b.className = 'cat';
-    const best = data.bestScore[cat.id];
+    const best = data.bestScore[bestKey(cat.id)];
     b.innerHTML = `${t(state.lang, cat.id)}<small>🏅 ${best ?? 0}</small>`;
     b.addEventListener('click', () => startCategory(cat.id));
     grid.appendChild(b);
@@ -110,7 +129,7 @@ function startCategory(id) {
 }
 
 function newRound() {
-  state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.asked });
+  state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.asked, difficulty: difficulty() });
   state.asked.push(state.round.item.id);
   state.hintsUsed = 0;
   state.answered = false;
@@ -165,8 +184,8 @@ function choose(index) {
   state.roundsDone += 1;
   const data = progress.load();
   if (correct) data.stars += 1;
-  const prevBest = data.bestScore[state.category.id] ?? 0;
-  data.bestScore[state.category.id] = Math.max(prevBest, state.sessionScore);
+  const prevBest = data.bestScore[bestKey(state.category.id)] ?? 0;
+  data.bestScore[bestKey(state.category.id)] = Math.max(prevBest, state.sessionScore);
   progress.save(data);
   $('feedback').textContent = correct ? `🎉 ${t(state.lang, 'correct')}` : answerText();
   reveal(index);
@@ -206,8 +225,8 @@ function showEnd() {
 function leaveGame() {
   stopTimer();
   const data = progress.load();
-  const prev = data.bestScore[state.category.id] ?? 0;
-  data.bestScore[state.category.id] = Math.max(prev, state.sessionScore);
+  const prev = data.bestScore[bestKey(state.category.id)] ?? 0;
+  data.bestScore[bestKey(state.category.id)] = Math.max(prev, state.sessionScore);
   progress.save(data);
   renderMenu();
   show('menu');
@@ -221,6 +240,7 @@ async function init() {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
     renderMenu();
   });
+  $('level-btn').addEventListener('click', cycleDifficulty);
   $('timer-btn').addEventListener('click', cycleTimer);
   $('hint-btn').addEventListener('click', useHint);
   $('next-btn').addEventListener('click', nextRound);
