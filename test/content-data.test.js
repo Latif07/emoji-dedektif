@@ -64,11 +64,17 @@ test('clues never show the answer emoji itself, per category', () => {
   }
 });
 
-test('every category can fill a 10-round session without repeats in each language', () => {
+test('every category can fill a 10-round session without repeats in each language and level', () => {
   for (const cat of content.categories) {
     for (const lang of ['en', 'tr']) {
-      const n = cat.items.filter(i => !i.langs || i.langs.includes(lang)).length;
-      assert.ok(n >= 10, `${cat.id} has only ${n} items for ${lang}`);
+      const mine = cat.items.filter(i => !i.langs || i.langs.includes(lang));
+      assert.ok(mine.length >= 25, `${cat.id} has only ${mine.length} items for ${lang}`);
+      for (const level of [1, 2]) {
+        const n = mine.filter(i => i.level === level).length;
+        assert.ok(n >= 10, `${cat.id} has only ${n} level ${level} items for ${lang}`);
+      }
+      const labels = mine.map(i => i.answers[lang]);
+      assert.equal(new Set(labels).size, labels.length, `${cat.id} has a repeated ${lang} answer`);
     }
   }
 });

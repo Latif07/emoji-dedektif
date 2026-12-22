@@ -13,7 +13,8 @@
           "why": {
             "en": "Dogs love bones.",
             "tr": "Köpekler kemiği sever."
-          }
+          },
+          "level": 1
         },
         {
           "id": "cat",
@@ -25,7 +26,8 @@
           "why": {
             "en": "Cats love playing with yarn.",
             "tr": "Kediler iple oynamayı sever."
-          }
+          },
+          "level": 1
         },
         {
           "id": "fish",
@@ -37,7 +39,8 @@
           "why": {
             "en": "Fish swim among the shells on the sea floor.",
             "tr": "Balık deniz tabanında kabuklarla yüzer."
-          }
+          },
+          "level": 2
         },
         {
           "id": "horse",
@@ -49,7 +52,8 @@
           "why": {
             "en": "Horses race to the finish line.",
             "tr": "Atlar bitiş çizgisine koşar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "cow",
@@ -61,7 +65,8 @@
           "why": {
             "en": "Cows give milk, and butter comes from milk.",
             "tr": "İnekler süt verir, tereyağı sütten yapılır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "pig",
@@ -73,7 +78,8 @@
           "why": {
             "en": "A piggy bank is shaped like a pig.",
             "tr": "Kumbara genellikle domuz şeklindedir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "sheep",
@@ -85,7 +91,8 @@
           "why": {
             "en": "People count sheep to fall asleep.",
             "tr": "İnsanlar uyumak için koyun sayar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "chicken",
@@ -97,7 +104,8 @@
           "why": {
             "en": "Which came first, the chicken or the egg?",
             "tr": "Tavuk mu yumurta mı önce geldi?"
-          }
+          },
+          "level": 1
         },
         {
           "id": "rabbit",
@@ -109,7 +117,8 @@
           "why": {
             "en": "A magician pulls a rabbit out of a hat.",
             "tr": "Sihirbazlar şapkadan tavşan çıkarır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "lion",
@@ -121,7 +130,8 @@
           "why": {
             "en": "The lion is the king of the savanna.",
             "tr": "Aslan savanın kralıdır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "elephant",
@@ -133,7 +143,8 @@
           "why": {
             "en": "Elephants are famous for their memory.",
             "tr": "Filler hafızalarıyla ünlüdür."
-          }
+          },
+          "level": 2
         },
         {
           "id": "monkey",
@@ -145,7 +156,8 @@
           "why": {
             "en": "It loves bananas and is a great climber.",
             "tr": "Muzu sever ve çok iyi tırmanır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "owl",
@@ -157,7 +169,8 @@
           "why": {
             "en": "Owls are a symbol of wisdom.",
             "tr": "Baykuş bilgeliğin simgesidir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "frog",
@@ -169,7 +182,8 @@
           "why": {
             "en": "The frog prince is a famous fairy tale.",
             "tr": "Kurbağa prens ünlü bir masaldır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "penguin",
@@ -181,7 +195,8 @@
           "why": {
             "en": "Penguins look like they wear a tuxedo.",
             "tr": "Penguenler smokin giymiş gibi görünür."
-          }
+          },
+          "level": 2
         },
         {
           "id": "dolphin",
@@ -193,7 +208,170 @@
           "why": {
             "en": "Dolphins find their way with sonar.",
             "tr": "Yunuslar sonarla yön bulur."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "whale"
+          ]
+        },
+        {
+          "id": "snake",
+          "clue": "〰️👅",
+          "answers": {
+            "en": "Snake",
+            "tr": "Yılan"
+          },
+          "why": {
+            "en": "It is long and wavy and flicks its tongue.",
+            "tr": "Uzun ve kıvrımlıdır, dilini çıkarır."
+          },
+          "level": 1
+        },
+        {
+          "id": "giraffe",
+          "clue": "⬆️📏",
+          "answers": {
+            "en": "Giraffe",
+            "tr": "Zürafa"
+          },
+          "why": {
+            "en": "It is the tallest animal in the world.",
+            "tr": "Dünyanın en uzun boylu hayvanıdır."
+          },
+          "level": 1
+        },
+        {
+          "id": "turtle",
+          "clue": "🐌🛡️",
+          "answers": {
+            "en": "Turtle",
+            "tr": "Kaplumbağa"
+          },
+          "why": {
+            "en": "It is slow like a snail and has a shell like a shield.",
+            "tr": "Salyangoz gibi yavaştır, kabuğu kalkan gibidir."
+          },
+          "level": 1
+        },
+        {
+          "id": "kangaroo",
+          "clue": "🥊👜",
+          "answers": {
+            "en": "Kangaroo",
+            "tr": "Kanguru"
+          },
+          "why": {
+            "en": "It can box and has a pocket for its baby.",
+            "tr": "Boks yapar gibi dövüşür, yavrusu için cebi vardır."
+          },
+          "level": 1
+        },
+        {
+          "id": "octopus",
+          "clue": "8️⃣👋",
+          "answers": {
+            "en": "Octopus",
+            "tr": "Ahtapot"
+          },
+          "why": {
+            "en": "It has eight arms.",
+            "tr": "Sekiz kolu vardır."
+          },
+          "level": 1
+        },
+        {
+          "id": "parrot",
+          "clue": "🏴‍☠️🗣️",
+          "answers": {
+            "en": "Parrot",
+            "tr": "Papağan"
+          },
+          "why": {
+            "en": "It sits on a pirate's shoulder and can copy words.",
+            "tr": "Korsanın omzunda durur, sözleri taklit eder."
+          },
+          "level": 1,
+          "confusable": [
+            "peacock"
+          ]
+        },
+        {
+          "id": "panda",
+          "clue": "🎋👁️",
+          "answers": {
+            "en": "Panda",
+            "tr": "Panda"
+          },
+          "why": {
+            "en": "It eats bamboo and has black patches round its eyes.",
+            "tr": "Bambu yer, gözlerinin çevresi siyahtır."
+          },
+          "level": 1
+        },
+        {
+          "id": "zebra",
+          "clue": "🚶🎹",
+          "answers": {
+            "en": "Zebra",
+            "tr": "Zebra"
+          },
+          "why": {
+            "en": "It is striped like a piano, and a street crossing is named after it.",
+            "tr": "Piyano tuşları gibi çizgilidir, yaya geçidi de çizgilidir."
+          },
+          "level": 2
+        },
+        {
+          "id": "bat",
+          "clue": "🧛🌃",
+          "answers": {
+            "en": "Bat",
+            "tr": "Yarasa"
+          },
+          "why": {
+            "en": "In stories vampires turn into it, and it flies at night.",
+            "tr": "Masallarda vampirler ona dönüşür, gece uçar."
+          },
+          "level": 2
+        },
+        {
+          "id": "peacock",
+          "clue": "🌈💅",
+          "answers": {
+            "en": "Peacock",
+            "tr": "Tavus kuşu"
+          },
+          "why": {
+            "en": "It shows off its colourful tail.",
+            "tr": "Rengârenk kuyruğuyla gösteriş yapar."
+          },
+          "level": 2
+        },
+        {
+          "id": "whale",
+          "clue": "💦🏢",
+          "answers": {
+            "en": "Whale",
+            "tr": "Balina"
+          },
+          "why": {
+            "en": "It sprays water and is as long as a building.",
+            "tr": "Su fışkırtır, bir bina kadar büyüktür."
+          },
+          "level": 2
+        },
+        {
+          "id": "wolf",
+          "clue": "👵🧥",
+          "answers": {
+            "en": "Wolf",
+            "tr": "Kurt"
+          },
+          "why": {
+            "en": "In Little Red Riding Hood it wears grandma's clothes.",
+            "tr": "Kırmızı Başlıklı Kız masalında büyükannenin kıyafetini giyer."
+          },
+          "level": 2
         }
       ]
     },
@@ -213,7 +391,8 @@
           },
           "langs": [
             "en"
-          ]
+          ],
+          "level": 1
         },
         {
           "id": "japan",
@@ -225,7 +404,8 @@
           "why": {
             "en": "The Japanese flag is a red circle on white.",
             "tr": "Japonya bayrağı beyaz zeminde kırmızı bir dairedir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "germany",
@@ -237,7 +417,8 @@
           "why": {
             "en": "Germany is known for pretzels and music.",
             "tr": "Almanya brezeli ve müziğiyle ünlüdür."
-          }
+          },
+          "level": 1
         },
         {
           "id": "france",
@@ -252,7 +433,8 @@
           },
           "confusable": [
             "portugal"
-          ]
+          ],
+          "level": 1
         },
         {
           "id": "italy",
@@ -264,7 +446,8 @@
           "why": {
             "en": "Pizza and pasta.",
             "tr": "Pizza ve makarna."
-          }
+          },
+          "level": 1
         },
         {
           "id": "spain",
@@ -276,7 +459,8 @@
           "why": {
             "en": "Paella and flamenco dancing.",
             "tr": "Paella yemeği ve flamenko dansı."
-          }
+          },
+          "level": 1
         },
         {
           "id": "china",
@@ -288,7 +472,8 @@
           "why": {
             "en": "Pandas and pagodas.",
             "tr": "Pandalar ve pagodalar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "brazil",
@@ -300,7 +485,8 @@
           "why": {
             "en": "Football and palm trees.",
             "tr": "Futbol ve palmiyeler."
-          }
+          },
+          "level": 1
         },
         {
           "id": "egypt",
@@ -315,7 +501,8 @@
           },
           "confusable": [
             "jordan"
-          ]
+          ],
+          "level": 1
         },
         {
           "id": "greece",
@@ -327,7 +514,8 @@
           "why": {
             "en": "Ancient temples by the sea.",
             "tr": "Deniz kenarındaki antik tapınaklar."
-          }
+          },
+          "level": 2
         },
         {
           "id": "switzerland",
@@ -339,7 +527,8 @@
           "why": {
             "en": "The Alps and chocolate.",
             "tr": "Alpler ve çikolata."
-          }
+          },
+          "level": 2
         },
         {
           "id": "jordan",
@@ -354,7 +543,8 @@
           },
           "confusable": [
             "egypt"
-          ]
+          ],
+          "level": 2
         },
         {
           "id": "chile",
@@ -369,7 +559,8 @@
           },
           "langs": [
             "en"
-          ]
+          ],
+          "level": 2
         },
         {
           "id": "mexico",
@@ -381,7 +572,8 @@
           "why": {
             "en": "Tacos and cactus.",
             "tr": "Tacolar ve kaktüsler."
-          }
+          },
+          "level": 1
         },
         {
           "id": "netherlands",
@@ -393,7 +585,8 @@
           "why": {
             "en": "Tulips and cheese.",
             "tr": "Lale ve peynir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "russia",
@@ -405,7 +598,8 @@
           "why": {
             "en": "Bears and snow.",
             "tr": "Ayılar ve kar."
-          }
+          },
+          "level": 2
         },
         {
           "id": "portugal",
@@ -420,7 +614,8 @@
           },
           "confusable": [
             "france"
-          ]
+          ],
+          "level": 2
         },
         {
           "id": "canada",
@@ -432,7 +627,8 @@
           "why": {
             "en": "Maple leaves and ice hockey.",
             "tr": "Akçaağaç yaprağı ve buz hokeyi."
-          }
+          },
+          "level": 1
         },
         {
           "id": "australia",
@@ -444,7 +640,8 @@
           "why": {
             "en": "Kangaroos and surfing.",
             "tr": "Kanguru ve sörf."
-          }
+          },
+          "level": 1
         },
         {
           "id": "peru",
@@ -456,7 +653,8 @@
           "why": {
             "en": "Llamas and potatoes.",
             "tr": "Lamalar ve patatesler."
-          }
+          },
+          "level": 2
         },
         {
           "id": "india",
@@ -468,7 +666,8 @@
           "why": {
             "en": "Tigers and curry.",
             "tr": "Kaplanlar ve köri."
-          }
+          },
+          "level": 2
         },
         {
           "id": "thailand",
@@ -480,7 +679,8 @@
           "why": {
             "en": "Noodles and boats.",
             "tr": "Erişte ve tekneler."
-          }
+          },
+          "level": 2
         },
         {
           "id": "sweden",
@@ -492,7 +692,8 @@
           "why": {
             "en": "Reindeer and pine forests.",
             "tr": "Ren geyiği ve çam ormanları."
-          }
+          },
+          "level": 2
         },
         {
           "id": "south-korea",
@@ -504,7 +705,8 @@
           "why": {
             "en": "Chopsticks and a K-pop microphone.",
             "tr": "Yemek çubukları ve K-pop mikrofonu."
-          }
+          },
+          "level": 2
         },
         {
           "id": "norway",
@@ -516,7 +718,8 @@
           "why": {
             "en": "Sledges and the northern lights.",
             "tr": "Kızaklar ve kuzey ışıkları."
-          }
+          },
+          "level": 2
         },
         {
           "id": "argentina",
@@ -528,7 +731,24 @@
           "why": {
             "en": "Beef and mate tea.",
             "tr": "Et ve maté çayı."
-          }
+          },
+          "level": 2
+        },
+        {
+          "id": "turkiye-tr",
+          "clue": "☪️🧖",
+          "answers": {
+            "en": "Turkey",
+            "tr": "Türkiye"
+          },
+          "why": {
+            "en": "A crescent and star on the flag, and the famous Turkish bath.",
+            "tr": "Bayrağında ay yıldız vardır, hamamı ünlüdür."
+          },
+          "level": 1,
+          "langs": [
+            "tr"
+          ]
         }
       ]
     },
@@ -545,7 +765,8 @@
           "why": {
             "en": "It grows on a tree, and a worm may live in it.",
             "tr": "Ağaçta yetişir, içinden kurt çıkabilir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "banana",
@@ -557,7 +778,8 @@
           "why": {
             "en": "Monkeys love this yellow fruit.",
             "tr": "Maymunlar bu sarı meyveyi sever."
-          }
+          },
+          "level": 1
         },
         {
           "id": "grape",
@@ -569,7 +791,8 @@
           "why": {
             "en": "Little purple balls that grow in a bunch.",
             "tr": "Salkım hâlinde büyüyen küçük mor toplar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "strawberry",
@@ -581,7 +804,8 @@
           "why": {
             "en": "Strawberry cake!",
             "tr": "Çilekli pasta!"
-          }
+          },
+          "level": 1
         },
         {
           "id": "watermelon",
@@ -593,7 +817,8 @@
           "why": {
             "en": "A summer beach snack.",
             "tr": "Yaz plajlarının atıştırmalığı."
-          }
+          },
+          "level": 1
         },
         {
           "id": "orange",
@@ -605,7 +830,11 @@
           "why": {
             "en": "Orange juice!",
             "tr": "Portakal suyu!"
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "tangerine"
+          ]
         },
         {
           "id": "lemon",
@@ -617,7 +846,8 @@
           "why": {
             "en": "It is yellow and so sour that it makes you pull a face.",
             "tr": "Sarıdır ve o kadar ekşidir ki yüzünü buruşturur."
-          }
+          },
+          "level": 1
         },
         {
           "id": "cherry",
@@ -629,7 +859,8 @@
           "why": {
             "en": "Cherries go with ice cream.",
             "tr": "Kiraz dondurmayla birlikte yenir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "pineapple",
@@ -641,7 +872,8 @@
           "why": {
             "en": "Pineapples grow on tropical islands.",
             "tr": "Ananas tropikal adalarda yetişir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "peach",
@@ -653,7 +885,11 @@
           "why": {
             "en": "Its skin is fuzzy like a teddy and coloured like a sunset.",
             "tr": "Kabuğu oyuncak ayı gibi tüylü, rengi gün batımı gibidir."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "apricot"
+          ]
         },
         {
           "id": "pear",
@@ -665,7 +901,8 @@
           "why": {
             "en": "It is green and shaped like a light bulb.",
             "tr": "Yeşildir ve ampule benzer."
-          }
+          },
+          "level": 1
         },
         {
           "id": "kiwi",
@@ -677,7 +914,8 @@
           "why": {
             "en": "It is green inside and shaped like a small rugby ball.",
             "tr": "İçi yeşildir, şekli küçük bir ragbi topuna benzer."
-          }
+          },
+          "level": 2
         },
         {
           "id": "mango",
@@ -689,7 +927,11 @@
           "why": {
             "en": "It is the national fruit of India and is orange inside.",
             "tr": "Hindistan'ın milli meyvesidir, içi turuncudur."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "apricot"
+          ]
         },
         {
           "id": "coconut",
@@ -701,7 +943,8 @@
           "why": {
             "en": "Coconut-scented suntan lotion.",
             "tr": "Hindistan cevizi kokulu güneş kremi."
-          }
+          },
+          "level": 2
         },
         {
           "id": "blueberry",
@@ -713,7 +956,174 @@
           "why": {
             "en": "A small blue fruit used in muffins.",
             "tr": "Muffin’lerde kullanılan küçük mavi meyve."
-          }
+          },
+          "level": 1
+        },
+        {
+          "id": "pomegranate",
+          "clue": "♦️♦️♦️",
+          "answers": {
+            "en": "Pomegranate",
+            "tr": "Nar"
+          },
+          "why": {
+            "en": "Inside are hundreds of seeds like red jewels.",
+            "tr": "İçinde kırmızı mücevher gibi yüzlerce tane vardır."
+          },
+          "level": 1
+        },
+        {
+          "id": "tangerine",
+          "clue": "🔸🖐️",
+          "answers": {
+            "en": "Tangerine",
+            "tr": "Mandalina"
+          },
+          "why": {
+            "en": "It is small and orange, and easy to peel by hand.",
+            "tr": "Küçük ve turuncudur, elle kolayca soyulur."
+          },
+          "level": 1
+        },
+        {
+          "id": "avocado",
+          "clue": "🐊🌰",
+          "answers": {
+            "en": "Avocado",
+            "tr": "Avokado"
+          },
+          "why": {
+            "en": "Its skin is bumpy like a crocodile and it has one big seed.",
+            "tr": "Kabuğu timsah derisi gibidir, tek büyük çekirdeği vardır."
+          },
+          "level": 1
+        },
+        {
+          "id": "dragon-fruit",
+          "clue": "🐉🍴",
+          "answers": {
+            "en": "Dragon fruit",
+            "tr": "Ejder meyvesi"
+          },
+          "why": {
+            "en": "Its name comes from a dragon.",
+            "tr": "Adını ejderhadan alır."
+          },
+          "level": 1
+        },
+        {
+          "id": "tomato",
+          "clue": "🥫🥗",
+          "answers": {
+            "en": "Tomato",
+            "tr": "Domates"
+          },
+          "why": {
+            "en": "It goes in tins and salads, and it is really a fruit.",
+            "tr": "Konservede ve salatada olur, aslında bir meyvedir."
+          },
+          "level": 1
+        },
+        {
+          "id": "fig",
+          "clue": "🟪🌱",
+          "answers": {
+            "en": "Fig",
+            "tr": "İncir"
+          },
+          "why": {
+            "en": "It is purple outside and full of tiny seeds.",
+            "tr": "Dışı mordur, içi minik çekirdek doludur."
+          },
+          "level": 2
+        },
+        {
+          "id": "plum",
+          "clue": "💜🗿",
+          "answers": {
+            "en": "Plum",
+            "tr": "Erik"
+          },
+          "why": {
+            "en": "It can be purple and has a stone inside.",
+            "tr": "Mor olabilir, içinde taş gibi çekirdeği vardır."
+          },
+          "level": 2,
+          "confusable": [
+            "fig",
+            "grape"
+          ]
+        },
+        {
+          "id": "melon",
+          "clue": "🏐👃",
+          "answers": {
+            "en": "Melon",
+            "tr": "Kavun"
+          },
+          "why": {
+            "en": "It is round like a ball and smells lovely.",
+            "tr": "Top gibi yuvarlaktır, güzel kokar."
+          },
+          "level": 2
+        },
+        {
+          "id": "date-fruit",
+          "clue": "📅🟫",
+          "answers": {
+            "en": "Date",
+            "tr": "Hurma"
+          },
+          "why": {
+            "en": "It is brown, and in English a calendar day is also a \"date\".",
+            "tr": "Kahverengidir; İngilizcede \"date\" hem hurma hem tarih demektir."
+          },
+          "level": 2,
+          "langs": [
+            "en"
+          ]
+        },
+        {
+          "id": "mulberry",
+          "clue": "🦋👘",
+          "answers": {
+            "en": "Mulberry",
+            "tr": "Dut"
+          },
+          "why": {
+            "en": "Silkworms eat its leaves, and silk makes fine clothes.",
+            "tr": "İpek böceği yaprağını yer, ipekten kıyafet yapılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "apricot",
+          "clue": "☀️👂",
+          "answers": {
+            "en": "Apricot",
+            "tr": "Kayısı"
+          },
+          "why": {
+            "en": "It is dried in the sun, and then it looks a bit like an ear.",
+            "tr": "Güneşte kurutulur, kurusu kulağa benzer."
+          },
+          "level": 2
+        },
+        {
+          "id": "blackberry",
+          "clue": "🖤🦔",
+          "answers": {
+            "en": "Blackberry",
+            "tr": "Böğürtlen"
+          },
+          "why": {
+            "en": "It is black and its bush is prickly like a hedgehog.",
+            "tr": "Siyahtır, çalısı kirpi gibi dikenlidir."
+          },
+          "level": 2,
+          "confusable": [
+            "blueberry"
+          ]
         }
       ]
     },
@@ -730,7 +1140,8 @@
           "why": {
             "en": "It is round and can have mushrooms on top.",
             "tr": "Yuvarlaktır, üstünde mantar olabilir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "hamburger",
@@ -742,7 +1153,8 @@
           "why": {
             "en": "A patty and lettuce go between two pieces of bread.",
             "tr": "İki ekmeğin arasına köfte ve marul konur."
-          }
+          },
+          "level": 1
         },
         {
           "id": "ice-cream",
@@ -754,7 +1166,8 @@
           "why": {
             "en": "It is a cold, sweet treat eaten with a spoon.",
             "tr": "Soğuk ve tatlı bir ikram, kaşıkla yenir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "chocolate",
@@ -766,7 +1179,11 @@
           "why": {
             "en": "It is brown and sweet.",
             "tr": "Kahverengi ve tatlıdır."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "hazelnut"
+          ]
         },
         {
           "id": "bread",
@@ -778,7 +1195,8 @@
           "why": {
             "en": "Bread is baked in an oven from flour.",
             "tr": "Ekmek, undan yapılıp fırında pişirilir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "egg",
@@ -790,7 +1208,8 @@
           "why": {
             "en": "A chick comes out of it, and it can be fried.",
             "tr": "Civciv ondan çıkar; tavada da pişirilir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "rice",
@@ -802,7 +1221,8 @@
           "why": {
             "en": "Rice balls are made from it, and it is cooked in water.",
             "tr": "Pirinç topları ondan yapılır; suda pişirilir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "soup",
@@ -814,7 +1234,8 @@
           "why": {
             "en": "It is a warm liquid food eaten from a bowl.",
             "tr": "Kaseden yenen sıcak bir sıvı yemektir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "cake",
@@ -826,7 +1247,11 @@
           "why": {
             "en": "It is a sweet treat often served at birthdays.",
             "tr": "Doğum günlerinde sıkça servis edilen tatlıdır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "cotton-candy"
+          ]
         },
         {
           "id": "honey",
@@ -838,7 +1263,225 @@
           "why": {
             "en": "Bees make it from flower nectar.",
             "tr": "Arılar çiçek nektarından yapar."
-          }
+          },
+          "level": 1
+        },
+        {
+          "id": "spaghetti",
+          "clue": "🧵🍅",
+          "answers": {
+            "en": "Spaghetti",
+            "tr": "Spagetti"
+          },
+          "why": {
+            "en": "It is long like string and goes with tomato sauce.",
+            "tr": "İp gibi uzundur, domates sosuyla yenir."
+          },
+          "level": 1
+        },
+        {
+          "id": "popcorn",
+          "clue": "🎥🧨",
+          "answers": {
+            "en": "Popcorn",
+            "tr": "Patlamış mısır"
+          },
+          "why": {
+            "en": "It goes pop, and you eat it at the cinema.",
+            "tr": "Pat pat patlar, sinemada yenir."
+          },
+          "level": 1
+        },
+        {
+          "id": "salad",
+          "clue": "🥒🥦",
+          "answers": {
+            "en": "Salad",
+            "tr": "Salata"
+          },
+          "why": {
+            "en": "Chopped vegetables mixed in a bowl.",
+            "tr": "Doğranmış sebzeler bir kâsede karıştırılır."
+          },
+          "level": 1
+        },
+        {
+          "id": "cheese",
+          "clue": "🐭🟨",
+          "answers": {
+            "en": "Cheese",
+            "tr": "Peynir"
+          },
+          "why": {
+            "en": "It is yellow, and mice love it in cartoons.",
+            "tr": "Sarıdır, çizgi filmlerde fareler ona bayılır."
+          },
+          "level": 1,
+          "confusable": [
+            "milk"
+          ]
+        },
+        {
+          "id": "milk",
+          "clue": "🐄🍼",
+          "answers": {
+            "en": "Milk",
+            "tr": "Süt"
+          },
+          "why": {
+            "en": "It comes from cows, and babies drink it.",
+            "tr": "İnekten gelir, bebekler içer."
+          },
+          "level": 1
+        },
+        {
+          "id": "tea",
+          "clue": "☕🍃",
+          "answers": {
+            "en": "Tea",
+            "tr": "Çay"
+          },
+          "why": {
+            "en": "A hot drink made from leaves.",
+            "tr": "Yapraktan yapılan sıcak bir içecektir."
+          },
+          "level": 1
+        },
+        {
+          "id": "hazelnut",
+          "clue": "🐿️🤎",
+          "answers": {
+            "en": "Hazelnut",
+            "tr": "Fındık"
+          },
+          "why": {
+            "en": "It is brown, and squirrels store it.",
+            "tr": "Kahverengidir, sincaplar saklar."
+          },
+          "level": 1
+        },
+        {
+          "id": "ayran",
+          "clue": "🧂🐑",
+          "answers": {
+            "en": "Ayran",
+            "tr": "Ayran"
+          },
+          "why": {
+            "en": "A salty drink made from yoghurt.",
+            "tr": "Koyun veya inek yoğurdundan yapılan tuzlu içecektir."
+          },
+          "level": 2,
+          "langs": [
+            "tr"
+          ]
+        },
+        {
+          "id": "doner",
+          "clue": "🥙🌪️",
+          "answers": {
+            "en": "Doner kebab",
+            "tr": "Döner"
+          },
+          "why": {
+            "en": "The meat turns round and round and goes in bread.",
+            "tr": "Et döne döne pişer, ekmek arasına konur."
+          },
+          "level": 2
+        },
+        {
+          "id": "cookie",
+          "clue": "🎅😋",
+          "answers": {
+            "en": "Cookie",
+            "tr": "Kurabiye"
+          },
+          "why": {
+            "en": "Children leave this treat for Santa.",
+            "tr": "Filmlerde çocuklar Noel Baba'ya bunu bırakır."
+          },
+          "level": 2,
+          "confusable": [
+            "cake"
+          ]
+        },
+        {
+          "id": "ketchup",
+          "clue": "🍟🔻",
+          "answers": {
+            "en": "Ketchup",
+            "tr": "Ketçap"
+          },
+          "why": {
+            "en": "It is red, and you dip chips in it.",
+            "tr": "Kırmızıdır, patates kızartması batırılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "carrot",
+          "clue": "👀🟧",
+          "answers": {
+            "en": "Carrot",
+            "tr": "Havuç"
+          },
+          "why": {
+            "en": "It is orange, and people say it is good for your eyes.",
+            "tr": "Turuncudur, gözlere iyi geldiği söylenir."
+          },
+          "level": 2
+        },
+        {
+          "id": "onion",
+          "clue": "😭🧄",
+          "answers": {
+            "en": "Onion",
+            "tr": "Soğan"
+          },
+          "why": {
+            "en": "It makes you cry when you cut it, and garlic is its relative.",
+            "tr": "Doğrarken ağlatır, sarımsağın akrabasıdır."
+          },
+          "level": 2
+        },
+        {
+          "id": "cotton-candy",
+          "clue": "🎪🌸",
+          "answers": {
+            "en": "Candy floss",
+            "tr": "Pamuk şeker"
+          },
+          "why": {
+            "en": "It is pink and fluffy, and sold at the funfair.",
+            "tr": "Pembe ve pamuk gibidir, lunaparkta satılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "olive",
+          "clue": "🕊️⚫",
+          "answers": {
+            "en": "Olive",
+            "tr": "Zeytin"
+          },
+          "why": {
+            "en": "The dove of peace carries its branch, and it can be black.",
+            "tr": "Barış güvercini dalını taşır, siyahı da vardır."
+          },
+          "level": 2
+        },
+        {
+          "id": "black-pepper",
+          "clue": "🤧🌑",
+          "answers": {
+            "en": "Black pepper",
+            "tr": "Karabiber"
+          },
+          "why": {
+            "en": "A dark powder that makes you sneeze.",
+            "tr": "Hapşırtan koyu renkli bir tozdur."
+          },
+          "level": 2
         }
       ]
     },
@@ -855,7 +1498,8 @@
           "why": {
             "en": "Players try to score goals into the net.",
             "tr": "Oyuncular kaleye gol atmaya çalışır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "basketball",
@@ -867,7 +1511,8 @@
           "why": {
             "en": "Tall players throw the ball into a basket.",
             "tr": "Uzun boylu oyuncular topu sepete atar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "swimming",
@@ -879,7 +1524,8 @@
           "why": {
             "en": "Swimmers race in the pool wearing goggles.",
             "tr": "Yüzücüler havuzda gözlük takarak yarışır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "running",
@@ -891,7 +1537,11 @@
           "why": {
             "en": "Runners race against the clock.",
             "tr": "Koşucular saate karşı yarışır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "cycling"
+          ]
         },
         {
           "id": "skiing",
@@ -903,7 +1553,11 @@
           "why": {
             "en": "It is done on snowy mountain slopes.",
             "tr": "Karlı dağ yamaçlarında yapılır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "ice-skating"
+          ]
         },
         {
           "id": "cycling",
@@ -915,7 +1569,8 @@
           "why": {
             "en": "Your feet turn the pedals round and round.",
             "tr": "Ayaklar pedalları durmadan çevirir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "boxing",
@@ -927,7 +1582,8 @@
           "why": {
             "en": "Two athletes in gloves face each other in a ring.",
             "tr": "Eldivenli iki sporcu ringde karşılaşır."
-          }
+          },
+          "level": 1
         },
         {
           "id": "volleyball",
@@ -939,7 +1595,8 @@
           "why": {
             "en": "A ball is hit over a net with the hands.",
             "tr": "Top, ağın üzerinden ellerle vurularak geçirilir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "gymnastics",
@@ -951,7 +1608,8 @@
           "why": {
             "en": "Athletes twirl ribbons and turn upside down.",
             "tr": "Sporcular kurdele çevirir, baş aşağı döner."
-          }
+          },
+          "level": 2
         },
         {
           "id": "golf",
@@ -963,7 +1621,254 @@
           "why": {
             "en": "A small ball is hit into a hole in the grass.",
             "tr": "Küçük top, çimdeki deliğe sokulur."
-          }
+          },
+          "level": 2
+        },
+        {
+          "id": "archery",
+          "clue": "🎯🍎",
+          "answers": {
+            "en": "Archery",
+            "tr": "Okçuluk"
+          },
+          "why": {
+            "en": "You aim at a target; in a legend it was an apple.",
+            "tr": "Hedefe nişan alınır; efsanede hedef bir elmadır."
+          },
+          "level": 1
+        },
+        {
+          "id": "karate",
+          "clue": "🥋✋",
+          "answers": {
+            "en": "Karate",
+            "tr": "Karate"
+          },
+          "why": {
+            "en": "Athletes wear a white suit and strike with their hands.",
+            "tr": "Sporcular beyaz kıyafet giyer, elle vuruş yapar."
+          },
+          "level": 1,
+          "confusable": [
+            "boxing"
+          ]
+        },
+        {
+          "id": "chess",
+          "clue": "🤔⬛⬜",
+          "answers": {
+            "en": "Chess",
+            "tr": "Satranç"
+          },
+          "why": {
+            "en": "You think hard on a black and white board.",
+            "tr": "Siyah beyaz tahtada düşünerek oynanır."
+          },
+          "level": 1
+        },
+        {
+          "id": "horse-riding",
+          "clue": "🐎👢",
+          "answers": {
+            "en": "Horse riding",
+            "tr": "Binicilik"
+          },
+          "why": {
+            "en": "You wear boots and ride a horse.",
+            "tr": "Çizme giyilir, ata binilir."
+          },
+          "level": 1
+        },
+        {
+          "id": "diving",
+          "clue": "🤿🐠",
+          "answers": {
+            "en": "Diving",
+            "tr": "Dalış"
+          },
+          "why": {
+            "en": "You wear a mask and see fish under water.",
+            "tr": "Maske takılır, su altında balıklar görülür."
+          },
+          "level": 1
+        },
+        {
+          "id": "climbing",
+          "clue": "🐐⛰️",
+          "answers": {
+            "en": "Climbing",
+            "tr": "Tırmanış"
+          },
+          "why": {
+            "en": "You go up steep mountains like a goat.",
+            "tr": "Keçi gibi dik dağlara çıkılır."
+          },
+          "level": 1
+        },
+        {
+          "id": "bowling",
+          "clue": "💥🔟",
+          "answers": {
+            "en": "Bowling",
+            "tr": "Bowling"
+          },
+          "why": {
+            "en": "You knock down ten pins with a ball.",
+            "tr": "Topla on labut devrilir."
+          },
+          "level": 1
+        },
+        {
+          "id": "parachuting",
+          "clue": "☂️😱",
+          "answers": {
+            "en": "Parachuting",
+            "tr": "Paraşütle atlama"
+          },
+          "why": {
+            "en": "You jump from the sky under something like a big umbrella.",
+            "tr": "Gökyüzünden dev bir şemsiyeyle atlar gibi inilir."
+          },
+          "level": 1
+        },
+        {
+          "id": "skipping",
+          "clue": "🐸➰",
+          "answers": {
+            "en": "Skipping rope",
+            "tr": "İp atlama"
+          },
+          "why": {
+            "en": "You hop like a frog over a loop of rope.",
+            "tr": "Kurbağa gibi zıplayıp ipin üstünden geçilir."
+          },
+          "level": 1
+        },
+        {
+          "id": "tennis",
+          "clue": "🍓🤍",
+          "answers": {
+            "en": "Tennis",
+            "tr": "Tenis"
+          },
+          "why": {
+            "en": "At Wimbledon players wear white and fans eat strawberries.",
+            "tr": "Wimbledon'da oyuncular beyaz giyer, seyirciler çilek yer."
+          },
+          "level": 2
+        },
+        {
+          "id": "ice-skating",
+          "clue": "🩰🌨️",
+          "answers": {
+            "en": "Ice skating",
+            "tr": "Buz pateni"
+          },
+          "why": {
+            "en": "It is like dancing in the cold.",
+            "tr": "Soğukta dans etmek gibidir."
+          },
+          "level": 2
+        },
+        {
+          "id": "fishing",
+          "clue": "🐡⏳",
+          "answers": {
+            "en": "Fishing",
+            "tr": "Balık tutma"
+          },
+          "why": {
+            "en": "You wait patiently for a fish.",
+            "tr": "Balık için sabırla beklenir."
+          },
+          "level": 2,
+          "confusable": [
+            "diving"
+          ]
+        },
+        {
+          "id": "weightlifting",
+          "clue": "💪🐜",
+          "answers": {
+            "en": "Weightlifting",
+            "tr": "Halter"
+          },
+          "why": {
+            "en": "Like an ant, you lift very heavy things.",
+            "tr": "Karınca gibi çok ağır şeyler kaldırılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "badminton",
+          "clue": "🐦🕸️",
+          "answers": {
+            "en": "Badminton",
+            "tr": "Badminton"
+          },
+          "why": {
+            "en": "Something with feathers flies over a net.",
+            "tr": "Tüylü bir top filenin üstünden uçar."
+          },
+          "level": 2
+        },
+        {
+          "id": "sailing",
+          "clue": "🌬️🏆",
+          "answers": {
+            "en": "Sailing",
+            "tr": "Yelken"
+          },
+          "why": {
+            "en": "You race using only the wind.",
+            "tr": "Yalnızca rüzgârla yarışılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "yoga",
+          "clue": "😌🐍",
+          "answers": {
+            "en": "Yoga",
+            "tr": "Yoga"
+          },
+          "why": {
+            "en": "It is calm, and one pose is called the cobra.",
+            "tr": "Sakinleştirir, bir hareketinin adı kobradır."
+          },
+          "level": 2
+        },
+        {
+          "id": "baseball",
+          "clue": "🦇🧢",
+          "answers": {
+            "en": "Baseball",
+            "tr": "Beyzbol"
+          },
+          "why": {
+            "en": "You hit with a \"bat\" and wear a cap.",
+            "tr": "İngilizcede \"bat\" hem sopa hem yarasa demektir."
+          },
+          "level": 2,
+          "langs": [
+            "en"
+          ]
+        },
+        {
+          "id": "cricket",
+          "clue": "🦗🎽",
+          "answers": {
+            "en": "Cricket",
+            "tr": "Kriket"
+          },
+          "why": {
+            "en": "In English this insect has the same name as the sport.",
+            "tr": "İngilizcede \"cricket\" hem cırcır böceği hem kriket demektir."
+          },
+          "level": 2,
+          "langs": [
+            "en"
+          ]
         }
       ]
     },
@@ -980,7 +1885,14 @@
           "why": {
             "en": "You need a key to start it and drive it on the road.",
             "tr": "Çalıştırmak için anahtar gerekir, yolda sürülür."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "taxi",
+            "police-car",
+            "racing-car",
+            "caravan"
+          ]
         },
         {
           "id": "bus",
@@ -992,7 +1904,8 @@
           "why": {
             "en": "Students often ride it to school.",
             "tr": "Öğrenciler okula sık sık bununla gider."
-          }
+          },
+          "level": 1
         },
         {
           "id": "train",
@@ -1004,7 +1917,12 @@
           "why": {
             "en": "It runs on tracks, and you buy a ticket for it.",
             "tr": "Raylar üzerinde gider, bileti alınır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "metro",
+            "tram"
+          ]
         },
         {
           "id": "airplane",
@@ -1016,7 +1934,11 @@
           "why": {
             "en": "You pack a suitcase and fly through the clouds.",
             "tr": "Bavul hazırlanır, bulutların üstünde uçulur."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "hot-air-balloon"
+          ]
         },
         {
           "id": "boat",
@@ -1028,7 +1950,11 @@
           "why": {
             "en": "A sailor uses an anchor and a compass at sea.",
             "tr": "Denizci denizde çapa ve pusula kullanır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "cargo-ship"
+          ]
         },
         {
           "id": "bicycle",
@@ -1040,7 +1966,11 @@
           "why": {
             "en": "It has two wheels, a bell and pedals for your legs.",
             "tr": "İki tekerleği, bir zili ve pedalları vardır."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "motorcycle"
+          ]
         },
         {
           "id": "helicopter",
@@ -1052,7 +1982,8 @@
           "why": {
             "en": "Its blades spin and it can land on a hospital roof.",
             "tr": "Pervaneleri döner, hastane çatısına inebilir."
-          }
+          },
+          "level": 2
         },
         {
           "id": "rocket",
@@ -1064,7 +1995,11 @@
           "why": {
             "en": "It flies to the moon and carries satellites.",
             "tr": "Aya uçar ve uyduları taşır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "flying-saucer"
+          ]
         },
         {
           "id": "submarine",
@@ -1076,7 +2011,8 @@
           "why": {
             "en": "It goes deep under the sea with a light on.",
             "tr": "Denizin derinliklerine ışıkla dalar."
-          }
+          },
+          "level": 2
         },
         {
           "id": "tractor",
@@ -1088,7 +2024,250 @@
           "why": {
             "en": "Farmers use it to plough fields.",
             "tr": "Çiftçiler tarlayı sürmek için kullanır."
-          }
+          },
+          "level": 1
+        },
+        {
+          "id": "ambulance",
+          "clue": "🚨🩺",
+          "answers": {
+            "en": "Ambulance",
+            "tr": "Ambulans"
+          },
+          "why": {
+            "en": "It takes people to the doctor with flashing lights.",
+            "tr": "Işıklarını yakıp hastaları doktora götürür."
+          },
+          "level": 1
+        },
+        {
+          "id": "fire-engine",
+          "clue": "🧯👨‍🚒",
+          "answers": {
+            "en": "Fire engine",
+            "tr": "İtfaiye aracı"
+          },
+          "why": {
+            "en": "Firefighters ride in it to put out fires.",
+            "tr": "İtfaiyeciler yangın söndürmeye onunla gider."
+          },
+          "level": 1
+        },
+        {
+          "id": "police-car",
+          "clue": "👮🚦",
+          "answers": {
+            "en": "Police car",
+            "tr": "Polis arabası"
+          },
+          "why": {
+            "en": "Officers drive it to keep the roads safe.",
+            "tr": "Polisler yolları güvenli tutmak için kullanır."
+          },
+          "level": 1
+        },
+        {
+          "id": "digger",
+          "clue": "👷🦾",
+          "answers": {
+            "en": "Digger",
+            "tr": "Kepçe"
+          },
+          "why": {
+            "en": "A builder digs with its strong arm.",
+            "tr": "İşçi onun güçlü koluyla kazı yapar."
+          },
+          "level": 1
+        },
+        {
+          "id": "flying-saucer",
+          "clue": "👽🥏",
+          "answers": {
+            "en": "Flying saucer",
+            "tr": "Uçan daire"
+          },
+          "why": {
+            "en": "In stories aliens fly in this disc.",
+            "tr": "Hikâyelerde uzaylılar bu diskle uçar."
+          },
+          "level": 1
+        },
+        {
+          "id": "bin-lorry",
+          "clue": "🚮🤢",
+          "answers": {
+            "en": "Bin lorry",
+            "tr": "Çöp kamyonu"
+          },
+          "why": {
+            "en": "It collects the smelly rubbish.",
+            "tr": "Kötü kokan çöpleri toplar."
+          },
+          "level": 1
+        },
+        {
+          "id": "pram",
+          "clue": "👶🛒",
+          "answers": {
+            "en": "Pram",
+            "tr": "Bebek arabası"
+          },
+          "why": {
+            "en": "You push a baby in it.",
+            "tr": "İçine bebek konur, itilerek sürülür."
+          },
+          "level": 1
+        },
+        {
+          "id": "ice-cream-van",
+          "clue": "🍦🚏",
+          "answers": {
+            "en": "Ice cream van",
+            "tr": "Dondurma arabası"
+          },
+          "why": {
+            "en": "It stops in your street and sells something cold.",
+            "tr": "Sokakta durup soğuk bir tatlı satar."
+          },
+          "level": 1
+        },
+        {
+          "id": "caravan",
+          "clue": "🏡🚙",
+          "answers": {
+            "en": "Caravan",
+            "tr": "Karavan"
+          },
+          "why": {
+            "en": "It is a little house pulled along the road.",
+            "tr": "Yolda giden küçük bir evdir."
+          },
+          "level": 1
+        },
+        {
+          "id": "taxi",
+          "clue": "🙋💵",
+          "answers": {
+            "en": "Taxi",
+            "tr": "Taksi"
+          },
+          "why": {
+            "en": "You raise your hand to stop it and pay for the ride.",
+            "tr": "El kaldırıp durdurulur, yol parası ödenir."
+          },
+          "level": 2
+        },
+        {
+          "id": "motorcycle",
+          "clue": "⛑️💨",
+          "answers": {
+            "en": "Motorcycle",
+            "tr": "Motosiklet"
+          },
+          "why": {
+            "en": "You wear a helmet and feel the wind.",
+            "tr": "Kask takılır, rüzgâr hissedilir."
+          },
+          "level": 2
+        },
+        {
+          "id": "cargo-ship",
+          "clue": "📦🐋",
+          "answers": {
+            "en": "Cargo ship",
+            "tr": "Yük gemisi"
+          },
+          "why": {
+            "en": "It carries boxes across the ocean where whales live.",
+            "tr": "Kutuları balinaların yaşadığı okyanustan geçirir."
+          },
+          "level": 2
+        },
+        {
+          "id": "hot-air-balloon",
+          "clue": "♨️⛅",
+          "answers": {
+            "en": "Hot air balloon",
+            "tr": "Sıcak hava balonu"
+          },
+          "why": {
+            "en": "Hot air lifts it into the sky.",
+            "tr": "Sıcak hava onu gökyüzüne kaldırır."
+          },
+          "level": 2
+        },
+        {
+          "id": "lorry",
+          "clue": "🏭🏪",
+          "answers": {
+            "en": "Lorry",
+            "tr": "Kamyon"
+          },
+          "why": {
+            "en": "It carries goods from the factory to the shop.",
+            "tr": "Fabrikadan dükkâna mal taşır."
+          },
+          "level": 2,
+          "confusable": [
+            "cargo-ship",
+            "bin-lorry",
+            "digger"
+          ]
+        },
+        {
+          "id": "metro",
+          "clue": "⬇️🚉",
+          "answers": {
+            "en": "Underground train",
+            "tr": "Metro"
+          },
+          "why": {
+            "en": "Its station is under the ground.",
+            "tr": "İstasyonu yerin altındadır."
+          },
+          "level": 2,
+          "confusable": [
+            "tram"
+          ]
+        },
+        {
+          "id": "tram",
+          "clue": "⚡🏙️",
+          "answers": {
+            "en": "Tram",
+            "tr": "Tramvay"
+          },
+          "why": {
+            "en": "It runs on electricity through city streets.",
+            "tr": "Elektrikle çalışır, şehir içinde gider."
+          },
+          "level": 2
+        },
+        {
+          "id": "carriage",
+          "clue": "🎃🐴",
+          "answers": {
+            "en": "Carriage",
+            "tr": "At arabası"
+          },
+          "why": {
+            "en": "Cinderella's was made from a pumpkin and pulled by horses.",
+            "tr": "Külkedisi'ninki balkabağından yapılmıştı, atlar çekerdi."
+          },
+          "level": 2
+        },
+        {
+          "id": "racing-car",
+          "clue": "🚥⛽",
+          "answers": {
+            "en": "Racing car",
+            "tr": "Yarış arabası"
+          },
+          "why": {
+            "en": "It waits for the start lights and stops for fuel.",
+            "tr": "Start ışığını bekler, yakıt molası verir."
+          },
+          "level": 2
         }
       ]
     },
@@ -1105,7 +2284,8 @@
           "why": {
             "en": "Royal guards, the London Eye and rainy days.",
             "tr": "Kraliyet muhafızları, Londra Gözü ve yağmurlu günler."
-          }
+          },
+          "level": 1
         },
         {
           "id": "paris",
@@ -1117,7 +2297,8 @@
           "why": {
             "en": "Croissants, painters and roses are all linked to this city.",
             "tr": "Kruvasan, ressamlar ve güller bu şehirle ilişkilidir."
-          }
+          },
+          "level": 1
         },
         {
           "id": "new-york",
@@ -1129,7 +2310,8 @@
           "why": {
             "en": "The Statue of Liberty, bagels and the American eagle.",
             "tr": "Özgürlük Anıtı, bagel ve Amerika'nın simgesi kartal."
-          }
+          },
+          "level": 1
         },
         {
           "id": "tokyo",
@@ -1141,7 +2323,8 @@
           "why": {
             "en": "Sushi, a red torii gate and Japanese flags.",
             "tr": "Suşi, kırmızı torii kapısı ve Japon bayrakları."
-          }
+          },
+          "level": 1
         },
         {
           "id": "istanbul",
@@ -1153,7 +2336,11 @@
           "why": {
             "en": "This city sits on two continents, joined by bridges and ferries.",
             "tr": "Bu şehir iki kıtada yer alır; köprüler ve vapurlarla bağlanır."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "san-francisco"
+          ]
         },
         {
           "id": "rome",
@@ -1165,7 +2352,11 @@
           "why": {
             "en": "The Trevi Fountain, scooters and the wolf from the city's legend.",
             "tr": "Trevi Çeşmesi, scooter'lar ve şehrin efsanesindeki kurt."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "venice"
+          ]
         },
         {
           "id": "dubai",
@@ -1177,7 +2368,8 @@
           "why": {
             "en": "Very tall buildings, luxury and yachts.",
             "tr": "Çok yüksek binalar, lüks ve yatlar."
-          }
+          },
+          "level": 1
         },
         {
           "id": "sydney",
@@ -1189,7 +2381,8 @@
           "why": {
             "en": "The opera house, sailing boats and sharks off the coast.",
             "tr": "Opera binası, yelkenliler ve kıyıdaki köpekbalıkları."
-          }
+          },
+          "level": 2
         },
         {
           "id": "moscow",
@@ -1201,7 +2394,8 @@
           "why": {
             "en": "Onion-shaped domes, space rockets and cold winters.",
             "tr": "Soğan biçimli kubbeler, uzay roketleri ve soğuk kışlar."
-          }
+          },
+          "level": 2
         },
         {
           "id": "rio",
@@ -1213,7 +2407,238 @@
           "why": {
             "en": "A cable car up the mountain, samba music and colourful parrots.",
             "tr": "Dağa çıkan teleferik, samba müziği ve renkli papağanlar."
-          }
+          },
+          "level": 2
+        },
+        {
+          "id": "antalya",
+          "clue": "🌞🏨",
+          "answers": {
+            "en": "Antalya",
+            "tr": "Antalya"
+          },
+          "why": {
+            "en": "A sunny Turkish city full of holiday hotels.",
+            "tr": "Güneşli, tatil otelleriyle dolu şehirdir."
+          },
+          "level": 1
+        },
+        {
+          "id": "cairo",
+          "clue": "🐪🏺",
+          "answers": {
+            "en": "Cairo",
+            "tr": "Kahire"
+          },
+          "why": {
+            "en": "Camels and ancient Egyptian treasures.",
+            "tr": "Develer ve Eski Mısır hazineleri."
+          },
+          "level": 1
+        },
+        {
+          "id": "amsterdam",
+          "clue": "🚲🏘️",
+          "answers": {
+            "en": "Amsterdam",
+            "tr": "Amsterdam"
+          },
+          "why": {
+            "en": "Bicycles everywhere and narrow canal houses.",
+            "tr": "Her yerde bisiklet ve kanal kenarında dar evler."
+          },
+          "level": 1
+        },
+        {
+          "id": "venice",
+          "clue": "🚣🏠",
+          "answers": {
+            "en": "Venice",
+            "tr": "Venedik"
+          },
+          "why": {
+            "en": "You travel by boat between the houses.",
+            "tr": "Evlerin arasında kayıkla gezilir."
+          },
+          "level": 1
+        },
+        {
+          "id": "mecca",
+          "clue": "🕋🧎",
+          "answers": {
+            "en": "Mecca",
+            "tr": "Mekke"
+          },
+          "why": {
+            "en": "The Kaaba is in this city, and Muslims pray towards it.",
+            "tr": "Kâbe bu şehirdedir, Müslümanlar ona doğru namaz kılar."
+          },
+          "level": 1
+        },
+        {
+          "id": "ankara",
+          "clue": "🐈⚖️",
+          "answers": {
+            "en": "Ankara",
+            "tr": "Ankara"
+          },
+          "why": {
+            "en": "A famous white cat and the capital where laws are made.",
+            "tr": "Beyaz kedisi ünlüdür; yasalar bu başkentte yapılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "izmir",
+          "clue": "🕰️🌇",
+          "answers": {
+            "en": "Izmir",
+            "tr": "İzmir"
+          },
+          "why": {
+            "en": "A famous clock tower and sunsets by the sea.",
+            "tr": "Saat Kulesi ve deniz kenarında gün batımı."
+          },
+          "level": 2
+        },
+        {
+          "id": "berlin",
+          "clue": "🧱🌭",
+          "answers": {
+            "en": "Berlin",
+            "tr": "Berlin"
+          },
+          "why": {
+            "en": "A famous wall and curried sausages.",
+            "tr": "Ünlü duvarı ve sosisi."
+          },
+          "level": 2
+        },
+        {
+          "id": "barcelona",
+          "clue": "⛪🦎",
+          "answers": {
+            "en": "Barcelona",
+            "tr": "Barselona"
+          },
+          "why": {
+            "en": "A giant church and a colourful mosaic lizard.",
+            "tr": "Dev kilisesi ve rengârenk mozaik kertenkelesi."
+          },
+          "level": 2
+        },
+        {
+          "id": "athens",
+          "clue": "🦉🥇",
+          "answers": {
+            "en": "Athens",
+            "tr": "Atina"
+          },
+          "why": {
+            "en": "The goddess Athena's owl and the first modern Olympics.",
+            "tr": "Tanrıça Athena'nın baykuşu ve ilk modern olimpiyatlar."
+          },
+          "level": 2
+        },
+        {
+          "id": "beijing",
+          "clue": "🦆🏮",
+          "answers": {
+            "en": "Beijing",
+            "tr": "Pekin"
+          },
+          "why": {
+            "en": "Its roast duck is famous, and red lanterns decorate it.",
+            "tr": "Ördeği ünlüdür, kırmızı fenerlerle süslenir."
+          },
+          "level": 2,
+          "confusable": [
+            "tokyo"
+          ]
+        },
+        {
+          "id": "los-angeles",
+          "clue": "🎬🤩",
+          "answers": {
+            "en": "Los Angeles",
+            "tr": "Los Angeles"
+          },
+          "why": {
+            "en": "Films and film stars: Hollywood is here.",
+            "tr": "Filmler ve yıldızlar: Hollywood buradadır."
+          },
+          "level": 2
+        },
+        {
+          "id": "copenhagen",
+          "clue": "🧜‍♀️👸",
+          "answers": {
+            "en": "Copenhagen",
+            "tr": "Kopenhag"
+          },
+          "why": {
+            "en": "The Little Mermaid statue sits by the water.",
+            "tr": "Küçük Deniz Kızı heykeli su kenarındadır."
+          },
+          "level": 2
+        },
+        {
+          "id": "zurich",
+          "clue": "🏦⌚",
+          "answers": {
+            "en": "Zurich",
+            "tr": "Zürih"
+          },
+          "why": {
+            "en": "A Swiss city known for banks and watches.",
+            "tr": "Bankaları ve saatleriyle bilinen İsviçre şehridir."
+          },
+          "level": 2
+        },
+        {
+          "id": "san-francisco",
+          "clue": "🌁🚋",
+          "answers": {
+            "en": "San Francisco",
+            "tr": "San Francisco"
+          },
+          "why": {
+            "en": "A foggy bridge and old cable cars.",
+            "tr": "Sisli köprüsü ve eski tramvayları."
+          },
+          "level": 2
+        },
+        {
+          "id": "gaziantep",
+          "clue": "🥜🍯",
+          "answers": {
+            "en": "Gaziantep",
+            "tr": "Gaziantep"
+          },
+          "why": {
+            "en": "Famous for pistachio baklava.",
+            "tr": "Fıstıklı baklavasıyla ünlüdür."
+          },
+          "level": 2,
+          "langs": [
+            "tr"
+          ]
+        },
+        {
+          "id": "trabzon",
+          "clue": "🐟🍵",
+          "answers": {
+            "en": "Trabzon",
+            "tr": "Trabzon"
+          },
+          "why": {
+            "en": "Anchovies and tea from the Black Sea.",
+            "tr": "Hamsisi ve Karadeniz çayı."
+          },
+          "level": 2,
+          "langs": [
+            "tr"
+          ]
         }
       ]
     },
@@ -1230,7 +2655,11 @@
           "why": {
             "en": "A tree, a stocking and a star on top.",
             "tr": "Ağaç, çorap ve tepedeki yıldız."
-          }
+          },
+          "level": 1,
+          "confusable": [
+            "new-year"
+          ]
         },
         {
           "id": "halloween",
@@ -1242,7 +2671,8 @@
           "why": {
             "en": "Ghosts and spiders on an autumn night.",
             "tr": "Sonbahar gecesinde hayaletler ve örümcekler."
-          }
+          },
+          "level": 1
         },
         {
           "id": "new-year",
@@ -1254,7 +2684,8 @@
           "why": {
             "en": "Fireworks and the clock at midnight.",
             "tr": "Havai fişekler ve gece yarısı saati."
-          }
+          },
+          "level": 1
         },
         {
           "id": "valentines",
@@ -1266,7 +2697,8 @@
           "why": {
             "en": "Love letters, a heart gift and Cupid's arrow.",
             "tr": "Aşk mektupları, kalp hediyesi ve Cupid'in oku."
-          }
+          },
+          "level": 1
         },
         {
           "id": "birthday",
@@ -1278,7 +2710,8 @@
           "why": {
             "en": "Party hats, streamers and a song sung for you.",
             "tr": "Parti şapkaları, serpantinler ve sizin için söylenen şarkı."
-          }
+          },
+          "level": 1
         },
         {
           "id": "mothers-day",
@@ -1290,7 +2723,8 @@
           "why": {
             "en": "Flowers and a thank-you to mum.",
             "tr": "Çiçekler ve anneye teşekkür."
-          }
+          },
+          "level": 1
         },
         {
           "id": "teachers-day",
@@ -1302,7 +2736,12 @@
           "why": {
             "en": "A school gift for the person who teaches you.",
             "tr": "Sizi okutan kişiye okul hediyesi."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "first-school-day",
+            "graduation"
+          ]
         },
         {
           "id": "summer-holiday",
@@ -1314,7 +2753,11 @@
           "why": {
             "en": "Beach umbrella, a camper van and holiday photos.",
             "tr": "Plaj şemsiyesi, karavan ve tatil fotoğrafları."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "camping-trip"
+          ]
         },
         {
           "id": "wedding",
@@ -1326,7 +2769,8 @@
           "why": {
             "en": "A church, rings and a bride.",
             "tr": "Kilise, yüzükler ve gelin."
-          }
+          },
+          "level": 1
         },
         {
           "id": "picnic",
@@ -1338,7 +2782,225 @@
           "why": {
             "en": "A basket of sandwiches out in the sunshine.",
             "tr": "Güneşin altında sandviç sepeti."
-          }
+          },
+          "level": 2,
+          "confusable": [
+            "camping-trip"
+          ]
+        },
+        {
+          "id": "eid-al-fitr",
+          "clue": "🍭🤲",
+          "answers": {
+            "en": "Eid al-Fitr",
+            "tr": "Ramazan Bayramı"
+          },
+          "why": {
+            "en": "Fasting is over: prayers and lots of sweets.",
+            "tr": "Oruç biter; dua edilir, bol bol şeker yenir."
+          },
+          "level": 1,
+          "confusable": [
+            "eid-al-adha"
+          ]
+        },
+        {
+          "id": "eid-al-adha",
+          "clue": "🐏🎁",
+          "answers": {
+            "en": "Eid al-Adha",
+            "tr": "Kurban Bayramı"
+          },
+          "why": {
+            "en": "A sheep and sharing with others.",
+            "tr": "Koç ve başkalarıyla paylaşmak."
+          },
+          "level": 1
+        },
+        {
+          "id": "fathers-day",
+          "clue": "👨💙",
+          "answers": {
+            "en": "Father's Day",
+            "tr": "Babalar Günü"
+          },
+          "why": {
+            "en": "A day to say \"I love you\" to dad.",
+            "tr": "Babaya \"seni seviyorum\" deme günü."
+          },
+          "level": 1
+        },
+        {
+          "id": "lunar-new-year",
+          "clue": "🐲🧧",
+          "answers": {
+            "en": "Lunar New Year",
+            "tr": "Çin Yeni Yılı"
+          },
+          "why": {
+            "en": "Dragon dances and lucky red envelopes.",
+            "tr": "Ejderha dansı ve şans getiren kırmızı zarflar."
+          },
+          "level": 1
+        },
+        {
+          "id": "graduation",
+          "clue": "🎓👏",
+          "answers": {
+            "en": "Graduation",
+            "tr": "Mezuniyet"
+          },
+          "why": {
+            "en": "You finish school and everyone claps.",
+            "tr": "Okul biter, herkes alkışlar."
+          },
+          "level": 1
+        },
+        {
+          "id": "april-fools",
+          "clue": "🤡😂",
+          "answers": {
+            "en": "April Fools' Day",
+            "tr": "1 Nisan"
+          },
+          "why": {
+            "en": "A day for jokes.",
+            "tr": "Şaka günüdür."
+          },
+          "level": 1
+        },
+        {
+          "id": "earth-day",
+          "clue": "🌎♻️",
+          "answers": {
+            "en": "Earth Day",
+            "tr": "Dünya Günü"
+          },
+          "why": {
+            "en": "A day to look after our planet.",
+            "tr": "Gezegenimizi koruma günüdür."
+          },
+          "level": 1
+        },
+        {
+          "id": "camping-trip",
+          "clue": "⛺🌠",
+          "answers": {
+            "en": "Camping trip",
+            "tr": "Kamp"
+          },
+          "why": {
+            "en": "You sleep in a tent and watch the stars.",
+            "tr": "Çadırda uyunur, yıldızlar izlenir."
+          },
+          "level": 1
+        },
+        {
+          "id": "ramadan",
+          "clue": "🌜🍽️",
+          "answers": {
+            "en": "Ramadan",
+            "tr": "Ramazan ayı"
+          },
+          "why": {
+            "en": "People fast all day and eat when evening comes.",
+            "tr": "Gün boyu oruç tutulur, akşam olunca yemek yenir."
+          },
+          "level": 2,
+          "confusable": [
+            "eid-al-fitr"
+          ]
+        },
+        {
+          "id": "childrens-day",
+          "clue": "🧒🌏",
+          "answers": {
+            "en": "Children's Day",
+            "tr": "23 Nisan"
+          },
+          "why": {
+            "en": "In Turkey, children from around the world celebrate on 23 April.",
+            "tr": "Çocuk bayramıdır, dünyanın her yerinden çocuklar kutlar."
+          },
+          "level": 2
+        },
+        {
+          "id": "republic-day",
+          "clue": "🥁📜",
+          "answers": {
+            "en": "Republic Day",
+            "tr": "Cumhuriyet Bayramı"
+          },
+          "why": {
+            "en": "Marching bands celebrate the day Turkey became a republic.",
+            "tr": "Cumhuriyetin ilanı bandolarla kutlanır."
+          },
+          "level": 2
+        },
+        {
+          "id": "easter",
+          "clue": "🐰🔍",
+          "answers": {
+            "en": "Easter",
+            "tr": "Paskalya"
+          },
+          "why": {
+            "en": "You search for eggs hidden by a bunny.",
+            "tr": "Tavşanın sakladığı yumurtalar aranır."
+          },
+          "level": 2
+        },
+        {
+          "id": "diwali",
+          "clue": "🪔🌟",
+          "answers": {
+            "en": "Diwali",
+            "tr": "Diwali"
+          },
+          "why": {
+            "en": "The Hindu festival of lights.",
+            "tr": "Hinduların ışık bayramıdır."
+          },
+          "level": 2
+        },
+        {
+          "id": "first-school-day",
+          "clue": "🚸📓",
+          "answers": {
+            "en": "First day of school",
+            "tr": "Okulun ilk günü"
+          },
+          "why": {
+            "en": "You cross the road with a brand new notebook.",
+            "tr": "Yepyeni defterle okul yoluna çıkılır."
+          },
+          "level": 2
+        },
+        {
+          "id": "book-day",
+          "clue": "📖🦸",
+          "answers": {
+            "en": "World Book Day",
+            "tr": "Dünya Kitap Günü"
+          },
+          "why": {
+            "en": "Children dress up as heroes from books.",
+            "tr": "Çocuklar kitap kahramanı gibi giyinir."
+          },
+          "level": 2
+        },
+        {
+          "id": "sleepover",
+          "clue": "🛌🍿",
+          "answers": {
+            "en": "Sleepover",
+            "tr": "Pijama partisi"
+          },
+          "why": {
+            "en": "You stay the night at a friend's house with snacks.",
+            "tr": "Arkadaşta kalınır, atıştırmalık yenir."
+          },
+          "level": 2
         }
       ]
     }

@@ -97,3 +97,31 @@ test('items limited to one language are never asked in the other', () => {
   assert.ok(!asked('tr').has('pun'));
   assert.ok(asked('en').has('pun'));
 });
+
+const levelled = { id: 'c', items: Array.from({ length: 12 }, (_, i) => ({ id: `i${i}`, clue: `${i}`, level: i < 6 ? 1 : 2, answers: { en: `E${i}`, tr: `T${i}` } })) };
+
+test('easy asks level 1, hard asks level 2 with four options, medium asks both', () => {
+  const asked = difficulty => Array.from({ length: 200 }, () => buildRound(levelled, 'tr', Math.random, { difficulty }));
+  assert.ok(asked('easy').every(r => r.item.level === 1 && r.options.length === 3));
+  assert.ok(asked('hard').every(r => r.item.level === 2 && r.options.length === 4));
+  const medium = asked('medium');
+  assert.ok(medium.every(r => r.options.length === 3));
+  assert.equal(new Set(medium.map(r => r.item.level)).size, 2);
+});
+
+test('hint can remove any wrong option of a four-option round, never the right one', () => {
+  const r = buildRound(levelled, 'tr', Math.random, { difficulty: 'hard' });
+  const removed = new Set(Array.from({ length: 200 }, () => applyHint(r).removedIndex));
+  assert.equal(removed.size, 3);
+  assert.ok(!removed.has(r.correctIndex));
+});
+
+test('distractors never come from another language, so no label appears twice', () => {
+  const cat = { id: 'c', items: [
+    { id: 't-en', clue: 'p', langs: ['en'], answers: { en: 'Turkey', tr: 'Türkiye' } },
+    { id: 't-tr', clue: 'q', langs: ['tr'], answers: { en: 'Turkey', tr: 'Türkiye' } },
+    { id: 'a', clue: 'a', answers: { en: 'A', tr: 'A' } },
+    { id: 'b', clue: 'b', answers: { en: 'B', tr: 'B' } },
+  ] };
+  for (let i = 0; i < 100; i++) assert.equal(new Set(buildRound(cat, 'tr').options).size, 3);
+});
