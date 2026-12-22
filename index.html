@@ -13,10 +13,12 @@
     <div class="row">
       <button id="lang-btn" class="pill">Dil: Türkçe</button>
       <button id="level-btn" class="pill">🎯 Seviye: Orta</button>
-      <button id="timer-btn" class="pill">⏱ Süre: Kapalı</button>
+      <button id="players-btn" class="pill"></button>
     </div>
     <p id="stars-line" class="stat"></p>
+    <button id="daily-btn" class="pill primary"></button>
     <div class="cat-grid" id="cat-grid"></div>
+    <button id="parents-btn" class="link"></button>
   </main>
 
   <main id="game" class="screen">
@@ -25,6 +27,7 @@
       <span id="score-line" class="stat"></span>
       <span id="round-line" class="stat"></span>
     </div>
+    <p id="turn-line" class="turn" aria-live="polite" hidden></p>
     <div id="timer" class="timer" aria-hidden="true" hidden>
       <div class="timer-track"><div id="timer-bar" class="timer-bar"></div></div>
       <span id="timer-text" class="stat"></span>
@@ -41,10 +44,31 @@
 
   <main id="end" class="screen">
     <h2 id="end-title" class="end-title"></h2>
-    <p id="end-score" class="stat"></p>
-    <div class="row">
+    <p id="end-score" class="end-line"></p>
+    <p id="end-rank" class="end-line" hidden></p>
+    <div class="end-buttons">
+      <button id="end-review" class="pill primary"></button>
+      <button id="end-copy" class="pill primary"></button>
       <button id="end-again" class="pill primary"></button>
       <button id="end-menu" class="pill"></button>
+    </div>
+  </main>
+
+  <main id="parents" class="screen">
+    <div class="top">
+      <button id="parents-back" class="pill">←</button>
+      <h2 id="parents-title" class="parents-title"></h2>
+      <span></span>
+    </div>
+    <div id="gate">
+      <p id="gate-text"></p>
+      <p id="gate-question" class="end-title"></p>
+      <div id="gate-options" class="row"></div>
+    </div>
+    <div id="parents-body" class="end-buttons" hidden>
+      <button id="timer-btn" class="pill"></button>
+      <p id="privacy-text"></p>
+      <button id="reset-btn" class="pill"></button>
     </div>
   </main>
 
