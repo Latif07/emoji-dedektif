@@ -14,13 +14,15 @@ function isConfusable(a, b) {
   return (a.confusable ?? []).includes(b.id) || (b.confusable ?? []).includes(a.id);
 }
 
+// Items may set langs (e.g. ['en']) when the clue is a pun that only works in that language.
 // options.avoid: ids to skip as the answer, when enough other items remain.
 export function buildRound(category, lang, random = Math.random, { avoid = [] } = {}) {
   if (!category || category.items.length < 3) {
     throw new Error('category needs at least 3 items');
   }
-  let candidates = category.items.filter(it => !avoid.includes(it.id));
-  if (candidates.length === 0) candidates = category.items;
+  const askable = category.items.filter(it => !it.langs || it.langs.includes(lang));
+  let candidates = askable.filter(it => !avoid.includes(it.id));
+  if (candidates.length === 0) candidates = askable;
   const item = candidates[Math.floor(random() * candidates.length)];
   const others = category.items.filter(it => it !== item);
   // Prefer distractors that are not confusable with the item (either direction).

@@ -137,14 +137,14 @@
         },
         {
           "id": "monkey",
-          "clue": "🎪🥜",
+          "clue": "🍌🧗",
           "answers": {
             "en": "Monkey",
             "tr": "Maymun"
           },
           "why": {
-            "en": "Monkeys perform in circuses.",
-            "tr": "Maymunlar sirklerde gösteri yapar."
+            "en": "It loves bananas and is a great climber.",
+            "tr": "Muzu sever ve çok iyi tırmanır."
           }
         },
         {
@@ -210,7 +210,10 @@
           "why": {
             "en": "🦃 is a turkey bird. In English the country is also 'Turkey'.",
             "tr": "🦃 hindi kuşudur. İngilizce'de ülkenin adı da 'Turkey'."
-          }
+          },
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "japan",
@@ -265,14 +268,14 @@
         },
         {
           "id": "spain",
-          "clue": "🐂💃",
+          "clue": "🥘💃",
           "answers": {
             "en": "Spain",
             "tr": "İspanya"
           },
           "why": {
-            "en": "Bullfighting and flamenco.",
-            "tr": "Boğa güreşi ve flamenko."
+            "en": "Paella and flamenco dancing.",
+            "tr": "Paella yemeği ve flamenko dansı."
           }
         },
         {
@@ -361,9 +364,12 @@
             "tr": "Şili"
           },
           "why": {
-            "en": "A chili pepper sounds like Chile.",
-            "tr": "Biber, Şili gibi okunur."
-          }
+            "en": "\"Chilli\" sounds like the country's name.",
+            "tr": "İngilizcede acı biber (chilli) ile ülkenin adı benzer okunur."
+          },
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "mexico",
@@ -531,38 +537,38 @@
       "items": [
         {
           "id": "apple",
-          "clue": "🌳💡",
+          "clue": "🐛🌳",
           "answers": {
             "en": "Apple",
             "tr": "Elma"
           },
           "why": {
-            "en": "Apples grow on trees.",
-            "tr": "Elmalar ağaçta yetişir."
+            "en": "It grows on a tree, and a worm may live in it.",
+            "tr": "Ağaçta yetişir, içinden kurt çıkabilir."
           }
         },
         {
           "id": "banana",
-          "clue": "🟡🍦",
+          "clue": "🐒🟡",
           "answers": {
             "en": "Banana",
             "tr": "Muz"
           },
           "why": {
-            "en": "Monkeys love bananas.",
-            "tr": "Maymunlar muzu sever."
+            "en": "Monkeys love this yellow fruit.",
+            "tr": "Maymunlar bu sarı meyveyi sever."
           }
         },
         {
           "id": "grape",
-          "clue": "🟣🌱",
+          "clue": "🟣🟣🟣",
           "answers": {
             "en": "Grape",
             "tr": "Üzüm"
           },
           "why": {
-            "en": "Grapes can be eaten fresh or dried into raisins.",
-            "tr": "Üzüm taze yenir veya kuru üzüm olur."
+            "en": "Little purple balls that grow in a bunch.",
+            "tr": "Salkım hâlinde büyüyen küçük mor toplar."
           }
         },
         {
@@ -603,14 +609,14 @@
         },
         {
           "id": "lemon",
-          "clue": "🧂💛",
+          "clue": "😝💛",
           "answers": {
             "en": "Lemon",
             "tr": "Limon"
           },
           "why": {
-            "en": "Lemonade is made from lemon juice.",
-            "tr": "Limonata limon suyundan yapılır."
+            "en": "It is yellow and so sour that it makes you pull a face.",
+            "tr": "Sarıdır ve o kadar ekşidir ki yüzünü buruşturur."
           }
         },
         {
@@ -639,26 +645,26 @@
         },
         {
           "id": "peach",
-          "clue": "🍯🌅",
+          "clue": "🧸🌅",
           "answers": {
             "en": "Peach",
             "tr": "Şeftali"
           },
           "why": {
-            "en": "Peaches are warm, sunny fruits.",
-            "tr": "Şeftali sıcak ve güneşli bir meyvedir."
+            "en": "Its skin is fuzzy like a teddy and coloured like a sunset.",
+            "tr": "Kabuğu oyuncak ayı gibi tüylü, rengi gün batımı gibidir."
           }
         },
         {
           "id": "pear",
-          "clue": "🧃🍼",
+          "clue": "💡💚",
           "answers": {
             "en": "Pear",
             "tr": "Armut"
           },
           "why": {
-            "en": "Pear juice in a box.",
-            "tr": "Kutuda armut suyu."
+            "en": "It is green and shaped like a light bulb.",
+            "tr": "Yeşildir ve ampule benzer."
           }
         },
         {
@@ -669,20 +675,20 @@
             "tr": "Kivi"
           },
           "why": {
-            "en": "Kiwi is also a bird from New Zealand.",
-            "tr": "Kivi, Yeni Zelanda’da bir kuş adıdır."
+            "en": "It is green inside and shaped like a small rugby ball.",
+            "tr": "İçi yeşildir, şekli küçük bir ragbi topuna benzer."
           }
         },
         {
           "id": "mango",
-          "clue": "🌞🎁",
+          "clue": "🐘🧡",
           "answers": {
             "en": "Mango",
             "tr": "Mango"
           },
           "why": {
-            "en": "Mangoes ripen in the sun.",
-            "tr": "Mango güneşte olgunlaşır."
+            "en": "It is the national fruit of India and is orange inside.",
+            "tr": "Hindistan'ın milli meyvesidir, içi turuncudur."
           }
         },
         {
@@ -722,8 +728,8 @@
             "tr": "Pizza"
           },
           "why": {
-            "en": "Pizza is baked with melted cheese on top.",
-            "tr": "Pizza, üstünde eritilmiş peynirle fırınlanır."
+            "en": "It is round and can have mushrooms on top.",
+            "tr": "Yuvarlaktır, üstünde mantar olabilir."
           }
         },
         {
@@ -734,8 +740,8 @@
             "tr": "Hamburger"
           },
           "why": {
-            "en": "A burger is a patty between two buns.",
-            "tr": "Hamburger, iki ekmek arasında köfte içerir."
+            "en": "A patty and lettuce go between two pieces of bread.",
+            "tr": "İki ekmeğin arasına köfte ve marul konur."
           }
         },
         {
@@ -758,8 +764,8 @@
             "tr": "Çikolata"
           },
           "why": {
-            "en": "It is made from cacao beans that grow on trees.",
-            "tr": "Kakao çekirdeklerinden yapılır; kakao bir ağaçta yetişir."
+            "en": "It is brown and sweet.",
+            "tr": "Kahverengi ve tatlıdır."
           }
         },
         {
@@ -788,14 +794,14 @@
         },
         {
           "id": "rice",
-          "clue": "🥦💧",
+          "clue": "🍙💧",
           "answers": {
             "en": "Rice",
             "tr": "Pirinç"
           },
           "why": {
-            "en": "It grows in flooded fields and is cooked in water.",
-            "tr": "Sulu tarlalarda yetişir ve suda pişirilir."
+            "en": "Rice balls are made from it, and it is cooked in water.",
+            "tr": "Pirinç topları ondan yapılır; suda pişirilir."
           }
         },
         {
@@ -853,14 +859,14 @@
         },
         {
           "id": "basketball",
-          "clue": "🏆🎽",
+          "clue": "🦒🗑️",
           "answers": {
             "en": "Basketball",
             "tr": "Basketbol"
           },
           "why": {
-            "en": "Players shoot the ball through a hoop.",
-            "tr": "Oyuncular topu potaya atar."
+            "en": "Tall players throw the ball into a basket.",
+            "tr": "Uzun boylu oyuncular topu sepete atar."
           }
         },
         {
@@ -901,26 +907,26 @@
         },
         {
           "id": "cycling",
-          "clue": "🌄🌬️",
+          "clue": "🦶🔄",
           "answers": {
             "en": "Cycling",
             "tr": "Bisiklet sporu"
           },
           "why": {
-            "en": "Riders race on two wheels, sometimes uphill.",
-            "tr": "Sporcular iki tekerlekle, bazen yokuş yukarı yarışır."
+            "en": "Your feet turn the pedals round and round.",
+            "tr": "Ayaklar pedalları durmadan çevirir."
           }
         },
         {
           "id": "boxing",
-          "clue": "🥋🥇",
+          "clue": "🤛🤜",
           "answers": {
             "en": "Boxing",
             "tr": "Boks"
           },
           "why": {
-            "en": "Two fighters wear gloves and punch in a ring.",
-            "tr": "İki sporcu eldiven takıp ringde yumruk atar."
+            "en": "Two athletes in gloves face each other in a ring.",
+            "tr": "Eldivenli iki sporcu ringde karşılaşır."
           }
         },
         {
@@ -937,26 +943,26 @@
         },
         {
           "id": "gymnastics",
-          "clue": "🎀🤹",
+          "clue": "🎀🙃",
           "answers": {
             "en": "Gymnastics",
             "tr": "Jimnastik"
           },
           "why": {
-            "en": "Athletes balance on a beam and twirl a ribbon.",
-            "tr": "Sporcular denge tahtasında durur, kurdele çevirir."
+            "en": "Athletes twirl ribbons and turn upside down.",
+            "tr": "Sporcular kurdele çevirir, baş aşağı döner."
           }
         },
         {
           "id": "golf",
-          "clue": "🌿🎯",
+          "clue": "🕳️🌿",
           "answers": {
             "en": "Golf",
             "tr": "Golf"
           },
           "why": {
-            "en": "A small ball is hit into a hole on the green.",
-            "tr": "Küçük top, yeşilde bir deliğe vurulur."
+            "en": "A small ball is hit into a hole in the grass.",
+            "tr": "Küçük top, çimdeki deliğe sokulur."
           }
         }
       ]
@@ -1091,14 +1097,14 @@
       "items": [
         {
           "id": "london",
-          "clue": "💂🎡🚕",
+          "clue": "💂🎡☔",
           "answers": {
             "en": "London",
             "tr": "Londra"
           },
           "why": {
-            "en": "Guards, the London Eye and black taxis.",
-            "tr": "Muhafızlar, Londra Gözü ve siyah taksiler."
+            "en": "Royal guards, the London Eye and rainy days.",
+            "tr": "Kraliyet muhafızları, Londra Gözü ve yağmurlu günler."
           }
         },
         {
@@ -1121,8 +1127,8 @@
             "tr": "New York"
           },
           "why": {
-            "en": "The Statue of Liberty and the Big Apple nickname.",
-            "tr": "Özgürlük Anıtı ve \"Büyük Elma\" lakabı."
+            "en": "The Statue of Liberty, bagels and the American eagle.",
+            "tr": "Özgürlük Anıtı, bagel ve Amerika'nın simgesi kartal."
           }
         },
         {
@@ -1151,14 +1157,14 @@
         },
         {
           "id": "rome",
-          "clue": "⛲🛵🗡️",
+          "clue": "⛲🛵🐺",
           "answers": {
             "en": "Rome",
             "tr": "Roma"
           },
           "why": {
-            "en": "The Colosseum, the Trevi Fountain and scooters in the streets.",
-            "tr": "Kolezyum, Trevi Çeşmesi ve sokaklardaki scooter'lar."
+            "en": "The Trevi Fountain, scooters and the wolf from the city's legend.",
+            "tr": "Trevi Çeşmesi, scooter'lar ve şehrin efsanesindeki kurt."
           }
         },
         {
@@ -1193,8 +1199,8 @@
             "tr": "Moskova"
           },
           "why": {
-            "en": "Onion domes, rockets and the Soviet space programme.",
-            "tr": "Soğan kubbeler, roketler ve Sovyet uzay programı."
+            "en": "Onion-shaped domes, space rockets and cold winters.",
+            "tr": "Soğan biçimli kubbeler, uzay roketleri ve soğuk kışlar."
           }
         },
         {

@@ -77,3 +77,23 @@ test('confusable rule falls back when too few safe distractors remain', () => {
   const r = buildRound(cat, 'en', () => 0);
   assert.equal(r.options.length, 3);
 });
+
+test('avoiding every shown item gives a session without repeats', () => {
+  const cat = { id: 'c', items: Array.from({ length: 10 }, (_, i) => ({ id: `i${i}`, clue: `${i}`, answers: { en: `E${i}`, tr: `T${i}` } })) };
+  for (let n = 0; n < 50; n++) {
+    const seen = [];
+    for (let i = 0; i < 10; i++) seen.push(buildRound(cat, 'tr', Math.random, { avoid: seen }).item.id);
+    assert.equal(new Set(seen).size, 10);
+  }
+});
+
+test('items limited to one language are never asked in the other', () => {
+  const cat = { id: 'c', items: [
+    { id: 'pun', clue: 'p', langs: ['en'], answers: { en: 'Pun', tr: 'Espri' } },
+    { id: 'a', clue: 'a', answers: { en: 'A', tr: 'A' } },
+    { id: 'b', clue: 'b', answers: { en: 'B', tr: 'B' } },
+  ] };
+  const asked = lang => new Set(Array.from({ length: 200 }, () => buildRound(cat, lang).item.id));
+  assert.ok(!asked('tr').has('pun'));
+  assert.ok(asked('en').has('pun'));
+});

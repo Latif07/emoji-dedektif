@@ -63,3 +63,19 @@ test('clues never show the answer emoji itself, per category', () => {
     }
   }
 });
+
+test('every category can fill a 10-round session without repeats in each language', () => {
+  for (const cat of content.categories) {
+    for (const lang of ['en', 'tr']) {
+      const n = cat.items.filter(i => !i.langs || i.langs.includes(lang)).length;
+      assert.ok(n >= 10, `${cat.id} has only ${n} items for ${lang}`);
+    }
+  }
+});
+
+test('no alcohol, weapon or wilted-flower emoji in any clue', () => {
+  const banned = ['🍺','🍻','🍷','🍸','🍹','🍾','🥂','🥃','🍶','🗡️','🔪','🔫','💣','⚔️','🚬','🥀'];
+  for (const cat of content.categories) {
+    for (const it of cat.items) for (const b of banned) assert.ok(!it.clue.includes(b), `${it.id} shows ${b}`);
+  }
+});
