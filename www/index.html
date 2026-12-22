@@ -3,62 +3,95 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1e4b">
   <title>Emoji Dedektif</title>
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <main id="menu" class="screen active">
-    <img id="logo" class="logo" src="img/brand/logo-text.png" alt="Emoji Dedektif">
-    <div class="row">
-      <button id="lang-btn" class="pill">Dil: Türkçe</button>
-      <button id="level-btn" class="pill">🎯 Seviye: Orta</button>
-      <button id="players-btn" class="pill"></button>
+    <header class="top">
+      <button id="lang-btn" class="pill small"></button>
+      <span id="streak" class="streak"></span>
+      <button class="pill small icon sound-btn"></button>
+    </header>
+    <div class="hero">
+      <div class="hero-art" data-mascot></div>
+      <div>
+        <h1 id="logo" class="wordmark"></h1>
+        <p id="tagline" class="tagline"></p>
+      </div>
     </div>
-    <p id="stars-line" class="stat"></p>
-    <button id="daily-btn" class="pill primary"></button>
+    <section class="rank-card">
+      <p id="stars-line" class="stat"></p>
+      <div class="meter" aria-hidden="true"><div id="rank-bar"></div></div>
+      <p id="rank-next" class="stat dim"></p>
+    </section>
+    <button id="daily-btn" class="daily"></button>
+    <div class="row chips">
+      <button id="level-btn" class="pill small"></button>
+      <button id="players-btn" class="pill small"></button>
+    </div>
+    <h2 id="cases-title" class="section-title"></h2>
     <div class="cat-grid" id="cat-grid"></div>
     <button id="parents-btn" class="link"></button>
   </main>
 
   <main id="game" class="screen">
     <div class="top">
-      <button id="back-btn" class="pill">←</button>
+      <button id="back-btn" class="pill small icon">←</button>
+      <div class="top-mid">
+        <span id="round-line" class="stat"></span>
+        <div id="trail" class="trail" aria-hidden="true"></div>
+      </div>
+      <button class="pill small icon sound-btn"></button>
+    </div>
+    <div class="scorebar">
+      <span id="case-name" class="case-name"></span>
       <span id="score-line" class="stat"></span>
-      <span id="round-line" class="stat"></span>
     </div>
     <p id="turn-line" class="turn" aria-live="polite" hidden></p>
     <div id="timer" class="timer" aria-hidden="true" hidden>
       <div class="timer-track"><div id="timer-bar" class="timer-bar"></div></div>
       <span id="timer-text" class="stat"></span>
     </div>
-    <div id="clue" class="clue" aria-live="polite"></div>
+    <div class="evidence">
+      <div class="peek" data-mascot></div>
+      <span id="clue-label" class="tape"></span>
+      <div id="clue" class="clue" aria-live="polite"></div>
+      <span id="combo" class="combo" hidden></span>
+    </div>
     <div id="options" class="options"></div>
-    <p id="feedback" class="feedback" aria-live="polite"></p>
-    <p id="why" class="why" aria-live="polite"></p>
+    <div class="verdict">
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <p id="why" class="why" aria-live="polite"></p>
+    </div>
     <div class="row">
-      <button id="hint-btn" class="pill">💡</button>
-      <button id="next-btn" class="pill primary" hidden>➡</button>
+      <button id="hint-btn" class="pill"></button>
+      <button id="next-btn" class="pill primary grow" hidden></button>
     </div>
   </main>
 
   <main id="end" class="screen">
+    <div class="end-art" data-mascot></div>
     <h2 id="end-title" class="end-title"></h2>
+    <div id="end-stars" class="stars big"></div>
     <p id="end-score" class="end-line"></p>
-    <p id="end-rank" class="end-line" hidden></p>
+    <p id="end-streak" class="end-line streak" hidden></p>
+    <p id="end-rank" class="end-line rank-up" hidden></p>
     <div class="end-buttons">
-      <button id="end-review" class="pill primary"></button>
-      <button id="end-copy" class="pill primary"></button>
       <button id="end-again" class="pill primary"></button>
+      <button id="end-review" class="pill"></button>
+      <button id="end-copy" class="pill primary"></button>
       <button id="end-menu" class="pill"></button>
     </div>
   </main>
 
   <main id="parents" class="screen">
     <div class="top">
-      <button id="parents-back" class="pill">←</button>
+      <button id="parents-back" class="pill small icon">←</button>
       <h2 id="parents-title" class="parents-title"></h2>
-      <span></span>
+      <span class="spacer"></span>
     </div>
     <div id="gate">
       <p id="gate-text"></p>
