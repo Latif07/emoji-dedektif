@@ -5,6 +5,9 @@ import { createCountdown } from './timer.js';
 import { dateKey, dailyQuestions, shareText } from './daily.js';
 import { rankFor, nextRank } from './ranks.js';
 import { t } from './i18n.js';
+import { caseStars, currentStreak, recordPlay } from './rating.js';
+import { MASCOT, CASE_ICONS, SPEAKER, starRow } from './art.js';
+import { confetti, playSound } from './fx.js';
 
 const $ = id => document.getElementById(id);
 const ROUNDS_PER_SESSION = 10;
@@ -23,6 +26,7 @@ const state = {
   answered: false,
   countdown: null,
   resetArmed: false,
+  combo: 0, // correct answers in a row in the running game
 };
 const progress = createProgress();
 const tr = key => t(state.lang, key);
@@ -62,6 +66,37 @@ function cycleDifficulty() {
   renderMenu();
 }
 
+// ---------- sound, mascot ----------
+
+// Off unless switched on.
+function soundOn() {
+  return progress.load().sound === true;
+}
+
+function toggleSound() {
+  progress.save({ ...progress.load(), sound: !soundOn() });
+  renderSoundButtons();
+  if (soundOn()) playSound('correct');
+}
+
+function renderSoundButtons() {
+  document.querySelectorAll('.sound-btn').forEach(b => {
+    b.innerHTML = SPEAKER(soundOn());
+    b.setAttribute('aria-label', tr(soundOn() ? 'sound_on' : 'sound_off'));
+    b.setAttribute('aria-pressed', String(soundOn()));
+  });
+}
+
+function sfx(name) {
+  if (soundOn()) playSound(name);
+}
+
+function setMood(screenId, mood) {
+  $(screenId).querySelector('.mascot').dataset.mood = mood;
+}
+
+const streakText = days => `🔥 ${days} ${tr('day_streak')}`;
+
 // Each level keeps its own best score; medium uses the plain category id, as older saves did.
 function bestKey(categoryId) {
   const d = difficulty();
@@ -78,31 +113,44 @@ function dailyResults() {
 
 function renderMenu() {
   const data = progress.load();
-  $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
+  $('lang-btn').textContent = state.lang === 'tr' ? '🌐 TR' : '🌐 EN';
+  $('lang-btn').setAttribute('aria-label', `${tr('language')}: ${state.lang === 'tr' ? 'Türkçe' : 'English'}`);
   $('level-btn').textContent = `🎯 ${tr('level')}: ${tr(difficulty())}`;
   $('players-btn').textContent = `👥 ${tr('players')}: ${state.players}`;
-  $('logo').src = state.lang === 'tr' ? 'img/brand/logo-text.png' : 'img/brand/logo-text-en.png';
-  $('logo').alt = tr('title');
+  $('logo').innerHTML = tr('title').split(' ').map(w => `<span>${w}</span>`).join(' ');
+  $('tagline').textContent = tr('tagline');
+  $('cases-title').textContent = tr('cases');
   document.title = tr('title');
   document.documentElement.lang = state.lang;
+  renderSoundButtons();
+
+  const days = currentStreak(data.streak, dateKey());
+  $('streak').textContent = days > 0 ? streakText(days) : '';
 
   const rank = rankFor(data.stars);
   const next = nextRank(data.stars);
-  $('stars-line').textContent = `${rank.icon} ${tr(rank.key)} · ⭐ ${data.stars}`
-    + (next ? ` · ${next.icon} ${next.stars - data.stars} ⭐ ${tr('to_next')}` : '');
+  $('stars-line').textContent = `${rank.icon} ${tr(rank.key)} · ⭐ ${data.stars}`;
+  $('rank-next').textContent = next ? `${next.icon} ${tr(next.key)}: ${next.stars - data.stars} ⭐ ${tr('to_next')}` : '';
+  $('rank-bar').style.width = next ? `${((data.stars - rank.stars) / (next.stars - rank.stars)) * 100}%` : '100%';
 
   const done = dailyResults();
   const total = dailyQuestions(state.content, dateKey()).length;
-  $('daily-btn').textContent = `📅 ${tr('daily')}`
-    + (done.length >= total ? ` ✅ ${done.filter(Boolean).length}/${total}` : '');
+  const finished = done.length >= total;
+  const note = finished ? `✅ ${done.filter(Boolean).length}/${total} · ${tr('daily_tomorrow')}` : tr('daily_hook');
+  $('daily-btn').innerHTML = `<span class="stamp" aria-hidden="true">${new Date().getDate()}</span>`
+    + `<span><strong>${tr('daily')}</strong><small>${note}</small></span><span class="go" aria-hidden="true">›</span>`;
   $('parents-btn').textContent = tr('parents');
 
   const grid = $('cat-grid');
   grid.innerHTML = '';
   for (const cat of state.content.categories) {
+    const best = data.bestScore[bestKey(cat.id)] ?? 0;
     const b = document.createElement('button');
     b.className = 'cat';
-    b.innerHTML = `${tr(cat.id)}<small>🏅 ${data.bestScore[bestKey(cat.id)] ?? 0}</small>`;
+    b.dataset.id = cat.id;
+    b.innerHTML = `${CASE_ICONS[cat.id] ?? ''}<span class="name">${tr(cat.id)}</span>`
+      + `<span class="stars">${starRow(caseStars(best))}</span>`;
+    b.setAttribute('aria-label', `${tr(cat.id)}, ${tr('best')} ${best}, ${caseStars(best)}/3 ${tr('stars')}`);
     b.addEventListener('click', () => startCategory(cat.id));
     grid.appendChild(b);
   }
@@ -125,6 +173,7 @@ function startGame({ mode, categoryId = null, queue = null, results = [] }) {
     date: dateKey(), // fixed at the start, so a daily game played past midnight stays one puzzle
     startStars: progress.load().stars,
   };
+  state.combo = 0;
   if (state.game.results.length >= state.game.total) showEnd();
   else {
     newRound();
@@ -169,7 +218,13 @@ function newRound() {
 
 function renderRound() {
   const g = state.game;
-  $('clue').textContent = state.round.item.clue;
+  renderClue(state.round.item.clue);
+  setMood('game', 'idle');
+  $('combo').hidden = true;
+  $('clue-label').textContent = tr('evidence');
+  $('case-name').textContent = tr(g.mode === 'daily' ? 'daily' : g.mode === 'review' ? 'review' : g.categoryId);
+  renderTrail();
+  renderSoundButtons();
   $('options').innerHTML = '';
   state.round.options.forEach((label, i) => {
     const b = document.createElement('button');
@@ -182,6 +237,8 @@ function renderRound() {
   $('why').textContent = '';
   $('next-btn').hidden = true;
   $('next-btn').textContent = `${tr('next')} ➡`;
+  $('hint-btn').textContent = `💡 ${tr('hint')}`;
+  $('hint-btn').hidden = false;
   $('hint-btn').disabled = false;
   $('round-line').textContent = `${tr('question')} ${g.results.length + 1}/${g.total}`;
   const p = turnPlayer();
@@ -189,6 +246,30 @@ function renderRound() {
   $('turn-line').classList.toggle('p2', p === 1);
   $('turn-line').textContent = `${PLAYER_MARKS[p]} ${tr('turn')}: ${playerName(p)}`;
   updateScoreLine();
+}
+
+// Each emoji of the clue pops in on its own.
+function renderClue(clue) {
+  const parts = globalThis.Intl?.Segmenter
+    ? [...new Intl.Segmenter().segment(clue)].map(s => s.segment)
+    : [clue];
+  $('clue').replaceChildren(...parts.map((part, i) => {
+    const span = document.createElement('span');
+    span.textContent = part;
+    span.style.setProperty('--i', i);
+    return span;
+  }));
+}
+
+// One dot per question: green or red once answered.
+function renderTrail() {
+  const { results, total } = state.game;
+  $('trail').replaceChildren(...Array.from({ length: total }, (_, i) => {
+    const dot = document.createElement('i');
+    if (i < results.length) dot.className = results[i] ? 'hit' : 'miss';
+    else if (i === results.length) dot.className = 'now';
+    return dot;
+  }));
 }
 
 function playerName(p) {
@@ -238,14 +319,22 @@ function finishRound(index) {
 
   const { tr: inTurkish, en: inEnglish } = state.round.item.answers;
   const answer = `${tr('answer_was')}: ${inTurkish} / ${inEnglish}`;
-  if (correct) $('feedback').textContent = `🎉 ${tr('correct')}`;
+  state.combo = correct ? state.combo + 1 : 0;
+  setMood('game', correct ? 'happy' : 'oops');
+  sfx(correct ? 'correct' : 'wrong');
+  if (correct) confetti();
+  $('combo').hidden = g.mode === 'duo' || state.combo < 3;
+  $('combo').textContent = `🔥 ${state.combo} ${tr('combo')}`;
+  renderTrail();
+
+  if (correct) $('feedback').textContent = `🎉 ${tr('correct')} +${points}`;
   else $('feedback').textContent = index < 0 ? `⏰ ${tr('time_up')} ${answer}` : answer;
 
   const buttons = [...document.querySelectorAll('.opt')];
   buttons[state.round.correctIndex].classList.add('correct');
   if (index >= 0 && !correct) buttons[index].classList.add('wrong');
   $('why').textContent = state.round.item.why?.[state.lang] ?? '';
-  $('hint-btn').disabled = true;
+  $('hint-btn').hidden = true;
   $('next-btn').hidden = false;
   updateScoreLine();
   $('next-btn').scrollIntoView({ block: 'nearest' }); // small screens with every option on
@@ -285,7 +374,8 @@ function showEnd() {
   const g = state.game;
   const right = g.results.filter(Boolean).length;
   const stars = progress.load().stars;
-  $('end-title').textContent = tr(g.mode === 'review' ? 'review_done' : 'session_done');
+  const lowScore = g.mode !== 'review' && g.mode !== 'duo' && right * 2 < g.total;
+  $('end-title').textContent = tr(g.mode === 'review' ? 'review_done' : lowScore ? 'try_again' : 'session_done');
   $('end-score').textContent = `✅ ${right}/${g.total}`;
   if (g.mode === 'solo') $('end-score').textContent += ` · 🏅 ${g.scores[0]}`;
   if (g.mode === 'daily') $('end-score').textContent += ` ${g.results.map(r => (r ? '🟩' : '🟥')).join('')}`;
@@ -295,6 +385,27 @@ function showEnd() {
     $('end-title').textContent = a === b ? `🤝 ${tr('draw')}` : `🏆 ${playerName(winner)} ${tr('wins')}`;
     $('end-score').textContent = `${PLAYER_MARKS[0]} ${a} · ${PLAYER_MARKS[1]} ${b}`;
   }
+  // Star rating: one player only, and not for mistake practice.
+  const rated = g.mode === 'solo' || g.mode === 'daily';
+  const rating = rated ? caseStars(g.mode === 'solo' ? g.scores[0] : (right / g.total) * 100) : 0;
+  $('end-stars').hidden = !rated;
+  $('end-stars').innerHTML = starRow(rating);
+  $('end-stars').setAttribute('role', 'img');
+  $('end-stars').setAttribute('aria-label', `${rating}/3 ${tr('stars')}`);
+
+  const data = progress.load();
+  const streak = recordPlay(data.streak, dateKey());
+  progress.save({ ...data, streak });
+  $('end-streak').hidden = false;
+  $('end-streak').textContent = streakText(streak.count);
+
+  const happy = !rated || rating > 0;
+  setMood('end', happy ? 'happy' : 'idle');
+  if (happy) {
+    confetti(rating === 3 ? 60 : 30);
+    sfx('win');
+  }
+
   const rank = rankFor(stars);
   $('end-rank').hidden = rank === rankFor(g.startStars);
   $('end-rank').textContent = `🎉 ${tr('new_rank')}: ${rank.icon} ${tr(rank.key)}`;
@@ -370,8 +481,8 @@ function resetProgress() {
     return;
   }
   state.resetArmed = false;
-  const { timer, difficulty: level } = progress.load(); // settings are kept
-  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level });
+  const { timer, difficulty: level, sound } = progress.load(); // settings are kept
+  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level, sound });
   $('reset-btn').textContent = `✅ ${tr('reset_done')}`;
 }
 
@@ -382,6 +493,8 @@ async function init() {
   state.content = loadContent(await res.json());
 
   const on = (id, fn) => $(id).addEventListener('click', fn);
+  document.querySelectorAll('[data-mascot]').forEach(el => { el.innerHTML = MASCOT; });
+  document.querySelectorAll('.sound-btn').forEach(b => b.addEventListener('click', toggleSound));
   on('lang-btn', () => {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
     renderMenu();

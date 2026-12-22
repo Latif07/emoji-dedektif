@@ -10,6 +10,8 @@ const STRINGS = {
     privacy: 'No ads, no accounts, no purchases. The game does not ask for or send personal information. Stars and scores are kept only on this device.',
     reset: 'Delete all progress', reset_sure: 'Tap again to delete everything', reset_done: 'Deleted', level: 'Level', easy: 'Easy', medium: 'Medium', hard: 'Hard', correct: 'Well done!', wrong: 'Oops!',
     answer_was: 'The answer was', stars: 'Stars', best: 'Best', back: 'Back',
+    tagline: 'Read the clues, crack the case!', cases: 'Case files', evidence: 'Evidence', daily_hook: '5 clues, new every day', daily_tomorrow: 'New case tomorrow',
+    day_streak: 'day streak', combo: 'in a row!', try_again: 'Keep looking!',
     session_done: 'Well played!', time_up: 'Time\'s up!', play_again: 'Play again', menu: 'Menu',
   },
   tr: {
@@ -23,6 +25,8 @@ const STRINGS = {
     privacy: 'Reklam, hesap ve satın alma yok. Oyun kişisel bilgi istemez ve göndermez. Yıldızlar ve skorlar yalnızca bu cihazda tutulur.',
     reset: 'Tüm ilerlemeyi sil', reset_sure: 'Silmek için tekrar dokunun', reset_done: 'Silindi', level: 'Seviye', easy: 'Kolay', medium: 'Orta', hard: 'Zor', correct: 'Aferin!', wrong: 'Olmadı!',
     answer_was: 'Doğru cevap', stars: 'Yıldız', best: 'En iyi', back: 'Geri',
+    tagline: 'İpuçlarını oku, dosyayı çöz!', cases: 'Dava dosyaları', evidence: 'Delil', daily_hook: '5 ipucu, her gün yeni', daily_tomorrow: 'Yarın yeni dosya',
+    day_streak: 'gün seri', combo: 'üst üste!', try_again: 'İz sürmeye devam!',
     session_done: 'Tebrikler!', time_up: 'Süre doldu!', play_again: 'Tekrar oyna', menu: 'Menü',
   },
 };
