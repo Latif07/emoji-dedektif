@@ -22,8 +22,9 @@ function isConfusable(a, b) {
 }
 
 // Items may set langs (e.g. ['en']) when the clue is a pun that only works in that language.
+// options.itemId: ask exactly this item (used by review and the daily puzzle).
 // options.avoid: ids to skip as the answer, when enough other items remain.
-export function buildRound(category, lang, random = Math.random, { avoid = [], difficulty = 'medium' } = {}) {
+export function buildRound(category, lang, random = Math.random, { avoid = [], difficulty = 'medium', itemId = null } = {}) {
   if (!category || category.items.length < 3) {
     throw new Error('category needs at least 3 items');
   }
@@ -32,7 +33,8 @@ export function buildRound(category, lang, random = Math.random, { avoid = [], d
   const askable = inLang.filter(it => levels.includes(it.level ?? 1));
   let candidates = askable.filter(it => !avoid.includes(it.id));
   if (candidates.length === 0) candidates = askable;
-  const item = candidates[Math.floor(random() * candidates.length)];
+  const fixed = itemId == null ? null : inLang.find(it => it.id === itemId);
+  const item = fixed ?? candidates[Math.floor(random() * candidates.length)];
   const others = inLang.filter(it => it !== item);
   // Prefer distractors that are not confusable with the item (either direction).
   const safe = others.filter(it => !isConfusable(item, it));

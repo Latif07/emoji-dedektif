@@ -42,7 +42,6 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 .timer-bar { height: 100%; width: 100%; background: #06d6a0; transition: width 0.1s linear, background 0.3s; }
 .timer-bar.low { background: #ef476f; }
 #timer-text { min-width: 3.5em; text-align: right; }
-.timer[hidden] { display: none; }
 /* Small phones: keep the Continue button on screen after an answer. */
 @media (max-height: 760px) {
   .screen { padding: 10px 16px; }
@@ -50,3 +49,9 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
   .clue { min-height: 110px; padding: 10px 0; }
   .cat { padding: 18px 12px; }
 }
+.link { background: none; border: none; min-height: 44px; font: inherit; color: #5a4a2f; text-decoration: underline; cursor: pointer; }
+.turn { margin: 0; padding: 8px; text-align: center; font-weight: 700; font-size: 1.1rem; border-radius: 12px; background: #cfe5ff; }
+.turn.p2 { background: #ffdcb8; }
+.end-line { text-align: center; font-size: 1.3rem; margin: 0; }
+.end-buttons { display: flex; flex-direction: column; gap: 12px; }
+.parents-title { margin: 0; font-size: 1.3rem; }

@@ -125,3 +125,9 @@ test('distractors never come from another language, so no label appears twice', 
   ] };
   for (let i = 0; i < 100; i++) assert.equal(new Set(buildRound(cat, 'tr').options).size, 3);
 });
+
+test('itemId asks exactly that item whatever the level', () => {
+  for (let i = 0; i < 20; i++) {
+    assert.equal(buildRound(levelled, 'tr', Math.random, { difficulty: 'easy', itemId: 'i9' }).item.id, 'i9');
+  }
+});
