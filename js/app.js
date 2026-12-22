@@ -6,11 +6,9 @@ import { t } from './i18n.js';
 import { flagCodeOf, flagImageName } from './flags.js';
 
 const $ = id => document.getElementById(id);
-const RECENT_LIMIT = 3;
 const ROUNDS_PER_SESSION = 10;
-const ROUND_SECONDS = 20;
+const TIMER_CHOICES = [0, 30, 20]; // seconds per question; 0 = no timer (default)
 const LOW_TIME_MS = 5000;
-const REVEAL_MS = 2500;
 const state = {
   lang: 'tr',
   content: null,
@@ -20,9 +18,8 @@ const state = {
   answered: false,
   sessionScore: 0,
   roundsDone: 0,
-  recent: [],
+  asked: [],
   countdown: null,
-  autoNext: null,
 };
 const progress = createProgress();
 
@@ -30,8 +27,21 @@ function show(screenId) {
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === screenId));
 }
 
+function timerSeconds() {
+  const s = progress.load().timer;
+  return TIMER_CHOICES.includes(s) ? s : 0;
+}
+
+function cycleTimer() {
+  const i = TIMER_CHOICES.indexOf(timerSeconds());
+  progress.save({ ...progress.load(), timer: TIMER_CHOICES[(i + 1) % TIMER_CHOICES.length] });
+  renderMenu();
+}
+
 function renderMenu() {
   const data = progress.load();
+  const secs = timerSeconds();
+  $('timer-btn').textContent = `⏱ ${t(state.lang, 'timer')}: ${secs ? `${secs} ${t(state.lang, 'seconds')}` : t(state.lang, 'timer_off')}`;
   $('lang-btn').textContent = state.lang === 'tr' ? 'Dil: Türkçe' : 'Language: English';
   $('logo').src = state.lang === 'tr' ? 'img/brand/logo-text.png' : 'img/brand/logo-text-en.png';
   $('logo').alt = t(state.lang, 'title');
@@ -79,6 +89,8 @@ function renderRound() {
   $('feedback').textContent = '';
   $('why').textContent = '';
   $('next-btn').hidden = true;
+  $('next-btn').textContent = `${t(state.lang, 'next')} ➡`;
+  $('round-line').textContent = `${t(state.lang, 'question')} ${state.roundsDone + 1}/${ROUNDS_PER_SESSION}`;
   $('hint-btn').disabled = false;
   updateScoreLine();
 }
@@ -92,15 +104,14 @@ function startCategory(id) {
   state.category = state.content.categories.find(c => c.id === id);
   state.sessionScore = 0;
   state.roundsDone = 0;
-  state.recent = [];
+  state.asked = [];
   newRound();
   show('game');
 }
 
 function newRound() {
-  clearAutoNext();
-  state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.recent });
-  state.recent = [...state.recent, state.round.item.id].slice(-RECENT_LIMIT);
+  state.round = buildRound(state.category, state.lang, Math.random, { avoid: state.asked });
+  state.asked.push(state.round.item.id);
   state.hintsUsed = 0;
   state.answered = false;
   renderRound();
@@ -109,11 +120,14 @@ function newRound() {
 
 function startTimer() {
   stopTimer();
+  const ms = timerSeconds() * 1000;
+  $('timer').hidden = ms === 0;
+  if (ms === 0) return;
   state.countdown = createCountdown({
-    ms: ROUND_SECONDS * 1000,
+    ms,
     onTick: left => {
       const bar = $('timer-bar');
-      bar.style.width = `${(left / (ROUND_SECONDS * 1000)) * 100}%`;
+      bar.style.width = `${(left / ms) * 100}%`;
       bar.classList.toggle('low', left <= LOW_TIME_MS);
       $('timer-text').textContent = `⏱ ${Math.ceil(left / 1000)}`;
     },
@@ -124,13 +138,6 @@ function startTimer() {
 
 function stopTimer() {
   state.countdown?.stop();
-}
-
-function clearAutoNext() {
-  if (state.autoNext != null) {
-    clearTimeout(state.autoNext);
-    state.autoNext = null;
-  }
 }
 
 // Shows which option was correct and the explanation; `index` is the player's pick, or -1 for none.
@@ -165,14 +172,13 @@ function choose(index) {
   reveal(index);
 }
 
-// Time ran out: show the answer, count the round as played with no points, then move on by itself.
+// Time ran out: show the answer, count the round as played with no points, and wait for the player.
 function timeUp() {
   if (state.answered) return;
   state.answered = true;
   state.roundsDone += 1;
   $('feedback').textContent = `⏰ ${t(state.lang, 'time_up')} ${answerText()}`;
   reveal(-1);
-  state.autoNext = setTimeout(nextRound, REVEAL_MS);
 }
 
 function useHint() {
@@ -184,14 +190,12 @@ function useHint() {
 }
 
 function nextRound() {
-  clearAutoNext();
   if (state.roundsDone >= ROUNDS_PER_SESSION) showEnd();
   else newRound();
 }
 
 function showEnd() {
   stopTimer();
-  clearAutoNext();
   $('end-title').textContent = t(state.lang, 'session_done');
   $('end-score').textContent = `🏅 ${state.sessionScore} · ⭐ ${progress.load().stars}`;
   $('end-again').textContent = t(state.lang, 'play_again');
@@ -201,7 +205,6 @@ function showEnd() {
 
 function leaveGame() {
   stopTimer();
-  clearAutoNext();
   const data = progress.load();
   const prev = data.bestScore[state.category.id] ?? 0;
   data.bestScore[state.category.id] = Math.max(prev, state.sessionScore);
@@ -218,6 +221,7 @@ async function init() {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
     renderMenu();
   });
+  $('timer-btn').addEventListener('click', cycleTimer);
   $('hint-btn').addEventListener('click', useHint);
   $('next-btn').addEventListener('click', nextRound);
   $('end-again').addEventListener('click', () => startCategory(state.category.id));

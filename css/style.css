@@ -42,3 +42,4 @@ h1 { text-align: center; margin: 12px 0; font-size: 2rem; }
 .timer-bar { height: 100%; width: 100%; background: #06d6a0; transition: width 0.1s linear, background 0.3s; }
 .timer-bar.low { background: #ef476f; }
 #timer-text { min-width: 3.5em; text-align: right; }
+.timer[hidden] { display: none; }

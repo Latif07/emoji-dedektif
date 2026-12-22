@@ -12,6 +12,7 @@
     <img id="logo" class="logo" src="img/brand/logo-text.png" alt="Emoji Dedektif">
     <div class="row">
       <button id="lang-btn" class="pill">Dil: Türkçe</button>
+      <button id="timer-btn" class="pill">⏱ Süre: Kapalı</button>
     </div>
     <p id="stars-line" class="stat"></p>
     <div class="cat-grid" id="cat-grid"></div>
@@ -21,9 +22,9 @@
     <div class="top">
       <button id="back-btn" class="pill">←</button>
       <span id="score-line" class="stat"></span>
-      <span></span>
+      <span id="round-line" class="stat"></span>
     </div>
-    <div class="timer" aria-hidden="true">
+    <div id="timer" class="timer" aria-hidden="true" hidden>
       <div class="timer-track"><div id="timer-bar" class="timer-bar"></div></div>
       <span id="timer-text" class="stat"></span>
     </div>
