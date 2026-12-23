@@ -559,6 +559,9 @@ function wireBackButton() {
   App.addListener('backButton', () => (isShowing('menu') ? App.exitApp() : goMenu()));
 }
 
+// Installable and playable offline on the web; the Android app already ships its files
+if ('serviceWorker' in navigator && !globalThis.Capacitor?.isNativePlatform?.()) navigator.serviceWorker.register('sw.js').catch(() => {});
+
 init().then(wireBackButton).catch(err => {
   const msg = document.createElement('p');
   msg.textContent = `Oyun yüklenemedi / The game could not load: ${err.message}`;
