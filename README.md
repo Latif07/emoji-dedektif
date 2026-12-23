@@ -1,7 +1,14 @@
 # Emoji Dedektif (Emoji Detective)
 
-Children's emoji guessing game: countries, fruits and animals, in Turkish and English.
-Runs in a browser and as an Android app (Capacitor).
+**Emoji ipuçlarını oku, dosyayı çöz.** Hayvanlar, ülkeler, meyveler, şehirler ve daha fazlası; her gün yeni bir bulmaca. Türkçe ve İngilizce.
+
+*In short: a children’s emoji guessing game in Turkish and English.*
+
+## Hemen kullan
+
+- **[▶ Tarayıcıda dene](https://latif07.github.io/emoji-dedektif/)**
+
+<img src="docs/ekran.jpg" alt="Emoji Dedektif ana ekranı" width="300">
 
 ## Run in the browser
     npm test                      # unit tests
@@ -24,3 +31,14 @@ and both `en` and `tr` answers. Run `npm test` after editing.
 
 ## Credits
 Flag images: Twemoji, CC-BY 4.0 (see `www/img/twemoji/CREDITS.txt`).
+
+## Diğer uygulamalarımız
+
+| Uygulama | Ne işe yarar? | Bağlantı |
+|---|---|---|
+| **Kur'an Yolum** | Kur'an okumayı ve tecvidi adım adım öğretir | [Tarayıcıda dene](https://latif07.github.io/tecvid-ogren/) · [Android APK](https://github.com/Latif07/tecvid-ogren/releases/latest/download/tecvid-ogren.apk) |
+| **Siyer Yolum** | Peygamberimizin hayatı ve dört halife dönemi | [Tarayıcıda dene](https://latif07.github.io/siyer-yolum/) · [Android APK](https://github.com/Latif07/siyer-yolum/releases/latest/download/siyer-yolum.apk) |
+| **Poster Hazırlayıcı** | Etkinlik posterleri dakikalar içinde | [Tarayıcıda dene](https://latif07.github.io/GeneratePoster/) |
+| **Davetli** | Etkinlikler için oturma planı | [Tarayıcıda dene](https://latif07.github.io/davetli/) |
+
+Bütün çalışmalar: [LT Digital](https://ltdigital.pages.dev)
