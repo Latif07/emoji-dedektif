@@ -172,6 +172,8 @@ function startGame({ mode, categoryId = null, queue = null, results = [] }) {
     missed: [],
     date: dateKey(), // fixed at the start, so a daily game played past midnight stays one puzzle
     startStars: progress.load().stars,
+    lang: state.lang,
+    level: difficulty(),
   };
   state.combo = 0;
   if (state.game.results.length >= state.game.total) showEnd();
@@ -182,7 +184,23 @@ function startGame({ mode, categoryId = null, queue = null, results = [] }) {
 }
 
 function startCategory(id) {
-  startGame({ mode: state.players === 2 ? 'duo' : 'solo', categoryId: id });
+  const mode = state.players === 2 ? 'duo' : 'solo';
+  if (canResume(mode, id)) resumeGame();
+  else startGame({ mode, categoryId: id });
+}
+
+// A game left halfway (a stray tap on back) continues when the same case is opened again.
+function canResume(mode, categoryId) {
+  const g = state.game;
+  return g !== null && g.mode === mode && g.categoryId === categoryId
+    && g.lang === state.lang && g.level === difficulty()
+    && g.results.length > 0 && g.results.length < g.total;
+}
+
+function resumeGame() {
+  show('game');
+  if (state.answered) newRound();
+  else startTimer();
 }
 
 function startDaily() {
@@ -481,8 +499,9 @@ function resetProgress() {
     return;
   }
   state.resetArmed = false;
-  const { timer, difficulty: level, sound } = progress.load(); // settings are kept
-  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level, sound });
+  const { timer, difficulty: level, sound, lang, players } = progress.load(); // settings are kept
+  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level, sound, lang, players });
+  state.game = null; // a half-played game must not come back after a reset
   $('reset-btn').textContent = `✅ ${tr('reset_done')}`;
 }
 
@@ -491,17 +510,22 @@ function resetProgress() {
 async function init() {
   const res = await fetch('data/content.json');
   state.content = loadContent(await res.json());
+  const saved = progress.load();
+  if (saved.lang === 'en') state.lang = 'en';
+  if (saved.players === 2) state.players = 2;
 
   const on = (id, fn) => $(id).addEventListener('click', fn);
   document.querySelectorAll('[data-mascot]').forEach(el => { el.innerHTML = MASCOT; });
   document.querySelectorAll('.sound-btn').forEach(b => b.addEventListener('click', toggleSound));
   on('lang-btn', () => {
     state.lang = state.lang === 'tr' ? 'en' : 'tr';
+    progress.save({ ...progress.load(), lang: state.lang });
     renderMenu();
   });
   on('level-btn', cycleDifficulty);
   on('players-btn', () => {
     state.players = state.players === 1 ? 2 : 1;
+    progress.save({ ...progress.load(), players: state.players });
     renderMenu();
   });
   on('daily-btn', startDaily);
