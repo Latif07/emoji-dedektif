@@ -35,6 +35,14 @@ const categoryById = id => state.content.categories.find(c => c.id === id);
 function show(screenId) {
   document.querySelectorAll('.screen').forEach(s => s.classList.toggle('active', s.id === screenId));
   window.scrollTo(0, 0);
+  syncHistory(screenId);
+}
+
+// Browser back returns to the menu instead of leaving the game: one history entry while away from the menu
+function syncHistory(screenId) {
+  const inner = history.state?.inner === true;
+  if (screenId !== 'menu' && !inner) history.pushState({ inner: true }, '');
+  else if (screenId === 'menu' && inner) history.back();
 }
 
 function isShowing(screenId) {
@@ -457,12 +465,12 @@ function goMenu() {
 
 // ---------- parents ----------
 
-function openParents() {
+function openParents(wrong) {
   $('gate').hidden = false;
   $('parents-body').hidden = true;
   $('parents-back').setAttribute('aria-label', tr('back'));
   $('parents-title').textContent = tr('parents');
-  $('gate-text').textContent = tr('gate');
+  $('gate-text').textContent = tr(wrong === true ? 'gate_wrong' : 'gate');
   const pick = () => 6 + Math.floor(Math.random() * 4);
   const [a, b] = [pick(), pick()];
   $('gate-question').textContent = `${a} × ${b} = ?`;
@@ -472,7 +480,7 @@ function openParents() {
     const btn = document.createElement('button');
     btn.className = 'pill';
     btn.textContent = String(n);
-    btn.addEventListener('click', () => (n === a * b ? unlockParents() : goMenu()));
+    btn.addEventListener('click', () => (n === a * b ? unlockParents() : openParents(true)));
     $('gate-options').appendChild(btn);
   }
   show('parents');
@@ -537,6 +545,7 @@ async function init() {
   on('end-again', () => startCategory(state.game.categoryId));
   on('end-menu', goMenu);
   on('parents-btn', openParents);
+  window.addEventListener('popstate', () => { if (!history.state?.inner && !isShowing('menu')) goMenu(); });
   on('parents-back', goMenu);
   on('timer-btn', cycleTimer);
   on('reset-btn', resetProgress);
