@@ -30,3 +30,18 @@ test('throwing store falls back to in-memory progress', () => {
   p.save({ stars: 1, bestScore: {} });
   assert.deepEqual(p.load(), { stars: 1, bestScore: {} });
 });
+
+test('saved data of the wrong shape is ignored', () => {
+  for (const bad of ['1', 'null', '{"stars":-1,"bestScore":{}}', '{"stars":1.5,"bestScore":{}}', '{"stars":1}', '{"stars":1,"bestScore":{"a":"9"}}']) {
+    const store = memStore();
+    store.setItem('emoji-tahmin-v1', bad);
+    assert.deepEqual(createProgress(store).load(), { stars: 0, bestScore: {} }, bad);
+  }
+});
+
+test('without any storage, progress lasts for the session only', () => {
+  const p = createProgress(null);
+  assert.deepEqual(p.load(), { stars: 0, bestScore: {} });
+  p.save({ stars: 2, bestScore: {} });
+  assert.deepEqual(p.load(), { stars: 2, bestScore: {} });
+});

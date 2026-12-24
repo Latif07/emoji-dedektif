@@ -4,12 +4,16 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node scripts/test.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.0",
     "@capacitor/app": "^9.0.2",
     "@capacitor/cli": "^8.7.1",
     "@capacitor/core": "^9.2.0"
+  },
+  "devDependencies": {
+    "monocart-coverage-reports": "^2.13.2",
+    "playwright": "^1.63.0"
   }
 }

@@ -11,7 +11,7 @@
 <img src="docs/ekran.jpg" alt="Emoji Dedektif ana ekranı" width="300">
 
 ## Run in the browser
-    npm test                      # unit tests
+    npm ci && npm test            # unit and browser tests; fails under 90% line coverage
     cd www && python3 -m http.server 8080
     # open http://127.0.0.1:8080/
 
