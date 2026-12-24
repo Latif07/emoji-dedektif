@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { validateContent } from '../www/js/content.js';
+import { validateContent, loadContent } from '../www/js/content.js';
 
 test('valid content has no errors', () => {
   const c = { categories: [{ id: 'fruits', items: [
@@ -34,4 +34,13 @@ test('missing Turkish answer is reported', () => {
     { id: 'c', clue: '🍇', answers: { en: 'Grape', tr: 'Üzüm' } },
   ]}]};
   assert.ok(validateContent(c).some(e => e.includes('tr')));
+});
+
+test('missing content, ids, clues and throwing loader are all reported', () => {
+  assert.deepEqual(validateContent(null), ['no categories']);
+  const errors = validateContent({ categories: [{ items: [{ answers: { en: ' ', tr: 'x' } }, {}, null] }] });
+  for (const part of ['category without id', 'missing clue', 'missing answer for en']) {
+    assert.ok(errors.some(e => e.includes(part)), part);
+  }
+  assert.throws(() => loadContent({}), /no categories/);
 });
