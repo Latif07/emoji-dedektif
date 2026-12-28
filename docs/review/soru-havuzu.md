@@ -1,8 +1,8 @@
 # Soru havuzu / Question pool
 
-Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Orta; seviye 2: Orta ve Zor.
+Toplam: 243 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Orta; seviye 2: Orta ve Zor.
 
-## Hayvanlar (43)
+## Hayvanlar (32)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -34,23 +34,12 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 🌈💅 | Peacock | Tavus kuşu | Rengârenk kuyruğuyla gösteriş yapar. | 2 | TR + EN |
 | 💦🏢 | Whale | Balina | Su fışkırtır, bir bina kadar büyüktür. | 2 | TR + EN |
 | 👵🧥 | Wolf | Kurt | Kırmızı Başlıklı Kız masalında büyükannenin kıyafetini giyer. | 2 | TR + EN |
-| 🤗💤 | Bear | Ayı | Ayılar sımsıkı sarılır gibi kollarını açar ve kış uykusuna yatar. | 1 | TR + EN |
 | 📌📌📌 | Hedgehog | Kirpi | Sırtı iğne gibi dikenlerle doludur. | 1 | TR + EN |
-| ✂️↔️ | Crab | Yengeç | Kıskaçları makas gibidir, yan yan yürür. | 1 | TR + EN |
-| 🦷😢 | Crocodile | Timsah | Kocaman dişleri vardır; "timsah gözyaşları" diye bir söz de vardır. | 1 | TR + EN |
 | ⏰🌄 | Rooster | Horoz | Güneş doğarken öterek herkesi uyandırır. | 1 | TR + EN |
 | ☄️⛏️ | Dinosaur | Dinozor | Çok eskiden yaşadı; bugün kemiklerini kazıp buluyoruz. | 1 | TR + EN |
-| 🖌️🕵️ | Chameleon | Bukalemun | Renk değiştirip saklanır. | 1 | TR + EN |
-| 🥱🐢 | Sloth | Tembel hayvan | Hep uykulu görünür ve çok yavaş hareket eder. | 1 | TR + EN |
-| 🖱️🤏 | Mouse | Fare | Minicik bir hayvandır; bilgisayar faresi adını ondan alır. | 2 | TR + EN |
-| 🍀🎲 | Ladybird | Uğur böceği | Uğur getirdiği söylenir, zar gibi benekleri vardır. | 2 | TR + EN |
-| 🥵🚱 | Camel | Deve | Kavurucu sıcakta günlerce su içmeden yürüyebilir. | 2 | TR + EN |
-| 🍇😒 | Fox | Tilki | Masalda uzanamadığı üzüme "koruk" der. | 2 | TR + EN |
 | 🏎️🐾 | Cheetah | Çita | Karadaki en hızlı hayvandır. | 2 | TR + EN |
-| 🎠🦞 | Seahorse | Deniz atı | Başı ata benzeyen küçük bir deniz canlısıdır. | 2 | TR + EN |
-| 🌂🩱 | Jellyfish | Denizanası | Şemsiye gibi görünür; denizde yüzerken dikkat et. | 2 | TR + EN |
 
-## Ülkeler (39)
+## Ülkeler (28)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -82,19 +71,8 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 🥩🧉 | Argentina | Arjantin | Et ve maté çayı. | 2 | TR + EN |
 | ☪️🧖 | Turkey | Türkiye | Bayrağında ay yıldız vardır, hamamı ünlüdür. | 1 | yalnız TR |
 | 🤠🍔 | United States | Amerika | Kovboylar ve hamburgerler. | 1 | TR + EN |
-| 💷☎️ | United Kingdom | İngiltere | Sterlin ve kırmızı telefon kulübeleri. | 1 | TR + EN |
-| ☘️🌦️ | Ireland | İrlanda | Üç yapraklı yonca ve bol yağmur. | 1 | TR + EN |
-| 🌋🛀 | Iceland | İzlanda | Yanardağlar ve sıcak su kaynakları. | 2 | TR + EN |
-| 🦓🏃 | Kenya | Kenya | Safari ve ünlü uzun mesafe koşucuları. | 2 | TR + EN |
-| 🚗🎺 | Cuba | Küba | Eski model arabalar ve sokak müziği. | 2 | TR + EN |
-| 🎼⛷️ | Austria | Avusturya | Ünlü besteciler ve kayak. | 2 | TR + EN |
-| 🥝🏞️ | New Zealand | Yeni Zelanda | Kivi ve yemyeşil doğa. | 2 | TR + EN |
-| 🏇🏕️ | Mongolia | Moğolistan | Atlılar ve bozkırdaki çadırlar. | 2 | TR + EN |
-| 🧇🚵 | Belgium | Belçika | Waffle ve bisiklet yarışları. | 2 | TR + EN |
-| 🦏🐧 | South Africa | Güney Afrika | Aynı ülkede hem gergedanlar hem penguenler yaşar. | 2 | TR + EN |
-| 🦧🍚 | Indonesia | Endonezya | Orangutanlar ve pirinç tarlaları. | 2 | TR + EN |
 
-## Meyveler (31)
+## Meyveler (27)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -125,12 +103,8 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 🦋👘 | Mulberry | Dut | İpek böceği yaprağını yer, ipekten kıyafet yapılır. | 2 | TR + EN |
 | ☀️👂 | Apricot | Kayısı | Güneşte kurutulur, kurusu kulağa benzer. | 2 | TR + EN |
 | 🖤🦔 | Blackberry | Böğürtlen | Siyahtır, çalısı kirpi gibi dikenlidir. | 2 | TR + EN |
-| 💫👩‍🍳 | Starfruit | Yıldız meyvesi | Aşçı dilimleyince her dilim yıldız gibi görünür. | 1 | TR + EN |
-| 🥴🍮 | Quince | Ayva | Yerken ağzı buruşturur, tatlısı yapılır. | 2 | TR + EN |
-| 😖🥎 | Grapefruit | Greyfurt | Acımsıdır, kahvaltıda kaşıkla yenir. | 2 | TR + EN |
-| 🧃😣 | Sour cherry | Vişne | Suyu çok sevilir ama tadı ekşidir. | 2 | TR + EN |
 
-## Yiyecekler (35)
+## Yiyecekler (30)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -160,17 +134,12 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 🎪🌸 | Candy floss | Pamuk şeker | Pembe ve pamuk gibidir, lunaparkta satılır. | 2 | TR + EN |
 | 🕊️⚫ | Olive | Zeytin | Barış güvercini dalını taşır, siyahı da vardır. | 2 | TR + EN |
 | 🤧🌑 | Black pepper | Karabiber | Hapşırtan koyu renkli bir tozdur. | 2 | TR + EN |
-| 🔘🤤 | Doughnut | Donut | Ortası delik, yuvarlak ve tatlıdır. | 1 | TR + EN |
-| 🍠🛢️ | French fries | Patates kızartması | Patates kızgın yağda kızartılır. | 1 | TR + EN |
-| ⤴️👨‍🍳 | Pancake | Krep | Aşçı tavada havaya atıp çevirir. | 1 | TR + EN |
-| 🍒🥞 | Jam | Reçel | Meyveden yapılır, krebin üstüne sürülür. | 1 | TR + EN |
 | 🍱🦐 | Sushi | Suşi | Japon yemek kutusu ve deniz ürünleri. | 1 | TR + EN |
-| 🌯🍋 | Lahmacun | Lahmacun | İncecik hamuru limon sıkıp dürerek yeriz. | 2 | TR + EN |
-| 🔷🔷🟩 | Baklava | Baklava | Baklava dilimi şeklindedir, içi yeşil fıstıklıdır. | 2 | TR + EN |
-| 🛳️🐤 | Simit | Simit | Vapurda martılara simit atılır. | 2 | TR + EN |
-| 🔨💭 | Walnut | Ceviz | Kabuğu kırılır, içi beyne benzer. | 2 | TR + EN |
+| 🍋🚰 | Lemonade | Limonata | Limon suyu ve su karıştırılır. | 1 | TR + EN |
+| 🍍🥝🍒 | Fruit salad | Meyve salatası | Meyveler doğranıp karıştırılır. | 1 | TR + EN |
+| 🍢🍗 | Shish kebab | Şiş kebap | Etler şişe dizilip pişirilir. | 1 | TR + EN |
 
-## Sporlar (38)
+## Sporlar (29)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -202,18 +171,9 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 😌🐍 | Yoga | Yoga | Sakinleştirir, bir hareketinin adı kobradır. | 2 | TR + EN |
 | 🦇🧢 | Baseball | Beyzbol | İngilizcede "bat" hem sopa hem yarasa demektir. | 2 | yalnız EN |
 | 🦗🎽 | Cricket | Kriket | İngilizcede "cricket" hem cırcır böceği hem kriket demektir. | 2 | yalnız EN |
-| 🤾🙅 | Dodgeball | Yakan top | Top atılır, vurulmamak için kaçılır. | 1 | TR + EN |
-| ⬅️👥➡️ | Tug of war | Halat çekme | İki takım zıt yönlere çeker. | 1 | TR + EN |
 | 🥾🗺️ | Hiking | Doğa yürüyüşü | Sağlam bot ve harita ile yola çıkılır. | 1 | TR + EN |
-| 🐕☃️ | Sledding | Kızak kayma | Karda köpekler kızak çeker. | 1 | TR + EN |
-| 🤙🐳 | Surfing | Sörf | Sörfçülerin el işareti ve kocaman deniz. | 2 | TR + EN |
-| 🚤🔙 | Rowing | Kürek çekme | Teknede sırtın gideceğin yöne dönük olur. | 2 | TR + EN |
-| 🧹⛸️ | Curling | Körling | Buzun üstü süpürgeyle süpürülür. | 2 | TR + EN |
-| 3️⃣😅 | Triathlon | Triatlon | Üç spor arka arkaya yapılır. | 2 | TR + EN |
-| 🚧😤 | Hurdles | Engelli koşu | Engellerin üstünden atlayarak koşulur. | 2 | TR + EN |
-| 4️⃣2️⃣ | Marathon | Maraton | Yaklaşık 42 kilometrelik koşudur. | 2 | TR + EN |
 
-## Taşıtlar (38)
+## Taşıtlar (37)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -250,13 +210,12 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | ☠️🔭 | Pirate ship | Korsan gemisi | Kuru kafalı bayrak ve dürbün. | 1 | TR + EN |
 | 📮✉️ | Mail van | Posta arabası | Mektupları posta kutusundan alıp taşır. | 1 | TR + EN |
 | 🤹1️⃣ | Unicycle | Tek tekerlekli bisiklet | Tek tekerleği vardır, sirkte hokkabazlar biner. | 1 | TR + EN |
-| ⛓️🆘 | Tow truck | Çekici | Yolda kalan araçları zincirle çeker. | 2 | TR + EN |
-| 📥⏫ | Forklift | Forklift | Ağır kolileri yukarı kaldırır. | 2 | TR + EN |
-| 🤵➖➖ | Limousine | Limuzin | Çok uzun ve şık bir arabadır. | 2 | TR + EN |
-| 👩‍🌾👐 | Wheelbarrow | El arabası | Bahçede iki elle tutup itilir. | 2 | TR + EN |
 | 🪐🤖 | Space rover | Uzay keşif aracı | Başka gezegenlerde gezen robot araçtır. | 2 | TR + EN |
+| 🚘🔌 | Electric car | Elektrikli araba | Fişe takılıp şarj edilir. | 1 | TR + EN |
+| 🚚🛏️ | Moving van | Nakliye kamyonu | Taşınırken eşyaları yeni eve götürür. | 1 | TR + EN |
+| 🚛🛢️ | Tanker truck | Tanker | Kocaman deposunda sıvı taşır. | 2 | TR + EN |
 
-## Şehirler (37)
+## Şehirler (28)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -287,18 +246,9 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 🌁🚋 | San Francisco | San Francisco | Sisli köprüsü ve eski tramvayları. | 2 | TR + EN |
 | 🥜🍯 | Gaziantep | Gaziantep | Fıstıklı baklavasıyla ünlüdür. | 2 | yalnız TR |
 | 🐟🍵 | Trabzon | Trabzon | Hamsisi ve Karadeniz çayı. | 2 | yalnız TR |
-| 🧚🏚️ | Nevsehir | Nevşehir | Peri bacaları ve kayaya oyulmuş evler. | 1 | yalnız TR |
-| 🥟🔬 | Kayseri | Kayseri | Minicik mantılarıyla ünlüdür. | 1 | yalnız TR |
-| 🍢👕 | Adana | Adana | Kebabı ve pamuğu ünlüdür. | 1 | yalnız TR |
-| 🍉🏋️ | Diyarbakir | Diyarbakır | Kocaman, ağır karpuzlarıyla ünlüdür. | 1 | yalnız TR |
 | 😺🛁 | Van | Van | Van kedisi suyu sever. | 1 | yalnız TR |
-| 🍑🚡 | Bursa | Bursa | Şeftalisi ve Uludağ teleferiği ünlüdür. | 2 | yalnız TR |
-| 🤼🧼 | Edirne | Edirne | Kırkpınar güreşleri ve mis sabunu. | 2 | yalnız TR |
-| ↗️🤳 | Pisa | Pisa | Eğik kulenin yanında fotoğraf çekilir. | 2 | TR + EN |
-| 🛺🍤 | Bangkok | Bangkok | Tuk-tuk taksiler ve karidesli sokak yemekleri. | 2 | TR + EN |
-| 🚃🥧 | Lisbon | Lizbon | Sarı tramvaylar ve küçük kremalı turtalar. | 2 | TR + EN |
 
-## Özel günler (36)
+## Özel günler (32)
 
 | İpucu | English | Türkçe | Açıklama (TR) | Seviye | Dil |
 |---|---|---|---|---|---|
@@ -331,10 +281,6 @@ Toplam: 297 öğe. Hiçbir emoji iki öğede kullanılmaz. Seviye 1: Kolay ve Or
 | 💯📋 | Report card day | Karne Günü | Dönem sonunda notlar alınır. | 1 | TR + EN |
 | 👴🍪 | Grandparents' Day | Dede ve Nine Günü | Dedeyle nineye sevgi gösterme günü. | 1 | TR + EN |
 | 🧪🧲 | Science fair | Bilim şenliği | Deneyler ve mıknatıslar sergilenir. | 1 | TR + EN |
-| 🏂⏸️ | Winter break | Yarıyıl tatili | Kışın okula ara verilir. | 1 | TR + EN |
 | 🥈🥉 | Olympic Games | Olimpiyatlar | Sporcular madalya için yarışır. | 1 | TR + EN |
-| 🐩🐇 | World Animal Day | Hayvanları Koruma Günü | 4 Ekim'de hayvan dostlarımızı hatırlarız. | 2 | TR + EN |
-| 🚰🤝 | World Water Day | Dünya Su Günü | Suyu koruyup paylaşmayı hatırlatır. | 2 | TR + EN |
-| 🚢🤸 | Youth and Sports Day | 19 Mayıs | Atatürk vapurla Samsun'a çıktı; gençler spor gösterisi yapar. | 2 | TR + EN |
-| 🛠️👩‍⚕️ | Labour Day | 1 Mayıs | Her meslekten çalışanların günüdür. | 2 | TR + EN |
-| 🗝️🖼️ | Housewarming | Yeni ev ziyareti | Yeni eve anahtar alınır, tablo asılır. | 2 | TR + EN |
+| 🎸🎺🎷 | World Music Day | Dünya Müzik Günü | Çalgılar çalınır, şarkılar söylenir. | 1 | TR + EN |
+| 👫🤝 | Friendship Day | Arkadaşlık Günü | Arkadaşlarımızı hatırladığımız gün. | 1 | TR + EN |
