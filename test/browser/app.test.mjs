@@ -480,3 +480,24 @@ test('the web version registers its offline worker', async () => {
   await page.evaluate(() => navigator.serviceWorker.ready);
   assert.equal(await page.evaluate(async () => (await navigator.serviceWorker.getRegistrations()).length), 1);
 });
+
+test('comments: an empty one is refused, a failed one is kept, a sent one names the app', async () => {
+  const page = await open();
+  await unlockParents(page);
+  const sent = []; let status = 403;
+  await page.route('https://firestore.googleapis.com/**', (r) => { sent.push(r.request().postDataJSON().writes[0].update.fields); return r.fulfill({ status, json: {}, headers: { 'access-control-allow-origin': '*' } }); });
+  await page.click('#feedback-btn');
+  await page.click('.lt-fb .fb-go');
+  assert.match(await page.textContent('.lt-fb .fb-say'), /Önce/);
+  assert.equal(sent.length, 0);
+  await page.fill('.lt-fb textarea', 'Deneme yorumu');
+  await page.click('.lt-fb .fb-go');
+  await page.waitForSelector('.lt-fb .fb-say.bad');
+  assert.equal(await page.inputValue('.lt-fb textarea'), 'Deneme yorumu'); // kept when sending fails
+  status = 200;
+  await page.click('.lt-fb .fb-go');
+  await page.waitForSelector('.lt-fb .fb-say.good');
+  assert.deepEqual([sent.at(-1).app.stringValue, sent.at(-1).text.stringValue], ['Emoji Dedektifi', 'Deneme yorumu']);
+  await page.click('.lt-fb .fb-x');
+  assert.equal(await page.locator('.lt-fb').count(), 0);
+});
