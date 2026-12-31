@@ -498,6 +498,7 @@ function renderParents() {
   const secs = timerSeconds();
   $('timer-btn').textContent = `⏱ ${tr('timer')}: ${secs ? `${secs} ${tr('seconds')}` : tr('timer_off')}`;
   $('privacy-text').textContent = tr('privacy');
+  $('feedback-btn').textContent = `💬 ${tr('feedback')}`;
 }
 
 function resetProgress() {
