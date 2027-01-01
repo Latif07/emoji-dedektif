@@ -2672,7 +2672,10 @@
             "en": "Ghosts and spiders on an autumn night.",
             "tr": "Sonbahar gecesinde hayaletler ve örümcekler."
           },
-          "level": 1
+          "level": 1,
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "new-year",
@@ -2698,7 +2701,10 @@
             "en": "Love letters, a heart gift and Cupid's arrow.",
             "tr": "Aşk mektupları, kalp hediyesi ve Cupid'in oku."
           },
-          "level": 1
+          "level": 1,
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "birthday",
@@ -2761,14 +2767,14 @@
         },
         {
           "id": "wedding",
-          "clue": "💒💍👰",
+          "clue": "🤵💍👰",
           "answers": {
             "en": "Wedding",
             "tr": "Düğün"
           },
           "why": {
-            "en": "A church, rings and a bride.",
-            "tr": "Kilise, yüzükler ve gelin."
+            "en": "A groom, rings and a bride.",
+            "tr": "Damat, yüzükler ve gelin."
           },
           "level": 1
         },
@@ -2948,7 +2954,10 @@
             "en": "You search for eggs hidden by a bunny.",
             "tr": "Tavşanın sakladığı yumurtalar aranır."
           },
-          "level": 2
+          "level": 2,
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "diwali",
@@ -2961,7 +2970,10 @@
             "en": "The Hindu festival of lights.",
             "tr": "Hinduların ışık bayramıdır."
           },
-          "level": 2
+          "level": 2,
+          "langs": [
+            "en"
+          ]
         },
         {
           "id": "first-school-day",
@@ -3001,6 +3013,54 @@
             "tr": "Arkadaşta kalınır, atıştırmalık yenir."
           },
           "level": 2
+        },
+        {
+          "id": "report-card-day",
+          "clue": "📋💯",
+          "answers": {
+            "en": "Report card day",
+            "tr": "Karne günü"
+          },
+          "why": {
+            "en": "A report with full marks.",
+            "tr": "Notların yazdığı karne ve tam not."
+          },
+          "level": 1,
+          "langs": [
+            "tr"
+          ]
+        },
+        {
+          "id": "kite-festival",
+          "clue": "🪁🎏",
+          "answers": {
+            "en": "Kite festival",
+            "tr": "Uçurtma şenliği"
+          },
+          "why": {
+            "en": "Kites and streamers in the wind.",
+            "tr": "Rüzgârda uçan uçurtmalar ve süsler."
+          },
+          "level": 2,
+          "langs": [
+            "tr"
+          ]
+        },
+        {
+          "id": "animal-day",
+          "clue": "🐾🫶",
+          "answers": {
+            "en": "World Animal Day",
+            "tr": "Hayvanları Koruma Günü"
+          },
+          "why": {
+            "en": "Paw prints and caring hands.",
+            "tr": "Pati izi ve sevgiyle uzanan eller."
+          },
+          "level": 2,
+          "langs": [
+            "tr"
+          ]
         }
       ]
     }
