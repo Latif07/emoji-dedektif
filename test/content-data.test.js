@@ -85,3 +85,9 @@ test('no alcohol, weapon or wilted-flower emoji in any clue', () => {
     for (const it of cat.items) for (const b of banned) assert.ok(!it.clue.includes(b), `${it.id} shows ${b}`);
   }
 });
+
+test('Halloween, Valentine\'s Day, Easter and Diwali are asked in English only, and the wedding clue shows no church', () => {
+  const items = content.categories.find(c => c.id === 'holidays').items;
+  for (const id of ['halloween', 'valentines', 'easter', 'diwali']) assert.deepEqual(items.find(i => i.id === id).langs, ['en']);
+  assert.ok(!items.some(i => i.clue.includes('💒')));
+});
