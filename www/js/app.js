@@ -8,6 +8,7 @@ import { t } from './i18n.js';
 import { caseStars, currentStreak, recordPlay } from './rating.js';
 import { MASCOT, CASE_ICONS, SPEAKER, starRow } from './art.js';
 import { confetti, playSound } from './fx.js';
+import { canSpeak, hasVoice, speak, stopSpeaking } from './speech.js';
 
 const $ = id => document.getElementById(id);
 const ROUNDS_PER_SESSION = 10;
@@ -24,6 +25,7 @@ const state = {
   roundCategoryId: null,
   hintsUsed: 0,
   answered: false,
+  lastCorrect: false,
   countdown: null,
   resetArmed: false,
   combo: 0, // correct answers in a row in the running game
@@ -99,6 +101,36 @@ function sfx(name) {
   if (soundOn()) playSound(name);
 }
 
+// ---------- reading aloud ----------
+
+const autoRead = () => canSpeak() && progress.load().read === true;
+
+function toggleRead() {
+  progress.save({ ...progress.load(), read: !autoRead() });
+  renderMenu();
+  if (!autoRead()) stopSpeaking();
+  else if (hasVoice(state.lang)) speak(state.lang, [{ text: tr('read_demo') }]);
+  else $('read-btn').textContent = tr('no_voice');
+}
+
+// Before the answer: the choices, one by one. After it: the answer and the reason.
+function readRound() {
+  if (!hasVoice(state.lang)) return;
+  if (state.answered) {
+    const { answers, why } = state.round.item;
+    const parts = [`${tr(state.lastCorrect ? 'correct' : 'answer_was')} ${answers[state.lang]}.`, why?.[state.lang]];
+    speak(state.lang, parts.filter(Boolean).map(text => ({ text })));
+    return;
+  }
+  const choices = [...document.querySelectorAll('.opt')].filter(b => !b.classList.contains('hidden'));
+  speak(state.lang, [{ text: tr('which') }, ...choices.map(el => ({ text: el.textContent, el }))]);
+}
+
+function listen() {
+  if (hasVoice(state.lang)) readRound();
+  else $('listen-btn').textContent = tr('no_voice');
+}
+
 function setMood(screenId, mood) {
   $(screenId).querySelector('.mascot').dataset.mood = mood;
 }
@@ -125,6 +157,9 @@ function renderMenu() {
   $('lang-btn').setAttribute('aria-label', `${tr('language')}: ${state.lang === 'tr' ? 'Türkçe' : 'English'}`);
   $('level-btn').textContent = `🎯 ${tr('level')}: ${tr(difficulty())}`;
   $('players-btn').textContent = `👥 ${tr('players')}: ${state.players}`;
+  $('read-btn').hidden = !canSpeak();
+  $('read-btn').textContent = `👂 ${tr(autoRead() ? 'read_on' : 'read_off')}`;
+  $('read-btn').setAttribute('aria-pressed', String(autoRead()));
   $('logo').innerHTML = tr('title').split(' ').map(w => `<span>${w}</span>`).join(' ');
   $('tagline').textContent = tr('tagline');
   $('cases-title').textContent = tr('cases');
@@ -208,7 +243,10 @@ function canResume(mode, categoryId) {
 function resumeGame() {
   show('game');
   if (state.answered) newRound();
-  else startTimer();
+  else {
+    startTimer();
+    if (autoRead()) readRound();
+  }
 }
 
 function startDaily() {
@@ -240,6 +278,7 @@ function newRound() {
   state.answered = false;
   renderRound();
   startTimer();
+  if (autoRead()) readRound();
 }
 
 function renderRound() {
@@ -266,6 +305,8 @@ function renderRound() {
   $('hint-btn').textContent = `💡 ${tr('hint')}`;
   $('hint-btn').hidden = false;
   $('hint-btn').disabled = false;
+  $('listen-btn').hidden = !canSpeak();
+  $('listen-btn').textContent = `👂 ${tr('listen')}`;
   $('round-line').textContent = `${tr('question')} ${g.results.length + 1}/${g.total}`;
   const p = turnPlayer();
   $('turn-line').hidden = g.mode !== 'duo';
@@ -336,6 +377,7 @@ function finishRound(index) {
   if (state.answered) return;
   state.answered = true;
   stopTimer();
+  stopSpeaking();
   const g = state.game;
   const { correct, points } = scoreAnswer(state.round, index, state.hintsUsed);
   g.scores[turnPlayer()] += points;
@@ -345,6 +387,7 @@ function finishRound(index) {
 
   const { tr: inTurkish, en: inEnglish } = state.round.item.answers;
   const answer = `${tr('answer_was')}: ${inTurkish} / ${inEnglish}`;
+  state.lastCorrect = correct;
   state.combo = correct ? state.combo + 1 : 0;
   setMood('game', correct ? 'happy' : 'oops');
   sfx(correct ? 'correct' : 'wrong');
@@ -364,6 +407,7 @@ function finishRound(index) {
   $('next-btn').hidden = false;
   updateScoreLine();
   $('next-btn').scrollIntoView({ block: 'nearest' }); // small screens with every option on
+  if (autoRead()) readRound();
 }
 
 // Saved after every answer, so closing the app loses nothing.
@@ -397,6 +441,7 @@ function nextRound() {
 
 function showEnd() {
   stopTimer();
+  stopSpeaking();
   const g = state.game;
   const right = g.results.filter(Boolean).length;
   const stars = progress.load().stars;
@@ -459,6 +504,7 @@ async function copyResult() {
 
 function goMenu() {
   stopTimer();
+  stopSpeaking();
   renderMenu();
   show('menu');
 }
@@ -508,8 +554,8 @@ function resetProgress() {
     return;
   }
   state.resetArmed = false;
-  const { timer, difficulty: level, sound, lang, players } = progress.load(); // settings are kept
-  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level, sound, lang, players });
+  const { timer, difficulty: level, sound, read, lang, players } = progress.load(); // settings are kept
+  progress.save({ stars: 0, bestScore: {}, timer, difficulty: level, sound, read, lang, players });
   state.game = null; // a half-played game must not come back after a reset
   $('reset-btn').textContent = `✅ ${tr('reset_done')}`;
 }
@@ -537,6 +583,9 @@ async function init() {
     progress.save({ ...progress.load(), players: state.players });
     renderMenu();
   });
+  on('read-btn', toggleRead);
+  on('listen-btn', listen);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stopSpeaking(); });
   on('daily-btn', startDaily);
   on('hint-btn', useHint);
   on('next-btn', nextRound);

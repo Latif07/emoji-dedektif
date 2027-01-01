@@ -83,6 +83,7 @@ button:focus-visible { outline: 4px solid #6cc6ff; outline-offset: 3px; }
 .daily small { display: block; font-size: .9rem; font-weight: 600; }
 .daily .go { margin-left: auto; font-size: 1.6rem; font-weight: 900; }
 .chips .pill { flex: 1; white-space: nowrap; }
+.chips .pill.wide { flex: 1 1 100%; }
 .section-title { font-size: .85rem; text-transform: uppercase; letter-spacing: .12em; color: var(--dim); }
 .cat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; padding-top: 4px; }
 .cat {
@@ -160,6 +161,7 @@ button:focus-visible { outline: 4px solid #6cc6ff; outline-offset: 3px; }
   place-items: center; font-size: .95rem; background: var(--night); color: var(--paper);
 }
 .opt.hidden { visibility: hidden; }
+.opt.reading { outline: 4px solid var(--lamp); outline-offset: 2px; }
 .opt.correct { background: var(--mint); box-shadow: 0 5px 0 #1f9d69; animation: cheer .5s ease-out; }
 .opt.wrong { background: var(--coral); box-shadow: 0 5px 0 #b84545; animation: shake .4s; }
 .opt.correct::after { content: "✓"; font-size: 1.5rem; }

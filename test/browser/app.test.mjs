@@ -432,6 +432,92 @@ test('a browser without audio, or with failing audio, keeps the game working', a
   }
 });
 
+// A stand-in for the device's voice: keeps what was asked for, and the test ends each sentence itself.
+const fakeVoice = (voices = ['tr-TR', 'en-GB']) => page => page.addInitScript(langs => {
+  window.queue = [];
+  window.SpeechSynthesisUtterance = class { constructor(text) { this.text = text; } };
+  Object.defineProperty(window, 'speechSynthesis', { value: {
+    getVoices: () => langs.map(l => ({ lang: l })),
+    speak: u => window.queue.push(u),
+    cancel: () => { const old = window.queue.splice(0); window.cancelled = (window.cancelled || 0) + old.length; old.forEach(u => u.onerror?.()); },
+  } });
+}, voices);
+const queue = page => page.evaluate(() => window.queue.map(u => u.text));
+const say = (page, i, event) => page.evaluate(([n, e]) => window.queue[n][e]?.(), [i, event]);
+
+test('listen reads the choices one by one and marks the one being read', async () => {
+  const page = await open({ setup: fakeVoice() });
+  await openCase(page, 'animals');
+  assert.deepEqual(await queue(page), [], 'nothing is read until asked');
+  const options = await page.locator('.opt').allTextContents();
+  await page.click('#listen-btn');
+  assert.deepEqual(await queue(page), ['Sence hangisi?', ...options]);
+  assert.equal(await page.evaluate(() => window.queue[0].lang), 'tr-TR');
+  await say(page, 2, 'onstart');
+  assert.deepEqual(await page.locator('.opt.reading').allTextContents(), [options[1]]);
+  await say(page, 3, 'onstart');
+  assert.deepEqual(await page.locator('.opt.reading').allTextContents(), [options[2]]);
+  await say(page, 3, 'onend');
+  assert.equal(await page.locator('.opt.reading').count(), 0);
+
+  await page.click('#hint-btn');
+  const left = await page.locator('.opt:not(.hidden)').allTextContents();
+  await page.click('#listen-btn');
+  assert.deepEqual(await queue(page), ['Sence hangisi?', ...left], 'the choice removed by the hint is not read');
+  await say(page, 1, 'onstart');
+  const item = await answer(page);
+  assert.deepEqual(await queue(page), [], 'answering stops the reading');
+  assert.equal(await page.locator('.opt.reading').count(), 0);
+  await page.click('#listen-btn');
+  assert.equal((await queue(page))[0], `Aferin! ${item.answers.tr}.`);
+  await page.click('#back-btn');
+  assert.deepEqual(await queue(page), [], 'leaving stops the reading');
+});
+
+test('read aloud, once switched on, reads every question and answer, and survives a reset of progress', async () => {
+  const page = await open({ setup: fakeVoice() });
+  assert.match(await text(page, '#read-btn'), /kapalı/);
+  await page.click('#read-btn');
+  assert.match(await text(page, '#read-btn'), /açık/);
+  assert.deepEqual(await queue(page), ['Şıkları sana ben okuyacağım.']);
+  await openCase(page, 'animals');
+  assert.equal((await queue(page))[0], 'Sence hangisi?');
+  const item = await answer(page, false);
+  assert.equal((await queue(page))[0], `Doğru cevap ${item.answers.tr}.`);
+  await page.click('#next-btn');
+  assert.equal((await queue(page))[0], 'Sence hangisi?');
+  await page.click('#back-btn');
+  await openCase(page, 'animals');
+  assert.equal((await queue(page))[0], 'Sence hangisi?', 'a resumed question is read again');
+  await page.click('#back-btn');
+  await unlockParents(page);
+  await page.click('#reset-btn');
+  await page.click('#reset-btn');
+  assert.equal((await saved(page)).read, true);
+  await page.click('#parents-back');
+  await page.click('#read-btn');
+  assert.match(await text(page, '#read-btn'), /kapalı/);
+  assert.deepEqual(await queue(page), []);
+  assert.deepEqual(page.errors, []);
+});
+
+test('a device without a Turkish voice says so; without any speech the buttons are not shown', async () => {
+  const page = await open({ setup: fakeVoice(['en-GB']) });
+  await page.click('#read-btn');
+  assert.equal(await text(page, '#read-btn'), 'Bu cihazda Türkçe ses yok');
+  await openCase(page, 'animals');
+  await page.click('#listen-btn');
+  assert.equal(await text(page, '#listen-btn'), 'Bu cihazda Türkçe ses yok');
+  assert.deepEqual(await queue(page), [], 'no foreign accent');
+
+  const silent = await open({ storage: { stars: 0, bestScore: {}, read: true }, setup: p => p.addInitScript(() => { Object.defineProperty(window, 'speechSynthesis', { value: undefined }); }) });
+  assert.equal(await silent.locator('#read-btn').isVisible(), false);
+  await openCase(silent, 'animals');
+  assert.equal(await silent.locator('#listen-btn').isVisible(), false);
+  await answer(silent);
+  assert.deepEqual(silent.errors, []);
+});
+
 test('confetti appears for a correct answer, is removed, and respects reduced motion', async () => {
   const page = await open({ setup: p => p.clock.install() });
   await openCase(page, 'animals');
